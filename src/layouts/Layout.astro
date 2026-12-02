@@ -75,7 +75,7 @@ const capabilitySceneHero=innerLayout&&/^\/capabilities(?:\/|$)/.test(designPath
 const pentaSample=Astro.props.pentaSample===true||(modern&&(!noindex||/^\/404(?:\.html|\/)?$/.test(designPath)));
 const floatingNavigation=modern&&pentaSample;
 const headerOverPhoto=spanish?englishPath==='/':designPath==='/'||immersiveInnerHero||capabilitySceneHero||splitInnerHero;
-const sharingImage=socialImageFor(Astro.props.articleImage);
+const sharingImage=socialImageFor(Astro.props.articleImage,Astro.props.articleImageAlt);
 const socialImage=new URL(sharingImage.src,siteOrigin).href;
 const isInformationPage=/^\/(about|resources|factory)(\/|$)/.test(Astro.url.pathname);
 const section=sectionForPath(designPath);

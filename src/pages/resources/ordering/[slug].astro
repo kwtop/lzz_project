@@ -2,7 +2,15 @@
 import ResourceGuidePage from '../../../components/ResourceGuidePage.astro';
 import {resources} from '../../../data/resources';
 import {resourceLibrary} from '../../../data/resourceLibrary';
-export function getStaticPaths(){return resourceLibrary.filter(guide=>guide.group==='ordering').map(guide=>({params:{slug:guide.slug},props:{article:resources.find(article=>article.slug===guide.slug)!}}));}
-const {article}=Astro.props;
+import {publishedResourceArticles} from '../../../data/publishedResourceArticles';
+import PublishedResourceArticle from '../../../components/PublishedResourceArticle.astro';
+export function getStaticPaths(){
+ const guides=resourceLibrary.filter(guide=>guide.group==='ordering');
+ const publications=publishedResourceArticles.filter(item=>item.frontmatter.category==='ordering');
+ if(publications.some(item=>guides.some(guide=>guide.slug===item.frontmatter.slug)))throw new Error('A published article conflicts with an existing ordering guide.');
+ return [...guides.map(guide=>({params:{slug:guide.slug},props:{article:resources.find(article=>article.slug===guide.slug)!}})),
+  ...publications.map(publication=>({params:{slug:publication.frontmatter.slug},props:{publication}}))];
+}
+const {article,publication}=Astro.props;
 ---
-<ResourceGuidePage article={article}/>
+{publication?<PublishedResourceArticle publication={publication}/>:article&&<ResourceGuidePage article={article}/>}

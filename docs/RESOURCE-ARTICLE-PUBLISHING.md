@@ -1,0 +1,26 @@
+# Resource article publishing
+
+The English editorial source is `D:/关键词研究汇总/lzz/文章`. The actual drafts use the filename pattern `G??-A[12]-*.md`. The Markdown frontmatter identifies a new article or an update to an existing URL. Editorial notes in the same directory are working material.
+
+## Select and prepare an article
+
+- Compare the draft ID and intended URL with the release records and the live sitemap. Review its search intent alongside existing articles on the same topic. For an update, keep the existing canonical URL and review localized equivalents where the revised facts or metadata apply.
+- Add new articles under `src/content/resource-articles/` using the first batch as the frontmatter example. Keep article IDs and slugs unique. The template adds the H1 and section links, so the Markdown body starts with the lead paragraph and uses H2s for its main sections.
+- Use an approved, relevant image with accurate alt text and a visible caption. Check the asset and each responsive variant. Identify diagrams, CAD and process illustrations as such. Attribute technical claims to the underlying references and label hypothetical calculations.
+- Record publication and meaningful directory changes in `src/data/pageLastModified.json`. The Resources page links the latest five articles. The applicable directory links every published article in its category. The English listing is omitted from Spanish pages until translated articles are available.
+
+## Verify and release
+
+Run `npm run build`, `npm run check`, `npm run test:site`, `npm run test:seo` and `node scripts/verify-spanish.mjs`. Open each article and its image at desktop and phone widths. Review headings and anchor links, internal links, the inquiry CTA, the page metadata and Article structured data.
+
+Publish the reviewed commit to GitHub `main` and the matching production package to Cloudflare Pages `lzz-precision`. Preserve the active Worker and production bindings for content-only releases. Keep the release evidence under `D:/lzz/项目记录/每日文章发布/YYYY-MM-DD/`. Record each completed source ID, canonical URL, image, Git commit and confirmed deployment. Verify the new routes, images and sitemap on the official hostname. Search Console indexing status has its own record.
+
+## 2026-12-02
+
+| Source | Slug | Cover |
+| --- | --- | --- |
+| G07-A2 | `reverse-engineer-worn-part-measurements-cad` | Original LZZ CMM photo |
+| G11-A2 | `copper-alloy-machining-contacts-and-plating` | Original LZZ brass fittings photo, captioned as turned fitting geometry |
+| G14-A2 | `peek-machining-grades-tolerances-and-finish` | Finished PEEK parts from the workshop video archive |
+| G19-A2 | `design-machined-bracket-datums-and-fits` | Bracket from the LZZ finished-parts gallery |
+| G26-A2 | `design-throttle-housing-bore-shaft-and-flange` | Throttle housing CAD reference from the LZZ parts gallery |

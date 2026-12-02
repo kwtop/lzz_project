@@ -27,9 +27,9 @@ for(const image of images){
 }
 
 /** Share the image's content description across its responsive exports. */
-export function socialImageFor(src='/media/evidence/workshop-wide-1600.webp'){
+export function socialImageFor(src='/media/evidence/workshop-wide-1600.webp',articleAlt?:string){
  const pathname=new URL(src,'https://www.lzz-cnc.com').pathname;
- const alt=descriptions.get(pathname);
+ const alt=articleAlt?.trim()?imageDescription(articleAlt):descriptions.get(pathname);
  if(!alt?.trim())throw new Error(`Add a content description for social image: ${pathname}`);
  return {src,alt};
 }

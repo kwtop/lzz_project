@@ -5,6 +5,7 @@ import ImmersiveInnerHero from './ImmersiveInnerHero.astro';
 import {resourceCovers} from '../data/pentaInteriors';
 import {resourceGroups,resourceLibrary,libraryGuide,orderingStages} from '../data/resourceLibrary';
 import {productTechnicalGuides} from '../data/productTechnicalGuides';
+import {publishedResourceArticles} from '../data/publishedResourceArticles';
 import {siteOrigin} from '../data/seo';
 import '../styles/resources-hierarchy.css';
 import '../styles/product-guides.css';
@@ -22,6 +23,7 @@ const partGuides=productTechnicalGuides.map(guide=>libraryGuide(guide.slug));
 const technical=[...foundations,...partGuides];
 const featuredTechnical=['designing-aluminum-enclosures-for-cnc-machining','what-to-check-before-machining-a-cast-housing','why-machined-plastic-parts-need-defined-measurement-conditions','critical-features-cnc-drawing','material-and-finish-checklist','cnc-process-selection'].map(libraryGuide);
 const list=kind==='hub'?groups:kind==='ordering'?resourceLibrary.filter(guide=>guide.group==='ordering'):technical;
+const publications=kind==='hub'?publishedResourceArticles.slice(0,5):publishedResourceArticles.filter(item=>item.frontmatter.category===(kind==='ordering'?'ordering':'technical-guides'));
 const schema={'@context':'https://schema.org','@type':'ItemList',name:metadata.title,numberOfItems:list.length,itemListElement:list.map((item,i)=>({'@type':'ListItem',position:i+1,name:item.title,url:siteOrigin+item.href}))};
 ---
 <Layout title={metadata.title} description={metadata.description} cta={false} breadcrumbWidth="directory">
@@ -43,7 +45,23 @@ const schema={'@context':'https://schema.org','@type':'ItemList',name:metadata.t
    <section class="rh-technical rh-product-guides" id="product-guides" aria-label="Product technical guides" data-resource-module data-core-section="Design and inspection by part form"><header><h2>Guides for your part</h2></header><ul class="rh-guide-list">{partGuides.map(guide=><li class="pi-guide-card"><a href={guide.href} aria-label={guide.title}><PentaVisual image={resourceCovers[guide.slug]}/></a><div><h3><a href={guide.href}>{guide.title}</a></h3><p>{guide.summary}</p></div></li>)}</ul></section>
    <nav class="rh-reference-line rh-technical-next" aria-label="Apply the technical guidance"><a href="/machined-parts/machining-examples/">See real parts and setups</a><a href={resourceGroups[0].href}>RFQ &amp; ordering guides</a></nav>
   </>}
+  {publications.length>0&&<section class="rh-technical published-resource-list" id="published-articles" aria-labelledby="published-articles-title" data-english-resource-articles>
+   <header><h2 id="published-articles-title">{kind==='hub'?'Latest articles':kind==='ordering'?'Ordering articles':'Technical articles'}</h2></header>
+   <ul>
+    {publications.map(({href,frontmatter})=><li>
+     <h3><a href={href}>{frontmatter.title}</a></h3>
+     <p>{frontmatter.description}</p>
+    </li>)}
+   </ul>
+  </section>}
   <section class="rh-closing" id="prepare-email" aria-labelledby="resource-next-title" data-resource-module data-core-section="Start a part inquiry"><div><h2 id="resource-next-title">Have a part to quote?</h2></div><a class="rd-button" href={'/quote/?'+new URLSearchParams({source:Astro.url.pathname}).toString()}>Request a quote</a></section>
  </article>
  <script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g,'\\u003c')}/>
 </Layout>
+<style>
+ .published-resource-list ul {list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+ .published-resource-list li {padding:15px 0;border-top:1px solid var(--border)}
+ .published-resource-list h3 {margin:0 0 .35rem;font-size:1.3rem}
+ .published-resource-list p {margin:0;color:var(--muted);line-height:1.55}
+ @media(max-width:767px){.published-resource-list ul{grid-template-columns:1fr}}
+</style>

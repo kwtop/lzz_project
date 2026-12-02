@@ -1,0 +1,70 @@
+---
+import Layout from '../layouts/Layout.astro';
+import EditorialImage from './EditorialImage.astro';
+import ReadingIndex from './ReadingIndex.astro';
+import type {PublishedArticle} from '../data/publishedResourceArticles';
+import '../styles/resources-approved.css';
+import '../styles/resources-constitution.css';
+import '../styles/resource-long-guides.css';
+
+interface Props {publication:PublishedArticle}
+const {publication}=Astro.props;
+const {Content,frontmatter}=publication;
+const {title,seoTitle,description,published,category,sources,image:cover}=frontmatter;
+const guideSections=(await publication.getHeadings()).filter(item=>item.depth===2);
+const articleSection=category==='technical-guides'?'Technical guides':'RFQ & ordering';
+const preserveImage=cover.origin==='cad-reference'||cover.origin==='source-retouch';
+const dateLabel=new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(published+'T00:00:00Z'));
+const quoteHref='/quote/?'+new URLSearchParams({part:title,source:publication.href}).toString();
+---
+<Layout title={seoTitle} description={description} article articleHeadline={title} articlePublished={published} articleModified={published} articleImage={cover.src} articleImageAlt={cover.alt} articleAuthor articleSection={articleSection} articleSources={sources} cta={false}>
+ <article class="rs-page rs-guide rs-guide-layout rd-page rs-long-guide published-guide" data-article-source={frontmatter.sourceId}>
+  <header class="rs-guide-head" data-resource-module>
+   <div class="rs-head-copy">
+    <h1>{title}</h1>
+    <p>{description}</p>
+    <p class="rs-editorial-meta"><a href="/about/company-profile/">LZZ Precision</a><time datetime={published}>{dateLabel}</time></p>
+   </div>
+   <figure class="pi-visual pi-guide-cover published-hero" data-image-origin={cover.origin}>
+    <EditorialImage image={cover} eager fit={preserveImage?'contain':undefined}/>
+    <figcaption>{cover.caption}</figcaption>
+   </figure>
+  </header>
+  <div class="rs-reading-layout">
+   <ReadingIndex>
+    <nav class="rs-reading-nav" aria-label="Article sections"><p>In this article</p>
+     <ol class="pn-link-index pn-link-index--sections">{guideSections.map(item=><li><a href={'#'+item.slug}>{item.text}</a></li>)}</ol>
+    </nav>
+   </ReadingIndex>
+   <div class="rs-reading-content">
+    <div class="rs-prose-content published-body"><Content/></div>
+    <section class="rs-next" data-core-section="Part inquiry">
+     <div class="rs-next-intro">
+      <h2>Discuss your part with LZZ</h2>
+      <a class="rd-button" href={quoteHref}>Request a quote</a>
+     </div>
+     <nav class="rs-related" aria-label="More resources"><a href={'/resources/'+category+'/'}>{articleSection}</a></nav>
+    </section>
+   </div>
+  </div>
+ </article>
+</Layout>
+<style>
+ .published-hero {margin:0}
+ .published-hero :global(.editorial-picture) {height:auto;background:#efede7}
+ .published-hero figcaption {color:var(--muted);font-size:.875rem;line-height:1.55;margin-top:10px}
+ .published-body {min-width:0;font-size:1rem;line-height:1.75;overflow-wrap:break-word}
+ .published-body :global(h2) {margin:38px 0 14px;scroll-margin-top:118px}
+ .published-body :global(h2:first-child) {margin-top:0}
+ .published-body :global(h3) {margin-top:26px;scroll-margin-top:118px}
+ .published-body :global(p),.published-body :global(ul),.published-body :global(ol) {margin:0 0 16px}
+ .published-body :global(a) {text-decoration:underline;text-underline-offset:3px}
+ .published-body :global(table) {width:100%;border-collapse:collapse;max-width:100%;margin:22px 0;font-size:.95rem}
+ .published-body :global(th),.published-body :global(td) {text-align:left;vertical-align:top;padding:12px;border-bottom:1px solid var(--border)}
+ .published-body :global(th) {background:#efede7}
+ @media(max-width:767px){
+  .published-body :global(h2),.published-body :global(h3){scroll-margin-top:105px}
+  .published-body :global(table){display:block;overflow-x:auto}
+  .published-body :global(th),.published-body :global(td){min-width:108px;padding:9px}
+ }
+</style>

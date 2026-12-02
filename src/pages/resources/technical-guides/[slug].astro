@@ -4,7 +4,15 @@ import ResourceGuideRedesign from '../../../components/ResourceGuideRedesign.ast
 import {productGuideBySlug} from '../../../data/productTechnicalGuides';
 import {resources} from '../../../data/resources';
 import {resourceLibrary} from '../../../data/resourceLibrary';
-export function getStaticPaths(){return resourceLibrary.filter(guide=>guide.group==='machining').map(guide=>({params:{slug:guide.slug},props:{article:resources.find(article=>article.slug===guide.slug)!}}));}
-const {article}=Astro.props;
+import {publishedResourceArticles} from '../../../data/publishedResourceArticles';
+import PublishedResourceArticle from '../../../components/PublishedResourceArticle.astro';
+export function getStaticPaths(){
+ const guides=resourceLibrary.filter(guide=>guide.group==='machining');
+ const publications=publishedResourceArticles.filter(item=>item.frontmatter.category==='technical-guides');
+ if(publications.some(item=>guides.some(guide=>guide.slug===item.frontmatter.slug)))throw new Error('A published article conflicts with an existing technical guide.');
+ return [...guides.map(guide=>({params:{slug:guide.slug},props:{article:resources.find(article=>article.slug===guide.slug)!}})),
+  ...publications.map(publication=>({params:{slug:publication.frontmatter.slug},props:{publication}}))];
+}
+const {article,publication}=Astro.props;
 ---
-{productGuideBySlug[article.slug]?<ResourceGuideRedesign article={article}/>:<ResourceGuidePage article={article}/>}
+{publication?<PublishedResourceArticle publication={publication}/>:article&&(productGuideBySlug[article.slug]?<ResourceGuideRedesign article={article}/>:<ResourceGuidePage article={article}/>)}

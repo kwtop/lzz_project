@@ -133,6 +133,7 @@ function routePairs(dir) {
 
 function translatePage(enDoc, esDoc, en, routeMap, translate, options) {
  const $ = enDoc;
+ $('[data-english-resource-articles]').remove();
  const mapped = new Map([...routeMap].map(([src, dest]) => [src.replace(/\/$/, ''), dest]));
  const plain = value => {
   if (!value) return value;
