@@ -17,14 +17,14 @@ const forms=[
  {title:'Turned & milled components',...part('custom-oem-cnc-turning-manufacturer')},
 ];
 const services=[
- {name:'5-axis machining',href:'/capabilities/5-axis-cnc-machining/',text:'Angled faces and curved contours, with tool access and setup requirements reviewed for your drawing.',Icon:ScanLine},
+ {name:'5-axis machining',href:'/capabilities/5-axis-cnc-machining/',text:'Angled faces and curved contours. We check tool access and setups against your drawing.',Icon:ScanLine},
  {name:'CNC milling',href:'/capabilities/cnc-milling-service/',text:'Pockets, flat faces, bores and hole patterns in custom blocks, brackets and housings.',Icon:Drill},
  {name:'CNC turning',href:'/capabilities/cnc-turning-service/',text:'Shafts, sleeves and fittings with stepped diameters, internal bores and threads.',Icon:RotateCw},
 ];
 const support=[
- {name:'Critical dimensions',text:'We check fitted dimensions and hole positions from the drawing datums.',Icon:Ruler},
- {name:'Measurement methods',text:'CMM, height gauges and optical measurement are selected to suit the feature and its specified limits.',Icon:ScanLine},
- {name:'Inspection records',text:'We agree which features to inspect, how many parts to check and which reports to provide.',Icon:ClipboardCheck},
+ {name:'Critical dimensions',text:'We measure fits and hole positions from your drawing datums.',Icon:Ruler},
+ {name:'Measurement methods',text:'We choose CMM, height gauges or optical measurement to suit each feature and its tolerance.',Icon:ScanLine},
+ {name:'Inspection records',text:'We’ll confirm which dimensions we check, on how many parts, and what report you get.',Icon:ClipboardCheck},
 ];
 const quickLinks=[
  {label:'Parts gallery',href:'/machined-parts/gallery/',Icon:Boxes},
@@ -33,10 +33,10 @@ const quickLinks=[
  {label:'Materials',href:'/capabilities/#materials',Icon:Layers},
  {label:'Technical guides',href:'/resources/technical-guides/',Icon:BookOpen},
 ];
-const stages=['Drawing and requirements review','Quotation and order confirmation','Sample or first-article approval, where agreed','Machining and surface finishing','Inspection and reporting as agreed, followed by packing','Delivery and repeat-order review'];
+const stages=['Drawing and requirements review','Quotation and order confirmation','Sample or first-article approval, if needed','Machining and surface finishing','Inspection, reports and packing','Delivery and repeat-order review'];
 const studies=[
  {title:'5-axis machining of a multi-face part',image:'five-axis-machine-wide',href:'/machined-parts/machining-examples/five-axis-machining-multi-face-parts/',text:'Rotary workholding gives the cutter access to features on different faces.'},
- {title:'A 29-inch display housing',image:'display-housing-machining',href:'/machined-parts/machining-examples/29-inch-display-housing-cnc-machining/',text:'How a broad display-housing panel is supported and reached during machining.'},
+ {title:'A 29-inch display housing',image:'display-housing-machining',href:'/machined-parts/machining-examples/29-inch-display-housing-cnc-machining/',text:'How we support a broad housing panel and reach its features during machining.'},
  {title:'Turning followed by milling',image:'turn-mill-operation',href:'/machined-parts/machining-examples/turning-then-milling-cylindrical-parts/',text:'How flats, holes and other milled features relate to a cylindrical part’s turned axis.'},
 ];
 const materialLinks=[
@@ -51,11 +51,11 @@ const resources=[
  {guide:libraryGuide('material-and-finish-checklist')},
 ];
 const faq=[
- {question:'Can I order a single part?',answer:'Yes. Orders start from 1 piece. A drawing, material, finish and quantity help us price the work.'},
- {question:'What should I include in an RFQ?',answer:'Include the drawing and revision, a 3D model where available, material grade and condition, finish, quantity, critical features, inspection records and delivery destination. Identify any requirements that are still undecided.'},
- {question:'How long does production take?',answer:'Production takes 7–14 business days after drawing and order confirmation, including surface finishing. Shipping time is additional. The quotation sets the schedule for your quantity and requirements; sample reconstruction and drawing approval are separate stages.'},
- {question:'How are inspection requirements agreed?',answer:'The drawing identifies critical dimensions and their limits. We settle the measurement methods, sampling and records with you before production; achievable tolerances vary by feature and part.'},
- {question:'Can you work from a physical sample?',answer:'Yes. A sample can be the starting point. Wear, hidden features, material and function may need investigation before you approve the model and drawing. Reconstruction and drawing approval are separate from production.'},
+ {question:'Can I order a single part?',answer:'Yes. Orders start from 1 piece. Send the drawing, material, finish and quantity, and we’ll price it.'},
+ {question:'What should I include in an RFQ?',answer:'Send the drawing with its revision, and a 3D model if you have one. Add the material grade and condition, finish and quantity. Mark critical features, and list the inspection records, destination and anything still undecided.'},
+ {question:'How long does production take?',answer:'Production takes 7–14 business days once we confirm your drawing and order. That includes finishing, but not shipping time. See your quote for the schedule. Starting from a sample adds time.'},
+ {question:'How do you decide what to inspect?',answer:'Your drawing marks the critical dimensions and their limits. Before production, we’ll confirm measuring methods, sampling and records. Achievable tolerances vary by feature and part.'},
+ {question:'Can you work from a physical sample?',answer:'Yes. We may need to check wear, hidden features, material and function before you approve the rebuilt model and drawing. That work adds time before production.'},
 ];
 ---
 <div class="lp-home">
@@ -70,7 +70,7 @@ const faq=[
  </section>
  <aside class="lp-facts lp-container" aria-label="LZZ machining and factory facts" data-home-module="facts">
   <dl>
-   <div><dt>Alongside 3- &amp; 4-axis machining</dt><dd>5-axis</dd></div>
+   <div><dt>Plus 3- &amp; 4-axis machining</dt><dd>5-axis</dd></div>
    <div><dt>Machining &amp; supporting units</dt><dd>40+</dd></div>
    <div><dt>Production facility in Hangzhou</dt><dd>1,500 m²</dd></div>
    <div><dt>Dimensional inspection</dt><dd>CMM</dd></div>

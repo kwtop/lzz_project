@@ -23,8 +23,8 @@ export const teachingMountExample={
   {id:'C',face:'Long front side',purpose:'Provides the remaining side reference.'},
  ],
  features:[
-  {id:'F1',name:'H1 bore diameter',nominal:10,tolerance:0.02,sample:10.01,purpose:'Controls the size of the illustrated locating hole.',check:'A bore-size measurement checks this limit. It does not establish hole form or location.'},
-  {id:'F2',name:'H1 to H2 centre distance',nominal:20,tolerance:0.05,sample:20.03,purpose:'Controls the illustrated spacing between the two hole centres.',check:'Evaluate both hole centres in a consistent setup. This size check is not a complete position tolerance.'},
+  {id:'F1',name:'H1 bore diameter',nominal:10,tolerance:0.02,sample:10.01,purpose:'Controls the size of the locating hole.',check:'A bore-size measurement checks this limit. It does not check hole form or location.'},
+  {id:'F2',name:'H1 to H2 center distance',nominal:20,tolerance:0.05,sample:20.03,purpose:'Controls the spacing between the two hole centers.',check:'Measure both hole centers in the same setup. This spacing check is not a full position tolerance.'},
   {id:'F3',name:'Plate thickness',nominal:12,tolerance:0.05,sample:12.08,purpose:'Controls the distance from the underside mounting face to the opposite face.',check:'Measure in the stated final condition, then compare the reading with both limits.'},
  ] satisfies TeachingFeature[],
 };
@@ -41,7 +41,7 @@ export const featureRange=(feature:TeachingFeature)=>{const {lower,upper}=featur
 export const featureSample=(feature:TeachingFeature)=>fixed(feature.sample);
 export const teachingRelease=()=>{
  const failed=teachingMountExample.features.filter(feature=>!featurePasses(feature));
- return failed.length?`Hold release: ${failed.map(feature=>feature.id).join(', ')} ${failed.length===1?'is':'are'} outside ${failed.length===1?'its illustrated limit':'their illustrated limits'}`:'Within the illustrated limits';
+ return failed.length?`On hold: ${failed.map(feature=>feature.id).join(', ')} ${failed.length===1?'is':'are'} outside ${failed.length===1?'its illustrated limit':'their illustrated limits'}`:'Within the illustrated limits';
 };
 
 const xml=(text:string)=>text.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
@@ -61,7 +61,7 @@ export function renderTeachingDrawing():string {
  const datum=(id:string,x:number,y:number,path:string)=>`<g class="datum"><path d="${path}"/><rect x="${x}" y="${y}" width="32" height="30"/><text x="${x+16}" y="${y+22}" text-anchor="middle">${id}</text></g>`;
  return `<svg xmlns="http://www.w3.org/2000/svg" class="teaching-engineering-drawing" viewBox="0 0 940 940" width="940" height="940" role="img" aria-labelledby="example-title example-description">
  <title id="example-title">${example.id}: teaching mounting plate</title>
- <desc id="example-description">${xml(example.notice)} ${example.size.length} by ${example.size.width} by ${example.size.thickness} millimetres, ${example.material}. A is the underside, B the left side and C the front side. F1 is the H1 diameter, F2 the hole centre distance and F3 the thickness.</desc>
+ <desc id="example-description">${xml(example.notice)} ${example.size.length} by ${example.size.width} by ${example.size.thickness} millimeters, ${example.material}. A is the underside, B the left side and C the front side. F1 is the H1 diameter, F2 the hole center distance and F3 the thickness.</desc>
  <defs><marker id="dimension-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#252826"/></marker></defs>
  <style>.teaching-engineering-drawing text{fill:#252826;font:18px Arial,sans-serif;stroke:none}.teaching-engineering-drawing .heading{font-size:28px;font-weight:700}.teaching-engineering-drawing .small{font-size:16px}.teaching-engineering-drawing .outline{fill:#fff;stroke:#252826;stroke-width:2.5}.teaching-engineering-drawing .outline circle{fill:#F5F3EF}.teaching-engineering-drawing .centre{fill:none;stroke:#656660;stroke-width:1;stroke-dasharray:12 5 2 5}.teaching-engineering-drawing .dimension{fill:none;stroke:#252826;stroke-width:1.2}.teaching-engineering-drawing .measure{marker-start:url(#dimension-arrow);marker-end:url(#dimension-arrow)}.teaching-engineering-drawing .accent{fill:#AC4829;font-weight:700}.teaching-engineering-drawing .leader{fill:none;stroke:#AC4829;stroke-width:1.5}.teaching-engineering-drawing .datum path{fill:none;stroke:#252826;stroke-width:1.5}.teaching-engineering-drawing .datum rect{fill:#252826}.teaching-engineering-drawing .datum text{fill:#fff;font-weight:700}.teaching-engineering-drawing .note{fill:#656660}</style>
  <rect width="940" height="940" fill="#F5F3EF"/>

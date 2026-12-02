@@ -21,22 +21,22 @@ export const workshopQuestions=[
  {question:'How are packing and shipping arranged?',answer:'Specify vulnerable surfaces, threads, part identification and your delivery destination. Packing protection, transport arrangements and delivery responsibilities are agreed in the quotation. Past shipment photographs do not define the packing for your order.'},
 ];
 export const inspectionStages=[
- {title:'Drawing review',text:'We identify critical features and datums on the drawing revision.',agreement:'The inspection plan sets limits, methods and reports.'},
+ {title:'Drawing review',text:'We mark critical features and datums on your drawing revision.',agreement:'We then plan measuring methods and reports.'},
  {title:'First article',text:'We check the first part before the run.',agreement:'Production waits for your approval if the order requires it.'},
- {title:'In-process checks',text:'We check specified features during machining.',agreement:'The plan sets check points, sampling and how to handle deviations.'},
- {title:'Final inspection',text:'We check finished parts against the drawing and order.',agreement:'The plan sets checks before or after finishing and records for release.'},
+ {title:'In-process checks',text:'We check specified features during machining.',agreement:'We plan check points, sampling and how to handle deviations.'},
+ {title:'Final inspection',text:'We check finished parts against the drawing and order.',agreement:'We plan checks before and after finishing, and the records you receive.'},
 ];
 export const measurementMethods=[
  ['Positions & geometric features','Coordinate measuring machine (CMM)','Drawing datums, feature limits, support and measurement strategy.'],
  ['Heights & linear dimensions','Height gauges','The reference surface, setup and accessible features.'],
  ['Suitable profiles','Optical projectors','The profile, reference and measurement orientation.'],
- ['Threads, surface finish & special tests','Method set in the quotation','Required thread, roughness, coating-thickness or hardness checks and records.'],
+ ['Threads, surface finish & special tests','Method given in your quote','Required thread, roughness, coating-thickness or hardness checks and records.'],
 ];
 export const orderRecords=[
- ['Dimensional & first-article reports','Measured features, datums, limits, methods and results.','Drawing revision, part or batch reference, sampling and review details.'],
- ['Material records','Grade, condition and the traceability needed for the part.','Document type and availability confirmed in the quotation.'],
- ['Finishing documents','Finishing process, special tests and required records.','Part or batch reference and any checks after treatment.'],
- ['Surface & batch checks','Cosmetic faces, masking, edges and sampling.','Acceptance criteria and who approves any deviation.'],
+ ['Dimensional & first-article reports','Measured features with datums, limits, methods and results.','Reports name the drawing revision, part or batch, sample size and reviewer.'],
+ ['Material records','Grade, condition and the traceability your part needs.','Your quote confirms which documents we can supply.'],
+ ['Finishing documents','Finishing process, special tests and the records you need.','Shows part or batch reference and any post-treatment checks.'],
+ ['Surface & batch checks','Cosmetic faces, masking and edges on sampled parts.','Shows acceptance criteria and who signs off deviations.'],
 ];
 export const qualificationFields=[
  ['Legal entity','Hangzhou Lizhizao Precision Machinery Co., Ltd.'],

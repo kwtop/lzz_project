@@ -8,7 +8,7 @@ export const approvedNewsPlans:Record<string,NewsPlan>={
     "category": "Team life",
     "cover": "team-november-2025-01",
     "hero": "wide",
-    "intro": "A barbecue, a shared meal and time beside the water brought the LZZ team together on 30 November 2025. The photographs include the meal beneath a canopy and group portraits by the water and company activity banner.",
+    "intro": "A barbecue, a shared meal and time beside the water brought the LZZ team together on November 30, 2025. The photographs include the meal beneath a canopy and group portraits by the water and company activity banner.",
     "sections": [
       {
         "title": "A day beside the water",
@@ -34,7 +34,7 @@ export const approvedNewsPlans:Record<string,NewsPlan>={
     "category": "Workshop & events",
     "cover": "china-africa-summit-01",
     "hero": "wide",
-    "intro": "LZZ representatives attended the China-Africa West Lake Summit in Hangzhou on 19 November 2025. A company display introduced our custom machining services alongside examples of machined components.",
+    "intro": "LZZ representatives attended the China-Africa West Lake Summit in Hangzhou on November 19, 2025. A company display introduced our custom machining services alongside examples of machined components.",
     "sections": [
       {
         "title": "Introducing custom machining",
@@ -85,7 +85,7 @@ export const approvedNewsPlans:Record<string,NewsPlan>={
     "category": "Workshop & events",
     "cover": "australian-visit-03",
     "hero": "portrait",
-    "intro": "An Australian customer visited our Hangzhou workshop on 7 January 2025. The visit included a tour of the CNC machines and a discussion of machined components with the LZZ team.",
+    "intro": "An Australian customer visited our Hangzhou workshop on January 7, 2025. The visit included a tour of the CNC machines and a discussion of machined components with the LZZ team.",
     "sections": [
       {
         "title": "On the workshop floor",
@@ -111,7 +111,7 @@ export const approvedNewsPlans:Record<string,NewsPlan>={
     "category": "Team life",
     "cover": "team-2024-01",
     "hero": "wide",
-    "intro": "Umbrellas feature in the photographs from our 2024 team outing. The team travelled by coach, shared a meal and gathered beside the water for a portrait beneath the company banner.",
+    "intro": "Umbrellas feature in the photographs from our 2024 team outing. The team traveled by coach, shared a meal and gathered beside the water for a portrait beneath the company banner.",
     "sections": [
       {
         "title": "The journey and a shared meal",

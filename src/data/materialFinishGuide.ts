@@ -15,7 +15,7 @@ export const materialFinishGuide:Guide={
  title:'Material and finish requirements',
  intro:'A bore, sealing face or electrical contact may need a different treatment from the outside surface. Specify each working interface so material, machining, finishing and inspection all refer to the required finished condition.',
  visual:'materials',
- closing:'Discuss the material and finished interfaces',
+ closing:'Talk to us about material and finish',
  sections:[
   {
    id:'material-specification',aliases:['alloy-designation-title','section-1','section-2'],title:'Choose the material specification',

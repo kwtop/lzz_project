@@ -6,11 +6,11 @@ export type ProductSummary = {
 };
 type SummaryInput = [purpose:string, material:string, features:string, process:string, inspection:string, card:string];
 const drawingReview='Agree inspection methods and acceptance criteria for the features on your drawing.';
-export const gradeReview='Specify the material grade, condition and required material records for the order.';
+export const gradeReview='Tell us the material grade and condition, and any material certificates you need.';
 const entries:Record<string,SummaryInput> = {
  'custom-high-precision-cnc-milling-5-axis-machining-services-oem-odm': [
   'A circular component with a central opening, stepped bores and a pattern of smaller holes.',
-  'Material options: aluminum, stainless and carbon steel, copper, brass, titanium and engineering plastics.',
+  'Material options: Aluminum, stainless and carbon steel, copper, brass, titanium and engineering plastics.',
   'Central opening, stepped bores, face holes and machined circular surfaces.',
   '3-axis, 4-axis and 5-axis CNC milling.',
   drawingReview,'Stepped bores and a circular hole pattern'
@@ -24,7 +24,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'ultra-high-precision-machining-services': [
   'Impellers and complex housings with curved surfaces and internal features.',
-  'Material options: titanium, Inconel and hardened stainless steel. Confirm the grade for your part.',
+  'Material options: Titanium, Inconel and hardened stainless steel. Tell us the grade for your part.',
   'Contoured blades, deep pockets and complex multi-axis geometry.',
   'Continuous 5-axis machining for curved surfaces and deep cavities with fewer setups.',
   'Agree tolerances for each critical feature, measurement methods and the inspection records you need.',
@@ -44,21 +44,21 @@ const entries:Record<string,SummaryInput> = {
  ],
  'custom-oem-cnc-turning-manufacturer': [
   'Rotational components for fluid systems, instruments and motors.',
-  'Material options include stainless steel, aluminum, brass, copper and engineering plastics.',
+  'Material options: Stainless steel, aluminum, brass, copper and engineering plastics.',
   'Shafts, fittings, flanges, bushings and threaded housings.',
   'CNC turning and mill-turn operations for side holes and slots.',
   drawingReview,'Turned shafts, bushings & threaded housings'
  ],
  'custom-rotary-cylindrical-components': [
   'Rotary components that combine turned forms with off-axis features.',
-  'Material options include aluminum, stainless steel, brass and copper.',
+  'Material options: Aluminum, stainless steel, brass and copper.',
   'Internal and external threads, cross-holes, flats and slots.',
   'Integrated turning, drilling, threading and milling.',
   drawingReview,'Mill-turn parts · cross-holes, flats & slots'
  ],
  'custom-oem-cnc-turned-fittings-connectors-and-flanges-manufacturer': [
   'Fittings, adapters and couplings for fluid, instrumentation and mechanical connections.',
-  'Material options include brass, copper, stainless steel and aluminum.',
+  'Material options: Brass, copper, stainless steel and aluminum.',
   'Hose barbs, threaded adapters, flanges, sealing faces and internal grooves.',
   'CNC turning with cross-drilling, milled flats, hex features and grooves.',
   'Thread standards, gauges and sealing requirements must be confirmed for your application.',
@@ -66,7 +66,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'full-service-cnc-milling-solutions-custom-metal-parts-manufacturer-with-finishing': [
   'Milled metal parts with specified dimensions and surface finishes.',
-  'Material options include aluminum, stainless steel and brass.',
+  'Material options: Aluminum, stainless steel and brass.',
   'Blocks, brackets and housings with functional or cosmetic surfaces.',
   'CNC milling.',
   'The listing includes dimensional checks after finishing. Specify the features to measure.',
@@ -94,7 +94,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'custom-automotive-performance-parts-manufacturer-and-aluminum-intercooler-prototype-supplier': [
   'Intercooler and cooling-system prototypes for vehicle fitment development.',
-  'Aluminum 6061 and 3003 options. Confirm the grade for each component.',
+  'Aluminum 6061 and 3003 options. Tell us the grade for each component.',
   'End tanks, inlet and outlet ports, cooling cores and welded joints.',
   'CNC machining combined with TIG welding.',
   'The listing includes pressure testing. Agree the test pressure, procedure and acceptance criteria for your assembly.',
@@ -142,7 +142,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'custom-cnc-machined-castings-transmission-housings-pump-bodies': [
   'Finish machining of transmission housings and pump bodies. The casting condition and available machining allowance are checked before machining.',
-  'Specify the casting alloy and condition of the supplied blank.',
+  'Casting alloy, grade and blank condition, as you specify.',
   'Internal splines, gear features, fluid channels and sealing flanges.',
   'CNC finish machining, with sample scanning and reverse engineering support.',
   'The listed checks cover first-article through pre-shipment inspection and CMM verification. Agree the checks for your housing.',
@@ -150,7 +150,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'custom-cnc-turned-stainless-steel-components-manufacturer-and-precision-shaft-supplier': [
   'Shafts, valve stems and control components for industrial and marine hardware.',
-  'Stainless steel options include 304, 316L and 17-4PH.',
+  'Material options: 304, 316L and 17-4PH stainless steel.',
   'Cylindrical fits, threads, flanges, cross-holes and milled flats.',
   'CNC turning and live-tooling operations.',
   'Confirm diameter, runout, thread gauges and surface acceptance requirements.',
@@ -158,7 +158,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'custom-oem-cnc-machined-non-metallic-components-insulating-parts': [
   'Non-metallic components for electrical insulation, instrumentation and material handling.',
-  'Engineering polymers and composites; specify the required grade.',
+  'Polymer or composite grade, as you specify.',
   'Slots, pockets, drilled plates, insulating barriers and wear components.',
   'CNC machining from sheet, rod and block stock.',
   'Specify the required material properties and dimensions, then agree the inspection criteria.',
@@ -174,7 +174,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'oem-precision-cnc-machined-casting-housing-structural-enclosures': [
   'Cast structural housings with mating surfaces and internal mechanical interfaces.',
-  'Specify the casting alloy grade and blank condition.',
+  'Casting alloy, grade and blank condition, as you specify.',
   'Internal ribs, deep cavities, bearing bores and mounting points.',
   'Multi-axis milling and boring with casting-specific fixturing.',
   'The listing includes CMM dimensional checks. Agree the datums and required reports.',
@@ -182,7 +182,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'oem-precision-cnc-machined-casting-housings': [
   'Transmission and pump housings requiring machining after casting.',
-  'Specify the casting alloy, blank and material condition.',
+  'Casting alloy, grade and blank condition, as you specify.',
   'Internal splines, reinforced ribs, central bores and mating faces.',
   'CNC milling and boring, with sample scanning and reverse engineering support.',
   'The listed inspection stages are first-article, in-process, final and pre-shipment checks.',
@@ -190,7 +190,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'precision-cnc-machined-castings-custom-oem-housings': [
   'Custom cast housings and structural components prepared for assembly.',
-  'Agree the casting material and grade for the project.',
+  'Casting alloy, grade and blank condition, as you specify.',
   'Sealing faces, bearing fits, mounting points and tapped holes.',
   'Finish milling, boring, drilling and tapping.',
   'The listing includes CMM inspection and standard gauging. Confirm the drawing datums and inspection plan.',
@@ -198,7 +198,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'precision-cnc-machined-castings-manufacturer': [
   'Transmission and pump castings with internal splines, flow paths and machined flanges. Tool and measurement access must be planned for the internal features.',
-  'Metal castings; specify the alloy grade and blank condition.',
+  'Casting alloy, grade and blank condition, as you specify.',
   'Internal splines, gear features, flow paths and flange surfaces.',
   'CNC boring and milling, with reverse engineering from a sample.',
   'The listing includes material verification and CMM dimensional checks. Agree the checks your order needs.',
@@ -206,7 +206,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'precision-cnc-machining-for-complex-plastic-geometries-and-tight-tolerances': [
   'Plastic components for instrumentation, automation and fluid-management equipment.',
-  'Specify the engineering polymer grade, fillers and stock condition.',
+  'Polymer grade, fillers and stock condition, as you specify.',
   'Thin walls, deep pockets, multi-axis holes and mating surfaces.',
   'CNC machining with low-stress fixturing and thermal management.',
   'Confirm dimensional, surface and stability criteria for the selected polymer.',
@@ -214,7 +214,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'precision-cnc-turned-brass-components-manufacturer-and-copper-parts-supplier': [
   'Fittings, electrical contacts and connectors in copper and brass alloys.',
-  'C36000 brass, tellurium copper and other copper/brass options; confirm the alloy for your part.',
+  'C36000 brass, tellurium copper and other copper/brass options. Tell us the alloy for your part.',
   'Threads, inserts, cylindrical fittings, busbars and heat-sink features.',
   'CNC turning, milling, multi-axis machining and casting finishing.',
   'The listing includes thread gauging and dimensional checks. Confirm the acceptance limits.',
@@ -222,7 +222,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'precision-low-volume-cnc-machining-manufacturer-and-hmlv-components-supplier': [
   'Pilot batches and high-mix, low-volume parts for the transition from prototypes to production.',
-  'Aluminum and cast-blank machining options. Confirm the material for each part.',
+  'Material options: Aluminum bar or cast blanks. Tell us the material for each part.',
   'Structural housings, cylindrical features, mating faces and bores.',
   'CNC milling, turning, 5-axis machining and secondary casting machining.',
   'The listing describes batch process control. Agree first-article checks and sampling requirements.',
@@ -230,7 +230,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'precision-machining-for-functional-plastic-blocks-structural-components': [
   'A circular plastic form with a central bore, four surrounding holes and repeated curved edge recesses.',
-  'Specify the polymer grade, fillers and stock condition.',
+  'Polymer grade, fillers and stock condition, as you specify.',
   'Central bore, four-hole pattern, curved working edges and full thickness.',
   'CNC machining with the exact polymer and working geometry reviewed from the drawing.',
   'Confirm bore size, hole positions, thickness and working-edge profile under agreed measurement conditions.',
@@ -238,7 +238,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'precision-small-batch-cnc-milling-manufacturer-for-complex-aluminum-enclosures': [
   'Aluminum enclosures with compound-angle features for prototypes and small production runs. The starting stock may be billet or a casting.',
-  'Aluminum; specify the stock grade, temper and condition.',
+  'Aluminum grade and temper, as you specify.',
   'Deep pockets, thin walls, compound angles and mating faces.',
   'CNC milling, turning, 5-axis machining and cast-blank finishing.',
   'The listing includes probing and dimensional checks. Agree flatness limits and batch sampling criteria.',
@@ -246,7 +246,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'precision-stainless-steel-cnc-turned-parts-manufacturer-and-316l-components-supplier': [
   'Stainless steel shafts, valves, fasteners and fittings.',
-  'Stainless steel options include 303, 304, 316L and 17-4PH.',
+  'Material options: 303, 304, 316L and 17-4PH stainless steel.',
   'Slender shafts, bearing fits, internal threads and external threads.',
   'CNC turning.',
   'Confirm thread gauging, dimensions and surface requirements for the selected grade.',
@@ -254,7 +254,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier': [
   'Indexing plungers, locking pins and turned control hardware.',
-  'Stainless steel options include 304, 316L and 17-4PH.',
+  'Material options: 304, 316L and 17-4PH stainless steel.',
   'Shafts, flanges, locking features, threads, cross-holes and flats.',
   'CNC turning with live-tooling operations.',
   'Confirm alignment, functional fit, thread gauging and required surface finish.',
@@ -262,7 +262,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'small-batch-cnc-machining-manufacturer-complex-aluminum-housings': [
   'Short-run aluminum housings for industrial and electronic applications, with deep cavities, sealing faces and lid or gasket interfaces.',
-  'Specify the aluminum alloy, temper and stock form.',
+  'Aluminum alloy, temper and stock form, as you specify.',
   'Deep internal cavities, thin walls, sealing faces and mounting features.',
   'CNC milling.',
   'The listing describes batch process control. Agree flatness limits and dimensional inspection criteria.',
@@ -270,7 +270,7 @@ const entries:Record<string,SummaryInput> = {
  ],
  'small-batch-cnc-machining-manufacturer-precision-aluminum-components-hmlv': [
   'Mixed-material custom parts for pilot runs and high-mix small batches. Specify the material for each part number.',
-  'Material options include aluminum 6061/7075, stainless steel 304/316, brass and engineering plastics.',
+  'Material options: Aluminum 6061/7075, stainless steel 304/316, brass and engineering plastics.',
   'Custom components grouped into repeat small-batch production.',
   'CNC machining with part-specific programming and fixtures.',
   'The listing includes first-article reports and in-process checks. Agree the report contents and parts to sample.',

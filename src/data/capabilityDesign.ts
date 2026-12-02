@@ -17,30 +17,30 @@ export const capabilityArtwork={
  sample:art('/media/capabilities-section-20261014/sample-definition','a generic housing beside schematic drawing views and a caliper','Sample, drawing views and measurement inputs.'),
 };
 const turningPlan:ServicePlan={
- title:'CNC Turning Services',exampleHeading:'Turned forms, different working interfaces',exampleIntro:'Compare off-axis holes with threaded connections on turned bodies.',
+ title:'CNC Turning Services',exampleHeading:'Turned forms, different mating features',exampleIntro:'Off-axis holes and threaded connections on turned bodies.',
  materials:[
-  {name:'Aluminum',grades:'6061, 7075; specify the temper.',finish:'As-machined, polishing or anodizing.',review:'Identify fitted areas to protect and dimensions to check after anodizing.'},
-  {name:'Stainless steel',grades:'303, 304 or 316L; specify the standard and condition.',finish:'Fine-turned surfaces, polishing, passivation or electropolishing.',review:'Mark bearing and sealing surfaces; request any material or treatment records.'},
-  {name:'Copper & brass',grades:'Examples include C11000 copper and C36000 brass.',finish:'Polishing or compatible protective plating.',review:'Define contact or seal areas, material restrictions and final dimensions after plating.'},
-  {name:'Engineering plastics',grades:'POM, PTFE or PEEK; specify the exact polymer grade.',finish:'Machined surfaces with specified edge quality and cleaning.',review:'State conditioning or measurement-temperature requirements for fitted dimensions.'},
+  {name:'Aluminum',grades:'6061 or 7075, with the temper.',finish:'As-machined, polishing or anodizing.',review:'Fitted areas to protect, and dimensions to check after anodizing.'},
+  {name:'Stainless steel',grades:'303, 304 or 316L, with the standard and condition.',finish:'Fine-turned surfaces, polishing, passivation or electropolishing.',review:'Bearing and sealing surfaces, and any material or treatment records you need.'},
+  {name:'Copper & brass',grades:'Examples include C11000 copper and C36000 brass.',finish:'Polishing or compatible protective plating.',review:'Contact or seal areas, material restrictions and final dimensions after plating.'},
+  {name:'Engineering plastics',grades:'POM, PTFE or PEEK, with the exact polymer grade.',finish:'Machined surfaces with specified edge quality and cleaning.',review:'State conditioning or measurement-temperature requirements for fitted dimensions.'},
  ],
- geometry:{title:'One axis, several working features',text:'Relate fitted diameters, shoulders and the bore to a common datum scheme. Show where threads, grooves and secondary holes must sit relative to those datums.',stem:'/media/turning-reading-20261014/turned-features',alt:'a stepped tubular component with an axial bore, groove, external thread and cross-hole',caption:'Typical turned geometry. '},
+ geometry:{title:'One axis, several fitted features',text:'Relate fitted diameters, shoulders and the bore to a common datum scheme. Show where threads, grooves and secondary holes must sit relative to those datums.',stem:'/media/turning-reading-20261014/turned-features',alt:'a stepped tubular component with an axial bore, groove, external thread and cross-hole',caption:'Typical turned geometry. '},
  checks:[
-  {feature:'Diameters & axial lengths',drawing:'Working diameters, bore depths, shoulder positions and mating fits.',inspection:'Dimensional checks against drawing limits and agreed measurement conditions.'},
+  {feature:'Diameters & axial lengths',drawing:'Fitted diameters, bore depths, shoulder positions and mating fits.',inspection:'Dimensional checks against drawing limits and confirmed measuring conditions.'},
   {feature:'Datum axis & runout',drawing:'Datum references, surfaces sharing an axis and geometric controls for assembly.',inspection:'Agree how the part is located and which runout or positional results are recorded.'},
-  {feature:'Threads & engagement',drawing:'Complete thread designation, length and mating connection. NPT, BSPT and metric are separate specifications.',inspection:'Confirm the appropriate thread gauge, engagement and acceptance requirements.'},
-  {feature:'Sealing surfaces & edges',drawing:'Surface texture, grooves, edge conditions and post-treatment dimensions.',inspection:'Agree dimensional and surface checks; define leak tests and application approvals separately.'},
+  {feature:'Threads & engagement',drawing:'Complete thread designation, length and mating connection. NPT, BSPT and metric are different standards.',inspection:'Thread gauge, engagement and acceptance requirements.'},
+  {feature:'Sealing surfaces & edges',drawing:'Surface texture, grooves, edge conditions and post-treatment dimensions.',inspection:'Dimensional and surface checks. Leak tests and application approvals aren’t included.'},
  ],
  workflowTitle:'Turning, secondary machining, finished features',workflowIntro:'The source photographs show a turning setup, a subsequent milling operation and turned component forms.',
  steps:[
-  {title:'Turn the rotational features',text:'The workpiece rotates while the tool forms diameters, shoulders, bores and grooves. Material, stock size and clamping access guide the setup.',photo:'turning-operation',caption:'CNC turning at LZZ: workpiece, turret and coolant.'},
-  {title:'Machine the off-axis features',text:'Cross-holes, flats and slots may use live tooling or a subsequent milling setup. Their positions are controlled from the turned datums.',photo:'turn-mill-operation',caption:'A turned component located for a subsequent milling operation.'},
+  {title:'Turn the rotational features',text:'The part spins while the tool cuts diameters, shoulders, bores and grooves. We set up around the material, stock size and clamping access.',photo:'turning-operation',caption:'CNC turning at LZZ: workpiece, turret and coolant.'},
+  {title:'Machine the off-axis features',text:'Cross-holes, flats and slots use live tooling or a second milling setup. We position them from the turned datums.',photo:'turn-mill-operation',caption:'A turned component located for a subsequent milling operation.'},
   {title:'Review the finished features',text:'Agree the drawing revision, inspection items and required records. Define finishing and deburring around the working surfaces.',photo:'turning-parts',caption:'Turned forms from the workshop archive; the order drawing defines acceptance.'},
  ],
  questions:[
   {question:'Can I order one turned part?',answer:'Yes. Orders start at 1 piece. Send the drawing, material and finish requirements so we can review the scope and prepare a quotation.'},
-  {question:'What sizes and tolerances can you machine?',answer:'Send the finished dimensions, stock size, material and critical tolerances. Maximum turning size and achievable limits are reviewed against the drawing, workholding, tool access and inspection method.'},
-  {question:'Can turned parts include cross-holes and flats?',answer:'Yes. Depending on the geometry, these features may use live tooling or a secondary milling operation. Locate them relative to the turned datum axis and include access constraints.'},
+  {question:'What sizes and tolerances can you machine?',answer:'Send the finished dimensions, stock size, material and critical tolerances. We check maximum size and achievable limits against your drawing, workholding, tool access and how we’ll measure.'},
+  {question:'Can turned parts include cross-holes and flats?',answer:'Yes. Depending on the geometry, we use live tooling or a second milling operation. Dimension them from the turned datum axis and note any access limits.'},
   {question:'What should I send for a CNC turning quote?',answer:'Include the current model and dimensioned drawing, material grade and condition, quantity per release, finish and delivery destination. Add mating-part information, thread specifications and inspection or functional-test requirements.'},
  ],rfqTitle:'Request a CNC turning quote',
 };

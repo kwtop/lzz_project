@@ -20,7 +20,7 @@ export const procurementGuideEntries:{slug:string;title:string;description:strin
    ])},
    {id:'unresolved-items',title:'Resolve exceptions before awarding the order',visual:'inspection',html:'<p>Ask for written confirmation of missing items. Keep the original requirement, proposed exception and agreed decision together, especially when a finish or inspection record is omitted from the quote.</p><p>Total cost includes separately quoted charges and delivery responsibilities. Ask for a revised quote for unpriced items instead of estimating an allowance. An earlier sample approval may need review if the drawing or material changes.</p>',links:[['Review inspection planning','/factory/#quality'],['Plan sample approval','/resources/ordering/machined-prototype-approval-checklist/']]},
    {id:'quote-record',title:'Keep the agreed scope with the order',html:'<p>Keep the accepted quotation reference and date with the drawing revision, quantity, approved exceptions and delivery basis. The agreement should explain how later changes affect price, schedule and acceptance. LZZ’s order process follows these decisions from drawing review through delivery.</p>',links:[['How we work','/about/how-we-work/']]},
-  ],closing:'Discuss the scope of your quote'}
+  ],closing:'Check what your quote should cover'}
  },
  {
   slug:'critical-features-cnc-drawing',title:'How to specify critical features on a CNC drawing',category:'Drawing guide',

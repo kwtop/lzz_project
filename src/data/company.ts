@@ -13,10 +13,10 @@ export const homeFacts=[
  {value:'≈100,000',label:'Parts / month · reference capacity'},
 ];
 export const companyHistory=[
- {title:'Founded in 2017',text:'LZZ began making precision CNC machined parts for domestic equipment manufacturers.'},
+ {title:'Founded in 2017',text:'LZZ began making precision CNC machined parts for equipment manufacturers in China.'},
  {title:'Expanded machining capacity',text:'We added milling and turning equipment, including multi-axis machines, for a wider range of industrial parts.'},
  {title:'First-article and production inspection',text:'We introduced first-article checks and inspections during production and before shipment.'},
- {title:'Additional inspection equipment',text:'A CMM, height gauges and optical projectors expanded our dimensional inspection capabilities.'},
+ {title:'Additional inspection equipment',text:'We added a CMM, height gauges and optical projectors to expand dimensional inspection.'},
  {title:'Overseas customers',text:'We expanded our OEM/ODM machining services to customers in Asia, North America and Europe.'},
 ];
 // Original website logos; not verification of a current customer relationship.

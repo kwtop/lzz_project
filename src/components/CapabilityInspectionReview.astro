@@ -14,7 +14,7 @@ import ReadMore from './ReadMore.astro';
   <div class="inspection-review-intro"><h2>{title}</h2><p>{intro}</p>{Astro.slots.has("links")&&<div class="inspection-review-links"><slot name="links"/></div>}</div>
   <CapabilityEvidence id="cmm-room" caption="LZZ CMM. Check measurement range and current calibration for your features." sizes="(max-width:767px) calc(100vw - 40px), (max-width:960px) calc(100vw - 64px), (max-width:1220px) calc((100vw - 144px) / 2), 538px"/>
  </header>
- <ReadMore preview={checks.map(row=>row.feature)}><table class="rd-table rd-stacked" id="capability-scope"><thead><tr><th scope="col">Feature</th><th scope="col">Specify on the drawing</th><th scope="col">Agree before production</th></tr></thead><tbody>{checks.map(row=><tr><th scope="row">{row.feature}</th><td data-label="Drawing">{row.drawing}</td><td data-label="Before production">{row.inspection}</td></tr>)}</tbody></table>
+ <ReadMore preview={checks.map(row=>row.feature)}><table class="rd-table rd-stacked" id="capability-scope"><thead><tr><th scope="col">Feature</th><th scope="col">Specify on the drawing</th><th scope="col">Confirm before production</th></tr></thead><tbody>{checks.map(row=><tr><th scope="row">{row.feature}</th><td data-label="Drawing">{row.drawing}</td><td data-label="Before production">{row.inspection}</td></tr>)}</tbody></table>
  <slot/>
  {hasContext&&<div class="inspection-review-context">{questions.length>0&&<div class="inspection-review-questions">{questions.map(q=><div><h3>{q.question}</h3><p>{q.answer}</p></div>)}</div>}<CapabilityApplications slug={page.slug}/></div>}</ReadMore>
 </section>

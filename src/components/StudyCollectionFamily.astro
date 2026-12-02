@@ -23,7 +23,7 @@ const paired=support.length===1;
  <div class:list={['pc-layout',{'pc-layout--paired':paired}]}>
   <div class="pc-primary"><ProductsFigure {...primary} eager={first} sizes="(max-width:900px) calc(100vw - 40px), (max-width:1200px) 48vw, 570px" sourceHref={clipImage?originalClip?.src:undefined} sourceLabel={clipImage?'View original clip':undefined} showSourceLink={Boolean(clipImage)}/>{paired&&<ProductsFigure {...photo(support[0])} sizes="(max-width:900px) calc(100vw - 40px), 555px"/>}</div>
   <div class="pc-reading"><dl class="pc-fields">
-   <div><dt>Material specification</dt><dd>{info.material}{f.id==='ptfe'&&' Specify solid PTFE, a coated substrate or a separate covering. Coated or covered parts need a substrate or core specification, thickness and bonding requirements.'}</dd></div>
+   <div><dt>Material specification</dt><dd>{info.material}{f.id==='ptfe'&&' Tell us if you need solid PTFE, a PTFE coating or a PTFE cover. For coated or covered parts, also send the core material, thickness and bonding requirements.'}</dd></div>
    <div><dt>Drawing requirements</dt><dd>{info.drawing}</dd></div>
    <div><dt>Acceptance checks</dt><dd>{polish.familyAcceptance?.[f.id]||info.inspection}</dd></div>
 

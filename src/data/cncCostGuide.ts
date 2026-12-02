@@ -18,7 +18,7 @@ export const cncCostGuide:Guide={
  title:cncCostMetadata.title,
  intro:"A small part can cost more to machine than a larger, simpler one because it needs more setup, cutting or inspection work. Compare quotes with finishing and delivery included in the scope.",
  visual:'drawing',
- closing:'Discuss the cost drivers in your part',
+ closing:'What drives the cost of your part?',
  sections:[
   {
    id:'cost-breakdown',title:'What a CNC machining quote includes',

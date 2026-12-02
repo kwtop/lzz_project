@@ -20,7 +20,7 @@ export const engineeringCases:EngineeringCase[]=[
     "workpiece": "The workshop photograph shows access around a rotary assembly. For a similar component, holes and contours on different faces need both a usable tool direction and references that remain meaningful after rotation.",
     "setup": "The workpiece is held in front of a rotary assembly, with spindle access from above. Tool reach and clearance around the fixture need to be checked for each face before the machining sequence is confirmed.",
     "visible": "The separate component photographs show machined pockets, contoured edges and repeated hole patterns.",
-    "inspection": "A common datum alignment makes positions and profiles on different faces comparable. The drawing establishes those relationships; the agreed report identifies which were evaluated.",
+    "inspection": "Measuring every face from the same datums lets us compare positions and profiles across faces. Your drawing sets those relationships, and the report lists the ones we checked.",
     "relatedCapabilities": [
       "5-axis-cnc-machining",
       "cnc-milling-service"
@@ -39,7 +39,7 @@ export const engineeringCases:EngineeringCase[]=[
     "workpiece": "The original workshop photograph records a subsequent milling setup. For a new component, its turned bore or diameter and shoulder may provide practical references, while the drawing defines which features actually control assembly.",
     "setup": "A turned part is located for a subsequent milling operation. Review the milled features relative to the turned datum before selecting the holding method and machining sequence.",
     "visible": "The circular parts combine internal bores with machined details around their outer form.",
-    "inspection": "The finished interface connects turned and milled features. Its size, position and edge requirements need separate evaluation against the released drawing.",
+    "inspection": "The finished part joins turned and milled features. We check size, position and edges against your released drawing.",
     "relatedCapabilities": [
       "cnc-turning-service",
       "cnc-milling-service"
@@ -77,7 +77,7 @@ export const engineeringCases:EngineeringCase[]=[
     "workpiece": "The original photograph shows a recessed component beneath the spindle. Enlarging the cavity provides more room for the contents, but leaves less material in the walls. Pocket depth and the surrounding features also limit the available cutter approach.",
     "setup": "The component is held beneath a CNC spindle. Pocket depth, internal corner radii and clamping surfaces determine tool access; these need review against the actual model.",
     "visible": "The machined components combine recessed areas, flat faces and mounting details.",
-    "inspection": "Pocket dimensions describe the cavity; bore fits and mounting relationships establish the interfaces. Both matter, but they require different results.",
+    "inspection": "Pocket dimensions tell you about the cavity. Bore fits and mounting positions tell you whether the part fits its assembly. Both need checking, in different ways.",
     "relatedCapabilities": [
       "cnc-milling-service",
       "aluminum-cnc-parts"
@@ -96,7 +96,7 @@ export const engineeringCases:EngineeringCase[]=[
     "workpiece": "The workshop photograph records a component held for milling. For a similar drawing, the mounting contacts, bore relationships and accessible orientations determine where the setup can locate and support the part.",
     "setup": "The part is held below the spindle to machine the accessible faces. For multiple orientations, we plan the locating datums and setup sequence from the model before quoting.",
     "visible": "Several components share a similar block-shaped form, with machined faces and openings.",
-    "inspection": "The bore pattern must relate to the mounting surfaces as well as meet its individual sizes. The final condition and evaluation references make those results useful.",
+    "inspection": "Each bore must be the right size and in the right place relative to the mounting faces. We measure the finished part from the drawing datums.",
     "relatedCapabilities": [
       "cnc-milling-service",
       "low-volume-production"
@@ -116,7 +116,7 @@ export const engineeringCases:EngineeringCase[]=[
     "workpiece": "The original workshop image shows the panel across the machine table with its internal face accessible from above. A new enclosure needs its actual dimensions, supported regions and permitted clamp contacts defined before the route can be assessed.",
     "setup": "The panel rests across the machine table beneath the spindle, with access to the internal face from above. For a similar enclosure, we check support points and clamping areas before planning tool reach and the order of operations.",
     "visible": "The panels have internal recesses, machined face patterns and narrow edge features. The paired view compares their two faces, while the workshop video provides a closer look at the overall form.",
-    "inspection": "Panel support and surface condition are part of a meaningful flatness result. Mounting-hole positions and mating edges then need evaluation from the drawing references.",
+    "inspection": "A flatness result only means something if you know how the panel was supported. We then check mounting holes and mating edges from the drawing datums.",
     "relatedCapabilities": [
       "cnc-milling-service",
       "aluminum-cnc-parts"

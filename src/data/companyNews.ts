@@ -15,10 +15,10 @@ export const companyNews:Resource[]=[
  news('team-november-2025',{
   slug:'november-2025-hangzhou-lizhizao-group-activity',
   title:"LZZ Team Barbecue and Outing, November 2025",category:'Company news',
-  eventDate:'2025-11-30',eventDateLabel:'30 November 2025',
+  eventDate:'2025-11-30',eventDateLabel:'November 30, 2025',
   description:"Photographs from the LZZ team outing on 30 November 2025: a barbecue, a shared meal and group portraits beside the water.",
   source:'https://www.lzz-cnc.com/article/November-2025:-Hangzhou-Lizhizao-Group-Activity',
-  html:`<p>A barbecue, a shared meal and time beside the water brought the LZZ team together on 30 November 2025. The photographs include the meal beneath a canopy and group portraits by the water and company activity banner.</p>
+  html:`<p>A barbecue, a shared meal and time beside the water brought the LZZ team together on November 30, 2025. The photographs include the meal beneath a canopy and group portraits by the water and company activity banner.</p>
   <h2>A shared meal outdoors</h2><p>The day included food prepared at the barbecue and a meal beneath a canopy.</p>
   <h2>Photographs from the team day</h2>${gallery('team-november-2025')}
   <p>Learn more about the company on our <a href="/about/">About LZZ</a> page, or see the <a href="/factory/">workshop where the team works</a>.</p>`,
@@ -26,9 +26,9 @@ export const companyNews:Resource[]=[
  news('china-africa-summit',{
   slug:'china-africa-west-lake-summit-2025',
   title:"LZZ at the China-Africa West Lake Summit 2025",category:'Company news',
-  eventDate:'2025-11-19',eventDateLabel:'19 November 2025',
+  eventDate:'2025-11-19',eventDateLabel:'November 19, 2025',
   description:"LZZ representatives attended the China-Africa West Lake Summit in Hangzhou on 19 November 2025, displaying custom machining services and part examples.",
-  html:`<p>LZZ representatives attended the China-Africa West Lake Summit in Hangzhou on 19 November 2025. A company display introduced our custom machining services alongside examples of machined components.</p>
+  html:`<p>LZZ representatives attended the China-Africa West Lake Summit in Hangzhou on November 19, 2025. A company display introduced our custom machining services alongside examples of machined components.</p>
   <h2>Introducing LZZ’s machining services</h2><p>The gallery shows LZZ representatives beside the company display and event backdrop, with views of the conference hall.</p><p>For a closer look at the work introduced at the event, explore our <a href="/capabilities/">machining capabilities</a> and <a href="/machined-parts/">part examples</a>.</p>
   <h2>Photographs from the event</h2>${gallery('china-africa-summit')}
   <p>Read more about <a href="/about/">LZZ and its Hangzhou workshop</a>.</p>`,
@@ -46,9 +46,9 @@ export const companyNews:Resource[]=[
  news('australian-visit',{
   slug:'australian-customer-workshop-visit-january-2025',
   title:"Australian Customer Visits LZZ’s CNC Workshop",category:'Company news',
-  eventDate:'2025-01-07',eventDateLabel:'7 January 2025',
+  eventDate:'2025-01-07',eventDateLabel:'January 7, 2025',
   description:"An Australian customer visited the LZZ CNC workshop in Hangzhou on 7 January 2025 to tour the machines and discuss machined components.",
-  html:`<p>An Australian customer visited our Hangzhou workshop on 7 January 2025. The visit included a tour of the CNC machines and a discussion of machined components with the LZZ team.</p>
+  html:`<p>An Australian customer visited our Hangzhou workshop on January 7, 2025. The visit included a tour of the CNC machines and a discussion of machined components with the LZZ team.</p>
   <h2>From the machines to the parts</h2><p>The customer and team examined a component on the workshop floor and also discussed a part at a table. The photographs below record the tour and part review.</p>
   <h2>Photographs from the visit</h2>${gallery('australian-visit')}
   <p>See more of <a href="/factory/">our machining workshop</a> and the <a href="/machined-parts/machining-examples/">process studies photographed on the production floor</a>.</p>`,
@@ -58,7 +58,7 @@ export const companyNews:Resource[]=[
   title:"LZZ Team Outing in 2024: A Rainy Day Together",category:'Company news',
   eventDate:'2024',eventDateLabel:'2024',
   description:"The LZZ team travelled by coach for an outing in 2024, sharing a meal and gathering with umbrellas for photographs beside the water.",
-  html:`<p>Umbrellas feature in the photographs from our 2024 team outing. The team travelled by coach, shared a meal and gathered beside the water for a portrait beneath the company banner.</p>
+  html:`<p>Umbrellas feature in the photographs from our 2024 team outing. The team traveled by coach, shared a meal and gathered beside the water for a portrait beneath the company banner.</p>
   <h2>A day away from the machines</h2><p>The gallery follows the coach trip and meal, with a group portrait on a bridge. Later photographs show the team walking through the visitor area and stopping at the bumper cars.</p>
   <h2>Photographs from the outing</h2>${gallery('team-2024')}
   <p>Learn more <a href="/about/">about LZZ</a>, including the company’s history and workshop.</p>`,

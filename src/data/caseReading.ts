@@ -14,7 +14,7 @@ export const caseReading:Record<string,CaseReading>={
     "title": "Five-Axis Machining for Multi-Face CNC Parts",
     "focus": "Access to angled faces and side openings",
     "inspectionFocus": "Feature positions and profiles from common datums",
-    "partHeading": "Reach the faces without losing their relationship",
+    "partHeading": "Reaching every face from one set of datums",
     "partPoints": [
       {
         "title": "What the photographs show",
@@ -74,19 +74,19 @@ export const caseReading:Record<string,CaseReading>={
       }
     ],
     "rfq": [
-      "Current model and controlled drawing revision",
+      "Current model and drawing revision",
       "Finished and blank dimensions, weight and clamping limits",
       "Common datums, feature positions and surface profiles",
       "Material, condition, finish and quantity",
       "Measurement method, sampling and required reports",
-      "Delivery destination and requested date"
+      "Destination and requested date"
     ]
   },
   "turning-then-milling-cylindrical-parts": {
     "title": "Turning Then Milling: Locating Off-Axis CNC Features",
     "focus": "Off-axis features located from the turned body",
     "inspectionFocus": "Diameters, runout and milled-feature positions",
-    "partHeading": "The bore locates radially; a face locates axially",
+    "partHeading": "Locating from the turned bore and face",
     "partPoints": [
       {
         "title": "What the photographs show",
@@ -137,8 +137,8 @@ export const caseReading:Record<string,CaseReading>={
         "answer": "Their positions may control assembly with the bore, diameter or shoulder. The drawing must define those relationships so the second setup and inspection can use consistent datums."
       },
       {
-        "question": "Does this study show a live-tooling operation?",
-        "answer": "A separate milling operation and live-tooling work on a turning center are different routes. The original photograph records a subsequent milling setup. For a new component, access, workholding and the required feature relationships determine whether either route is suitable."
+        "question": "Is this a live-tooling operation?",
+        "answer": "No. The photo shows a separate milling setup after turning, not live tooling on a lathe. For your part, tool access, workholding and feature positions decide which route fits."
       },
       {
         "question": "Which dimensions need checking after milling?",
@@ -151,7 +151,7 @@ export const caseReading:Record<string,CaseReading>={
       "Mating parts, thread standards and engagement",
       "Material, stock condition, finish and quantity",
       "Runout, position, edge and inspection requirements",
-      "Delivery destination and requested date"
+      "Destination and requested date"
     ]
   },
   "two-stage-cnc-milling": {
@@ -227,7 +227,7 @@ export const caseReading:Record<string,CaseReading>={
   "milling-a-pocketed-enclosure-form": {
     "title": "Milling a Pocketed Enclosure: Depth, Walls and Fit",
     "focus": "Pocket depth, walls and mounting interfaces",
-    "inspectionFocus": "Depth, position, flatness and final interfaces",
+    "inspectionFocus": "Depth, hole positions, flatness and the finished mating faces",
     "partHeading": "The cavity must leave a usable enclosure",
     "partPoints": [
       {
@@ -289,16 +289,16 @@ export const caseReading:Record<string,CaseReading>={
     "rfq": [
       "Model, pocket depths and internal radii",
       "Wall thickness, stock and clamping faces",
-      "Datum faces, hole positions and mating interfaces",
+      "Datum faces, hole positions and mating features",
       "Material, finish, masking and quantity",
-      "Inspection and separate sealing-test requirements",
-      "Delivery destination and requested date"
+      "Inspection needs and any sealing test",
+      "Destination and requested date"
     ]
   },
   "milling-prismatic-components": {
     "title": "CNC Milling Prismatic Parts: Faces, Bores and Pockets",
     "focus": "Faces, bores, pockets and repeated forms",
-    "inspectionFocus": "Relative positions, flatness and batch sampling",
+    "inspectionFocus": "Relative positions and flatness, sampled across the batch",
     "partHeading": "Start with the surfaces that locate the block",
     "partPoints": [
       {
@@ -312,7 +312,7 @@ export const caseReading:Record<string,CaseReading>={
     ],
     "steps": [
       {
-        "title": "The assembly explains the datum choice",
+        "title": "Let the assembly set the datums",
         "text": "If the block seats on a base and locates against a side, those contacts explain why the bore pattern needs a relationship to those faces. A different assembly locator calls for a different scheme, even when the outside shape looks similar."
       },
       {
@@ -320,7 +320,7 @@ export const caseReading:Record<string,CaseReading>={
         "text": "Features on the opposite face may require another orientation. An accessible locating face helps transfer the references; a clamp across a thin pocket wall can change the supported shape. The full model exposes those access and support decisions."
       },
       {
-        "title": "A repeatable definition for the batch",
+        "title": "Keeping a batch consistent",
         "text": "Repeated parts need the same released definition, but a batch photograph cannot establish dimensional consistency. The order’s inspection plan defines critical relationships, sampling and the records that will demonstrate acceptance."
       }
     ],
@@ -358,7 +358,7 @@ export const caseReading:Record<string,CaseReading>={
       }
     ],
     "rfq": [
-      "Controlled drawing and model revision",
+      "Drawing and model revision",
       "Mounting datums, bores and hole patterns",
       "Pocket depths and feature relationships",
       "Material, finish and post-treatment dimensions",
@@ -391,7 +391,7 @@ export const caseReading:Record<string,CaseReading>={
         "text": "Recesses and edge details need cutter access across the supported panel. Removing material changes the section left to resist movement, so operation order and support need to be considered together for the actual housing."
       },
       {
-        "title": "Measuring the condition the assembly needs",
+        "title": "Measuring flatness the way the panel is used",
         "text": "Flatness needs a stated condition: a free panel and one restrained at its mounting points answer different questions. The required condition, support and mating-edge relationships belong beside the mounting-hole and slot requirements."
       }
     ],
@@ -434,12 +434,12 @@ export const caseReading:Record<string,CaseReading>={
       "Mounting datums, hole positions and edge relationships",
       "Cosmetic faces, finish, masking and quantity",
       "Flatness method, measurement support and reports",
-      "Delivery destination and requested date"
+      "Destination and requested date"
     ]
   },
   "custom-plastic-parts-ptfe-pom-pe-acrylic": {
     "title": "Machined Plastic Parts: PTFE, POM, PE and Acrylic",
-    "focus": "Polymer forms, fits and working surfaces",
+    "focus": "Polymer forms, fits and functional surfaces",
     "inspectionFocus": "Material grade, measurement state and appearance",
     "partHeading": "Explore the original part families",
     "partPoints": [
@@ -466,7 +466,7 @@ export const caseReading:Record<string,CaseReading>={
         "text": "Set dimensional, edge and appearance acceptance under the agreed conditions. Define any functional documentation or testing separately."
       }
     ],
-    "sequenceNote": "Plan the route and acceptance requirements for each part number and polymer grade.",
+    "sequenceNote": "We plan the route and checks for each part number and polymer grade.",
     "illustration": {
       "stem": "/media/collection-covers/plastic-collection-illustrative-v1",
       "alt": "Polymer gear, bushings, guide strips and transparent circular forms",
@@ -474,16 +474,16 @@ export const caseReading:Record<string,CaseReading>={
     },
     "technical": [
       {
-        "title": "The grade follows the service conditions",
-        "text": "A sliding guide and a viewing cover need different material properties. Loads, temperature, moisture and chemical exposure help define the grade; color and the generic polymer name leave important choices unresolved."
+        "title": "Choose the grade for the service conditions",
+        "text": "A sliding guide and a viewing cover need different properties. Tell us the loads, temperature, moisture and chemicals the part will see. Color or a generic name like POM is not enough to choose a grade."
       },
       {
-        "title": "Flexible sections need a defined support condition",
-        "text": "Thin strips and walls can move during machining or measurement. A tight fit is meaningful only when its temperature, conditioning and support are appropriate to the requirement."
+        "title": "Say how flexible parts are supported",
+        "text": "Thin strips and walls can move while we cut or measure them. A tight fit only means something if we measure it at the right temperature, conditioning and support."
       },
       {
-        "title": "Appearance and application performance are separate",
-        "text": "A clear machined part can have acceptable dimensions while failing an optical requirement. Optical, electrical, food-contact or medical acceptance needs explicit criteria and records; it is not established by the photographed form."
+        "title": "Looking right isn't the same as performing",
+        "text": "A clear part can meet every dimension and still fail an optical requirement. Optical, electrical, food-contact or medical requirements need written criteria and records. A photo of the part can't show any of these."
       }
     ],
     "questions": [
@@ -505,13 +505,13 @@ export const caseReading:Record<string,CaseReading>={
       "Exact polymer grade, fillers and stock condition",
       "Loads, temperature, moisture and chemical exposure",
       "Critical fits, geometry and cosmetic surfaces",
-      "Measurement conditions, tests and required records",
+      "Measurement conditions, tests and records you need",
       "Quantity, destination and requested date"
     ]
   },
   "custom-metal-parts-batch-examples": {
     "title": "Machined Metal Parts: Shafts, Fittings and Housings",
-    "focus": "Turned interfaces, milled cavities and handling",
+    "focus": "Turned fittings, milled cavities and batch handling",
     "inspectionFocus": "Fits, threads, final surfaces and records",
     "partHeading": "Explore the original metal part families",
     "partPoints": [
@@ -538,7 +538,7 @@ export const caseReading:Record<string,CaseReading>={
         "text": "Set dimensional limits, cleanliness criteria and packing requirements, then agree which checks and records will show that the parts meet them."
       }
     ],
-    "sequenceNote": "Plan machining, finishing and inspection for each part number in a mixed order.",
+    "sequenceNote": "In a mixed order, we plan machining, finishing and inspection for each part number.",
     "illustration": {
       "stem": "/media/turning-reading-20261014/turned-features",
       "alt": "Stepped turned part with an axial bore, external thread and cross-hole",
@@ -546,16 +546,16 @@ export const caseReading:Record<string,CaseReading>={
     },
     "technical": [
       {
-        "title": "The working interface identifies the critical features",
-        "text": "A shaft fit depends on the mating bore and datum axis. A fitting may depend on its thread and sealing contact; a housing on its lid and mounting pattern. Those functions explain which dimensions need the closest attention."
+        "title": "The mating feature shows what matters most",
+        "text": "A shaft fit depends on the mating bore and datum axis. A fitting depends on its thread and seal, a housing on its lid and mounting pattern. That function tells us which dimensions need the closest control."
       },
       {
-        "title": "The completed finish can change the interface",
-        "text": "An alloy designation and treatment are separate requirements. Plating or anodizing can affect a close fit, so the drawing needs the intended final dimensions and any protected regions for each component."
+        "title": "Finishing can change a fit",
+        "text": "Call out the alloy and treatment for each part. Plating or anodizing adds thickness, so the drawing needs the final dimensions and any masked areas."
       },
       {
-        "title": "A mixed shipment still needs individual identity",
-        "text": "Use part numbers and revisions to match the components to their inspection records. Specify pack quantities, measurable cleanliness limits and the protection needed for finished surfaces."
+        "title": "Keeping mixed parts traceable",
+        "text": "We match each part to its inspection report by part number and revision. Tell us pack quantities, any measurable cleanliness limit and how to protect finished surfaces."
       }
     ],
     "questions": [
@@ -575,61 +575,61 @@ export const caseReading:Record<string,CaseReading>={
     "rfq": [
       "Part numbers, drawings and approved revisions",
       "Material grade, condition and quantity per part",
-      "Fits, datum axes, threads and mounting interfaces",
+      "Fits, datum axes, threads and mounting features",
       "Finish, plating and post-treatment dimensions",
       "Inspection, cleanliness, records and packaging",
-      "Release schedule, destination and requested date"
+      "Delivery schedule, destination and requested date"
     ]
   }
 };
 
 export const collectionReading:Record<string,{form:string;material:string;drawing:string;inspection:string}>={
   "ptfe": {
-    "form": "These PTFE-related examples include small components with holes and stepped shafts.",
-    "material": "The examples are labelled PTFE-related. A new order still needs the exact grade, fillers and stock form for the working part.",
-    "drawing": "A sleeve needs its mating diameters and working length; a stepped shaft also needs the relationships between shoulders and axis. Those interfaces explain where dimensional control matters.",
-    "inspection": "Flexible surfaces can move under contact force. Mating dimensions and edge acceptance need an agreed measurement condition that suits the part."
+    "form": "Small parts with holes, and stepped shafts, labeled as PTFE in our workshop files.",
+    "material": "For your part, tell us the exact grade, fillers and stock form.",
+    "drawing": "A sleeve needs its mating diameters and length. A stepped shaft also needs the shoulder positions along its axis. Those are the dimensions to control most closely.",
+    "inspection": "Soft surfaces can move under a probe. We'll confirm with you how to hold the part when we measure mating dimensions and edges."
   },
   "pom": {
-    "form": "The POM reference has gear teeth, a raised hub and a central bore.",
-    "material": "A generic POM designation leaves grade and filler choices open. The selected grade needs to suit the gear’s working conditions and mating arrangement.",
-    "drawing": "Tooth geometry establishes the mesh; the bore and hub locate that mesh in the mechanism. Their relationship matters alongside the individual dimensions.",
-    "inspection": "A bore-fit result does not establish gear-tooth geometry. The agreed scope separates the tooth requirements, mating fit and edge condition."
+    "form": "A POM gear with teeth, a raised hub and a central bore.",
+    "material": "POM alone doesn't name the grade or filler. Pick one that suits the gear's working conditions and mating gear.",
+    "drawing": "Tooth geometry sets the mesh, and the bore and hub place the gear in the mechanism. Their position relative to each other matters as much as each size.",
+    "inspection": "A bore-fit check tells you nothing about the teeth. We'll confirm which tooth, fit and edge checks you need."
   },
   "pe": {
     "form": "The PE group shows straight and curved guide-strip forms.",
-    "material": "The exact PE grade belongs to the order. A guide’s load, sliding contact and service conditions provide the context for choosing it.",
-    "drawing": "Cross-section and path locate the contact surface. Mounting details and permitted support explain how a long or curved strip should fit the assembly.",
-    "inspection": "A flexible strip needs a defined condition for profile and fit evaluation. Its sliding surface can also have a separate finish requirement."
+    "material": "Name the exact PE grade in your order. Choose it for the guide's load, sliding contact and service conditions.",
+    "drawing": "The cross-section and path set the contact surface. Show the mounting details and where the strip can be supported.",
+    "inspection": "Tell us how to hold the flexible strip when we check its profile and fit. The sliding surface can have a finish callout too."
   },
   "acrylic": {
-    "form": "The acrylic group includes circular rimmed forms and a separate rectangular form with recesses and holes.",
-    "material": "The grade and intended appearance need definition. A clear-looking reference does not establish optical quality or suitability for a particular environment.",
-    "drawing": "Mounting interfaces control fit, while viewing surfaces need their own cosmetic limits. Handling protection matters where a scratch would make an otherwise correct part unacceptable.",
-    "inspection": "Dimensional and visual acceptance answer different questions. Any optical-performance requirement needs a separately defined method and limit."
+    "form": "Round parts with stepped rims, and a rectangular part with recesses and holes.",
+    "material": "Tell us the grade and the look you need. A part that looks clear in a photo says nothing about its optical quality or how it holds up in service.",
+    "drawing": "Mounting features control fit. Viewing surfaces need cosmetic limits and careful handling, because one scratch can reject an otherwise good part.",
+    "inspection": "We check dimensions and appearance as two steps. Optical performance isn't checked unless you give a test method and limit."
   },
   "turned-parts": {
     "form": "Shafts and fitting-like forms with shoulders, flanges and threaded sections.",
-    "material": "The selected shaft or fitting needs its exact metal grade and condition. A batch photograph cannot establish either.",
-    "drawing": "Working diameters relate to the mating fit, while shoulders and threads establish axial location and retention. A common datum axis connects them.",
-    "inspection": "Size readings establish fits; runout and thread gauging address different requirements. The drawing and report scope identify which are needed."
+    "material": "Give the exact grade and condition for your shaft or fitting. We can't tell either from a photo.",
+    "drawing": "Fitted diameters set the mating fit. Shoulders and threads set where the part sits and how it is held. All of them work from one datum axis.",
+    "inspection": "Measuring size confirms the fits. Runout and thread gauging are extra checks. Mark on the drawing which ones you need."
   },
   "aluminum-housings": {
     "form": "Rectangular housings with cavities and perimeter mounting holes.",
-    "material": "The aluminum alloy, temper and stock form belong to the released definition. The visible cavity does not identify those properties.",
-    "drawing": "Pocket depth and remaining walls define usable internal space. Lid contacts, bores and the mounting pattern establish how the housing fits its assembly.",
-    "inspection": "Final dimensions need to reflect any treatment affecting the fits. Viewing surfaces can have separate cosmetic acceptance."
+    "material": "Put the alloy, temper and stock form on your drawing. We can't tell them from the photo.",
+    "drawing": "Pocket depth and wall thickness set the usable space inside. The lid seat, bores and mounting pattern decide how the housing fits its assembly.",
+    "inspection": "We check fits after any finish that changes them. Visible faces can have cosmetic limits too."
   },
   "brass-fittings": {
     "form": "Small fitting-like components grouped in a batch photograph.",
-    "material": "The exact brass alloy and standard matter to the fitting. Color alone cannot identify a grade or establish application suitability.",
-    "drawing": "A thread connects the parts, while a seat, face or other defined feature may make the seal. The mating connection and any plating need to be part of that definition.",
-    "inspection": "Thread and interface results address geometry. Pressure or leak acceptance, when needed, requires its own agreed test; it cannot be inferred from a fitting photograph."
+    "material": "Give the exact brass alloy and standard. Color can't tell us the grade or whether it suits your application.",
+    "drawing": "The thread holds the parts together, but a seat or face often makes the seal. Show the mating connection and any plating on the drawing.",
+    "inspection": "Thread and fit checks cover geometry only. Pressure and leak tests aren't included, so tell us if you need one."
   },
   "batch-handling": {
     "form": "Repeated small metal forms and openings in a blue tray.",
-    "material": "The tray image shows small machined components. Specify the alloy grade and any cleaning method the order requires.",
-    "drawing": "Part numbers and revisions keep repeated forms identifiable. If cleanliness matters to assembly, a measurable limit gives handling and packing a useful target.",
+    "material": "Give the alloy grade and any cleaning method you need.",
+    "drawing": "Part numbers and revisions keep similar parts apart. If cleanliness matters, give a measurable limit so we can handle and pack to it.",
     "inspection": "If the parts must meet a cleanliness limit, agree the check and record alongside the dimensional acceptance requirements."
   }
 };

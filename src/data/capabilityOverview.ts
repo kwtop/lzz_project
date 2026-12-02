@@ -21,7 +21,7 @@ export const capabilityOverview:Record<string,CapabilityOverview> = {
   geometry:"Shafts, sleeves, bushings and fittings. Live tooling adds flats and cross-holes; NPT, BSPT and metric threads are available.",
   workholding:"Stock size, overall dimensions, datum axis and access to internal grooves. Send the dimensions so we can assess turning reach and workholding.",
   materialFinish:"Grade, stock condition and finish; identify sealing surfaces and edges to deburr.",
-  inspection:'Diameter and axial-length limits come from the mating assembly. The inspection plan ties those limits to the measurement setup and recorded results.'
+  inspection:'Your mating assembly sets the diameter and length limits. For each limit, we plan how to measure it and record the result.'
  },
  '5-axis-cnc-machining':{
   heading:'Angled features and continuous contours',
@@ -42,28 +42,28 @@ export const capabilityOverview:Record<string,CapabilityOverview> = {
   geometry:"Housings and automotive prototypes with thin walls, deep pockets and multiple interfaces.",
   workholding:"Thin sections need a review of stock dimensions, fixture support and stress relief.",
   materialFinish:"6061/6061-T6 and 7075 billet; 3003 for intercoolers. Blasting, brushing, polishing, anodizing, conversion coating and powder coating, where suitable.",
-  inspection:'Flatness and bore relationships control assembly fit. Thin sections and treated surfaces also need a specified measurement condition, finish acceptance and recorded results.'
+  inspection:'Flatness and bore positions decide assembly fit. For thin sections and treated surfaces, we also confirm the measuring setup, finish criteria and what we record.'
  },
  'stainless-steel-cnc-parts':{
   heading:'Stainless steel shafts, fittings and hardware',
   geometry:"Shafts, fittings and locking hardware; turned diameters, grooves and threads, with milled flats, cross-holes or engraving.",
   workholding:"Stock dimensions, datum axis, working diameters and shoulders.",
   materialFinish:"303, 304, 316L and 17-4PH options. Fine turning, polishing, passivation or electropolishing; confirm grade and condition.",
-  inspection:'Assembly datums locate runout, diameter and thread checks. Identify surfaces where burrs or handling marks are unacceptable; the production agreement sets the measurement method and records.'
+  inspection:'We check runout, diameters and threads from the assembly datums. Mark surfaces where burrs or handling marks aren’t acceptable. We confirm the measuring method and records with you.'
  },
  'copper-brass-cnc-parts':{
   heading:'Conductive parts and threaded fittings',
   geometry:"Conductive parts, manifolds and threaded fittings made by turning, milling, 5-axis or casting finish machining.",
   workholding:"Stock dimensions, contact areas, fastening details and internal-passage access.",
   materialFinish:"C36000 brass and tellurium copper; polishing or plating with protected contact surfaces.",
-  inspection:'Plating can affect threads and fitted contact surfaces. Thread gauges, burr limits and contact or sealing checks therefore need to match the final dimensions, with methods and records set for the order.'
+  inspection:'Plating changes threads and fitted contact surfaces, so we gauge threads and check burrs, contacts and seals at final size. We confirm methods and records with you.'
  },
  'plastic-machined-parts':{
   heading:'Plastic insulators, wear parts and housings',
   geometry:"Milled and turned insulators, guides, rollers and housings.",
   workholding:"Plastic machining needs low-stress clamping, thin-wall support and temperature control.",
   materialFinish:"Exact polymer grade, fillers and stock condition; edge quality and cleaning requirements.",
-  inspection:'Hole position, flatness and mating dimensions depend on the measurement state of the polymer. The order sets conditioning, temperature, support, measurement methods and required records.'
+  inspection:'Plastic changes size with temperature and moisture, so hole positions, flatness and fits depend on when and how we measure. We confirm conditioning, temperature, support, methods and records with you.'
  },
  'prototype-machining':{
   heading:'Prototypes for fit and design checks',

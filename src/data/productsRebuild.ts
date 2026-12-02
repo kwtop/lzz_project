@@ -21,7 +21,7 @@ export const partTask=(id:string)=>{
  if(['P26','P27','P28','P30','P33','P34'].includes(id))return 'batch';
  return 'part';
 };
-export const orderProduction="Production takes 7-14 business days from drawing and order confirmation, including finishing. Allow additional time for shipping. Your quotation confirms the schedule; sample reconstruction and drawing approval are timed separately.";
+export const orderProduction="Production takes 7–14 business days once we confirm your drawing and order. That includes finishing, but not shipping time. See your quote for the schedule. Starting from a sample adds time.";
 export const taskHeadings:Record<string,string>={part:'Features and requirements',forms:'Choose the form and its interfaces',casting:'The blank and finished part',assembly:'Components in the order',batch:'The part and each release'};
 export const companyApplicationDescriptions:Record<string,string>={
  'custom-oem-high-precision-cnc-milling-manufacturer':'Instrument blocks, brackets and housings with mounting interfaces, bores and internal passages.',
@@ -31,11 +31,11 @@ export const companyApplicationDescriptions:Record<string,string>={
 };
 export const productApplicationContexts=(slug:string)=>(partUseContexts[slug]||[]).map(c=>({...c,description:companyApplicationDescriptions[slug]}));
 export const taskScope=(task:string,kind:string)=>{
- if(task==='assembly')return 'The assembly drawing identifies machined components, purchased or customer-supplied items, joining and fasteners. It also sets acceptance after assembly. Pressure, leakage, actuation, flow and cooling tests each need a procedure, limits and a responsible party.';
- if(task==='casting')return 'Blank and finished models identify machining allowance and datum targets. The order sets the blank supplier, incoming acceptance, permitted variation, retained cast surfaces and responsibility for rejected blanks. Missing geometry needs a separate drawing-approval stage.';
- if(task==='batch')return 'Each part number needs an approved revision, material condition, finish, release quantity and requested date, with shared interfaces and change authority identified. The order sets first-article checks, later sampling, traceability and nonconforming-part handling. Forecast demand stays separate from firm release quantities.';
- if(kind==='pin')return 'The assembly specification identifies the engagement pin, mounting thread, adjustment hardware and handle. It includes any internal spring, travel and force requirements, with separate actuation and cycle-test criteria.';
- if(task==='forms')return 'Choose the component you need quoted and provide its controlled drawing, material and specification.';
+ if(task==='assembly')return "Show on the assembly drawing which parts we machine, which we buy in and which you supply, plus any joining and fasteners. We'll confirm how the assembled unit is checked. Pressure, leak, actuation, flow and cooling tests aren't included unless you send the procedure, limits and who runs them.";
+ if(task==='casting')return "Send blank and finished models with machining allowance and datum targets. We'll confirm who supplies the castings, how we check them on arrival, how much they may vary, which cast surfaces stay and who covers a rejected blank. If geometry is missing, we draw it first for your approval.";
+ if(task==='batch')return "For each part number, send the approved revision, material, finish, quantity and date you need. Mark the features shared with other parts and who can approve changes. We'll confirm first-article checks, batch sampling, traceability and what happens if a part is out of spec. Forecasts help us plan, but we schedule only firm quantities.";
+ if(kind==='pin')return 'List the engagement pin, mounting thread, adjustment hardware and handle in the assembly spec, with any spring, travel and force requirements. Actuation and cycle tests are quoted only if you send criteria.';
+ if(task==='forms')return 'Pick the part you need quoted and send its current drawing, material and specs.';
  return '';
 };
 
@@ -43,7 +43,7 @@ export const taskScope=(task:string,kind:string)=>{
 // The main feature rows keep geometry; this one row keeps only their additions.
 export const partSupplement:Record<string,{drawing:string;check:string}>={
  P00:{drawing:'Include the 3D model, dimensioned drawing and mating-bore or fastener requirements.',check:'Define circular-face flatness or orientation from the drawing datums.'},
- P01:{drawing:'Include thread specifications and mark inaccessible edges. Agree reconstruction from an existing component before manufacture.',check:'Set separate cleanliness and leak-test criteria. Specify first-article, in-process, final or pre-shipment checks as needed.'},
+ P01:{drawing:'Include thread specifications and mark inaccessible edges. Agree reconstruction from an existing component before manufacture.',check:'Cleanliness, leak tests and the inspection stages you choose.'},
  P02:{drawing:'State material condition and feature-specific tolerances on the controlling model and drawing.',check:'Specify the profile records required. Balance and rotating-assembly tests need separate procedures and limits.'},
  P03:{drawing:'Keep mating geometry and critical interfaces on the same drawing for turning and milling review.',check:'The quotation confirms measurement methods and acceptance limits against one datum scheme.'},
  P04:{drawing:'Include angled-port standards, mating hardware and assembly clearances for tool access and repeated clamping.',check:'State face-orientation limits and separate sealing-test criteria.'},
@@ -54,22 +54,22 @@ export const partSupplement:Record<string,{drawing:string;check:string}>={
  P09:{drawing:'Distinguish structural and mating features from decorative surfaces and weight-reduction profiles.',check:'Use approved finish and engraving references for appearance acceptance.'},
  P10:{drawing:'Dimension seal lands and identify internal features that are difficult to reach with a gauge.',check:'Include any statistical process control or batch-consistency checks in the agreed inspection plan.'},
  P11:{drawing:'Define the datum axis and sealing interfaces, with ports located from those references.',check:'Specify any CMM comparison to the 3D model, reports and traceability. Flow and leak tests need separate criteria.'},
- P12:{drawing:'Define port orientation relative to the core and distinguish CNC machining from TIG joining.',check:'For pressure or leak testing, supply test pressure, medium, procedure and acceptance criteria.'},
- P13:{drawing:'Show wall sections, mounting datums and hood, camshaft and sensor clearances.',check:'Include mounting-pattern checks; assess outer-contour appearance separately from mating-face dimensions.'},
+ P12:{drawing:'Define port orientation relative to the core and distinguish CNC machining from TIG joining.',check:'Pressure or leak tests, if ordered, to your limits.'},
+ P13:{drawing:'Show wall sections, mounting datums and hood, camshaft and sensor clearances.',check:'Mounting pattern. We judge outer-contour appearance separately from mating faces.'},
  P14:{drawing:'Supply the full STEP or IGES model and mating-port drawing, including runner transitions, port spacing and flange positions relative to the engine and piping.',check:'Specify prototype-fitment checks; define pressure and flow tests separately.'},
- P15:{drawing:'Include the motor envelope, bearing and actuator fits, and shaft-bore locations relative to the airflow bore and assembly datums.',check:'Agree shaft-alignment and mating-feature checks. Define electronic-control tests separately from housing machining.'},
+ P15:{drawing:'Include the motor envelope, bearing and actuator fits, and shaft-bore locations relative to the airflow bore and assembly datums.',check:'Shaft alignment and mating features. Electronic-control tests are quoted apart from machining.'},
  P16:{drawing:'Provide STEP or IGES and injector/rail interface drawings; relate mounting features to the intake ports.',check:'Agree injector-alignment and position checks. Sealing and functional tests require separate criteria.'},
  P17:{drawing:'Include mating-throttle details, fastener access and any split-line seal.',check:'Specify flange and passage checks. Pressure ratings and sealing tests require defined conditions and limits.'},
- P18:{drawing:'Define the transfer from casting datums to finished-part datums, with the blank alloy and condition.',check:'State required inspection stages and any CMM verification from the finished-part datums.'},
+ P18:{drawing:'Define the transfer from casting datums to finished-part datums, with the blank alloy and condition.',check:'Staged inspection and any CMM checks from the finished datums.'},
  P19:{drawing:'For any hidden working diameters, threads, sliding or off-axis features, give fits, thread standards, angular references and surface condition.',check:'Include runout and thread gauging where required. Assembly, leakage and actuation checks need their own conditions and limits.'},
- P20:{drawing:'Locate slots and holes from assembly datums; show any pockets or barriers and required properties.',check:'Specify edge checks and any separate electrical or material-test criteria.'},
- P21:{drawing:'Define interference fits and loads on the assembled part.',check:'State surface, cleanliness and material-handling requirements for the selected grade.'},
+ P20:{drawing:'Locate slots and holes from assembly datums; show any pockets or barriers and required properties.',check:'Edge checks, plus any electrical or material tests you specify.'},
+ P21:{drawing:'Define interference fits and loads on the assembled part.',check:'Surface, cleanliness and handling to suit the grade.'},
  P22:{drawing:'Include casting condition, machining allowance and wall sections.',check:'Define bore alignment, mating-face and as-cast acceptance, including any required CMM records.'},
- P23:{drawing:'Identify features to retain or change, casting condition and treatment. Bore-to-face or spline dimensions apply only where defined in the approved model.',check:'Specify required bore-alignment or spline checks and first-article, in-process, final or pre-shipment inspections.'},
- P24:{drawing:'Distinguish stock allowance from finished wall thickness so the irregular blank can be located.',check:'Set limits for exposed casting defects on functional surfaces and identify the CMM or gauge records required.'},
+ P23:{drawing:'Identify features to retain or change, casting condition and treatment. Bore-to-face or spline dimensions apply only where defined in the approved model.',check:'Bore alignment, splines and the inspection stages you choose.'},
+ P24:{drawing:'Distinguish stock allowance from finished wall thickness so the irregular blank can be located.',check:'Exposed casting defects, plus the CMM or gauge reports you need.'},
  P25:{drawing:'Identify whether a complete model or sample is available, with the blank source and alloy condition.',check:'Agree incoming material verification, dimensional acceptance and any CMM checks.'},
- P26:{drawing:'Dimension any required walls and pockets, mating interfaces and permitted radius or thickness changes in the model.',check:'Include stability criteria for the selected polymer, alongside surface and dimensional acceptance.'},
- P27:{drawing:'Include mating-part, thread and fastening specifications.',check:'Specify thread gauges, burr and surface limits. Conductivity and pressure tests have function-specific criteria.'},
+ P26:{drawing:'Dimension any required walls and pockets, mating interfaces and permitted radius or thickness changes in the model.',check:'Stability, surface and dimensions for the polymer.'},
+ P27:{drawing:'Include mating-part, thread and fastening specifications.',check:'Thread gauging, burrs and surface finish.'},
  P28:{drawing:'Identify the machining processes for each part number and any components that must fit together.',check:'Include batch-control and reporting requirements in the quotation request.'},
  P29:{drawing:'State the mounting arrangement and complete component thickness.',check:'Specify flatness or parallelism only where required, in the agreed conditioning, temperature and support state.'},
  P30:{drawing:'Include the finish specification and locate any required angled features from the mating datums.',check:'State flatness and hole-position limits, sampling and reporting requirements.'},

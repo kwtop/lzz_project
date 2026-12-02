@@ -27,7 +27,7 @@ export const productReading:Record<string,ReadingEntry>={
  },
  'custom-oem-cnc-turning-manufacturer':{
   lead:'LZZ produces custom turned shafts, sleeves and cylindrical parts to your drawing. Define working diameters, shoulders and mating fits so turning, secondary operations and inspection can be agreed together.',
-  features:[feature('Working diameters','Identify bearing, sealing and assembly diameters. Specify each fit rather than relying on the photographed shape.'),feature('Shoulders & axial location','Dimension the shoulders and grooves that position the part along its axis.'),feature('Secondary features','Show flats, cross holes and other off-axis features, with their relationship to the turned datum.')],
+  features:[feature('Fitted diameters','Identify bearing, sealing and assembly diameters. Specify each fit rather than relying on the photographed shape.'),feature('Shoulders & axial location','Dimension the shoulders and grooves that position the part along its axis.'),feature('Secondary features','Show flats, cross holes and other off-axis features, with their relationship to the turned datum.')],
  },
  'custom-rotary-cylindrical-components':{
   lead:'Custom cylindrical components can combine turning with flats, ports and cross holes. LZZ uses your model and drawing to review the relationship between the rotational axis and these secondary features.',
@@ -119,7 +119,7 @@ export const productReading:Record<string,ReadingEntry>={
  },
  'precision-low-volume-cnc-machining-manufacturer-and-hmlv-components-supplier':{
   lead:'Mixed-part pilot builds with part-specific machining and release requirements. LZZ reviews the drawings, quantities and shared interfaces to agree the scope for each component in the order.',
-  features:[feature('Part & revision list','Assign an approved drawing revision to every part number.'),feature('Matched interfaces','Identify components that assemble together and the dimensions controlling their fit.'),feature('Release quantities','Give the quantity and requested release date for each part, with inspection and traceability needs.')],
+  features:[feature('Part & revision list','Assign an approved drawing revision to every part number.'),feature('Matched interfaces','Identify components that assemble together and the dimensions controlling their fit.'),feature('Batch quantities','Give the quantity and requested release date for each part, with inspection and traceability needs.')],
  },
  'precision-machining-for-functional-plastic-blocks-structural-components':{
   lead:'Custom plastic blocks, guides and structural components made to your assembly requirements. LZZ reviews the working faces, inserts and loading points with the specified polymer grade.',
@@ -131,11 +131,11 @@ export const productReading:Record<string,ReadingEntry>={
  },
  'precision-stainless-steel-cnc-turned-parts-manufacturer-and-316l-components-supplier':{
   lead:'Custom stainless steel turned parts with grade, condition and fitted dimensions specified on the drawing. LZZ reviews the material documents and treatment requirements with the working interfaces.',
-  features:[feature('Stainless specification','Select the exact grade and condition; listed grades are alternatives, not the confirmed material of every example.'),feature('Working diameters','Define common axes and the shoulders that control axial location.'),feature('Treatment & acceptance','State the fits and threads that must meet acceptance after passivation or other specified treatment.')],
+  features:[feature('Stainless specification','Select the exact grade and condition; listed grades are alternatives, not the confirmed material of every example.'),feature('Fitted diameters','Define common axes and the shoulders that control axial location.'),feature('Treatment & acceptance','State the fits and threads that must meet acceptance after passivation or other specified treatment.')],
  },
  'precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier':{
   lead:'Custom indexing plungers and locking pins for defined engagement and mounting interfaces. LZZ reviews the pin geometry and supplied assembly scope from your drawing; spring and functional requirements need separate specification.',
-  features:[feature('Engagement end','Define the pin diameter, engagement length and shape of the mating feature.'),feature('Mounting & adjustment','Specify the mounting thread, shoulder location and installation clearance.'),feature('Assembly scope','Identify spring, handle and other supplied components, with any travel or force requirements to be agreed.')],
+  features:[feature('Engagement end','Define the pin diameter, engagement length and shape of the mating feature.'),feature('Mounting & adjustment','Specify the mounting thread, shoulder location and installation clearance.'),feature('Assembly contents','Identify spring, handle and other supplied components, with any travel or force requirements to be agreed.')],
  },
  'small-batch-cnc-machining-manufacturer-complex-aluminum-housings':{
   lead:'Custom aluminum housings with lid, gasket and mounting interfaces. LZZ reviews the thin-wall geometry, closure requirements and finish checks for your specified batch.',
@@ -143,7 +143,7 @@ export const productReading:Record<string,ReadingEntry>={
  },
  'small-batch-cnc-machining-manufacturer-precision-aluminum-components-hmlv':{
   lead:'Custom mixed-material components for pilot production and repeat small batches. LZZ reviews the material, finish, revision and release quantity for each part number before agreeing the order.',
-  features:[feature('Material per component','Assign a material grade and condition to each part rather than one material for the whole batch.'),feature('Revision control','Identify approved drawings, matched components and any changes between releases.'),feature('Inspection per release','Agree initial approval evidence, later sampling and the traceability references for each batch.')],
+  features:[feature('Material per component','Assign a material grade and condition to each part rather than one material for the whole batch.'),feature('Revision control','Identify approved drawings, matched components and any changes between releases.'),feature('Inspection per batch','Agree initial approval evidence, later sampling and the traceability references for each batch.')],
  },
 };
 

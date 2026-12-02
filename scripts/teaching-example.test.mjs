@@ -16,7 +16,7 @@ test('dimensional boundaries are inclusive and a failed feature blocks example r
  assert.equal(featurePasses({...first,sample:9.98}),true);
  assert.equal(featurePasses({...first,sample:10.02}),true);
  assert.equal(featurePasses({...first,sample:10.021}),false);
- assert.match(exampleModule.teachingRelease(),/Hold release: F3/);
+ assert.match(exampleModule.teachingRelease(),/On hold: F3/);
 });
 
 test('drawing geometry uses the nominal scale and feature requirements from the dataset',()=>{

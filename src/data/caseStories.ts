@@ -7,7 +7,7 @@ export const caseStories:Record<string,Story>={
     "summary": "A turned bore and shoulder can locate later milled features. See how flats, slots and cross-holes relate to the axis, axial face and angular reference.",
     "hero": "/media/case-stories-20261014/turn-mill-form",
     "heroAlt": "Circular flange with a stepped central bore, mounting holes and milled perimeter cutouts",
-    "featureHeading": "The bore locates radially; a face locates axially",
+    "featureHeading": "Locating from the turned bore and face",
     "question": "Why does a cylindrical part need milling after turning?",
     "answer": "Turning forms rotational surfaces such as bores and shoulders. A flat, slot or cross-hole adds geometry away from that axis. A subsequent milling setup can provide access, provided its locating scheme retains the required relationship to the turned features.",
     "diagram": {
@@ -22,7 +22,7 @@ export const caseStories:Record<string,Story>={
     "summary": "When do holes and contours on several faces need five-axis access? See how common datums, cutter clearance and workholding influence the route for a new part.",
     "hero": "/media/case-stories-20261014/multi-face-form",
     "heroAlt": "Multi-face machined block with top holes and curved side openings",
-    "featureHeading": "Reach the faces without losing their relationship",
+    "featureHeading": "Reaching every face from one set of datums",
     "question": "Do features on several faces require simultaneous five-axis machining?",
     "answer": "Often, an indexed orientation gives a straight cutter approach to an angled face. Simultaneous movement becomes relevant when the surface or access path requires changing tool orientation during the cut. The model and fixture clearance determine the choice.",
     "processContext": "The workshop image shows access around a rotary assembly. It does not establish whether every feature used simultaneous five-axis motion."

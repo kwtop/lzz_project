@@ -28,7 +28,7 @@ export const searchReviewedGuide=(slug:string,original:ApprovedResourceGuide):Ap
   throw new Error('Reviewed article module mismatch: '+slug);
  }
  const updated=copy.updated||'2026-11-12';
- const dateLabel=new Date(updated+'T00:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'});
+ const dateLabel=new Date(updated+'T00:00:00Z').toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'});
  return {...original,title:copy.heading,heading:copy.heading,intro:copy.intro,
   sectionLabels:Object.fromEntries(copy.sections.map(section=>[section.id,section.title])),
   editorial:{updated,dateLabel},

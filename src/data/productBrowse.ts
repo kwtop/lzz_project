@@ -19,7 +19,7 @@ export function partMaterialStatus(product:Part):{label:string;value:string} {
  const material=productSummary(product).material;
  const value=material.replace(/^Material options(?:\s+include|:)\s*/i,'').replace(/^Stainless steel options include\s*/i,'Stainless steel: ').replace(/\s+options(?=[.;])/gi,'');
  if(/options|alternative/i.test(material))return {label:'Material options',value};
- return {label:'Material requirements',value};
+ return {label:'Material',value};
 }
 // Include explicitly recorded alternatives in discovery. The status travels with the result.
 const materialPatterns:Record<string,RegExp>={
@@ -33,11 +33,11 @@ export function matchesBrowseFilter(product:Part,key:string):boolean {
  return pattern?pattern.test(productSummary(product).material):matchesPartCategory(product,key);
 }
 export const partUseContexts:Record<string,{title:string;body:string;href:string}[]> = {
- [partIds[58]]:[{title:"Scientific & analytical instruments",body:"Use the equipment drawing to locate mounting faces and internal passages. Include the hole positions and alignment datums needed for optical or mechanical assembly.",href:"/resources/technical-guides/critical-features-cnc-drawing/"}],
- [partIds[62]]:[{title:'Hydraulic & rescue equipment',body:'Show the ports and sealing faces on the assembly drawing, with details of the mating components. Include the fluid conditions and any pressure or leak-test requirements.',href:'/machined-parts/gallery/'+partIds[56]+'/'}],
- [partIds[61]]:[{title:'Robotics & automation',body:'Show the mounting and sensor-bracket interfaces in the housing model. Include the clearance needed for assembly and the dimensions used for acceptance.',href:'/capabilities/5-axis-cnc-machining/'}],
+ [partIds[58]]:[{title:"Scientific & analytical instruments",body:"Send the equipment drawing so we can locate the mounting faces and internal passages. Include hole positions and the alignment datums for optical or mechanical assembly.",href:"/resources/technical-guides/critical-features-cnc-drawing/"}],
+ [partIds[62]]:[{title:'Hydraulic & rescue equipment',body:'Show the ports and sealing faces on the assembly drawing, with details of the mating components. Include the fluid conditions and any pressure or leak test you need.',href:'/machined-parts/gallery/'+partIds[56]+'/'}],
+ [partIds[61]]:[{title:'Robotics & automation',body:'Show the mounting and sensor-bracket faces in the housing model. Include assembly clearance and the dimensions we should check.',href:'/capabilities/5-axis-cnc-machining/'}],
  [partIds[78]]:[{title:'Industrial fans & impellers',body:'Define blade profiles and hub geometry in the model, with workholding surfaces and material condition on the drawing. Specify any balance, speed or efficiency tests separately.',href:'/capabilities/5-axis-cnc-machining/'}],
  [partIds[76]]:[{title:'Electronic & audio equipment',body:'Locate pockets and mounting holes from the assembly datums. Mark lid and gasket interfaces separately from visible faces, and include any environmental test requirements.',href:'/resources/technical-guides/material-and-finish-checklist/#finish-and-acceptance'}],
- [partIds[53]]:[{title:'UAVs, 3D printers & motion systems',body:'Send the equipment drawing showing the structure and its mounting interfaces. Include operating loads and any appearance requirements.',href:'/resources/technical-guides/critical-features-cnc-drawing/'}],
+ [partIds[53]]:[{title:'UAVs, 3D printers & motion systems',body:'Send the equipment drawing showing the structure and how it mounts. Include operating loads and any appearance requirements.',href:'/resources/technical-guides/critical-features-cnc-drawing/'}],
 };
 

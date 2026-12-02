@@ -19,18 +19,18 @@ const [sampleQuestion,testQuestion]=page.scopeQuestions;
 // Incoming-blank requirements live with the blank specification, rather than
 // being repeated in the finished-interface inspection table.
 const materials=page.plan.materials.map(row=>row.name==='Blank condition'
- ?{...row,review:'Define incoming acceptance, acceptable blank variation, measurement methods and responsibility for rejected blanks.'}
+ ?{...row,review:'Blank acceptance and measuring, allowed variation, and who pays for rejected blanks.'}
  :row);
 const finishedChecks=page.acceptanceChecks.filter(row=>row.feature!=='Incoming blank');
 const castingIllustration={
  stem:'/media/reading-polish-20261015/casting-condition',width:1536,height:1024,
  alt:'Cast housing with a rough exterior, smooth machined bore and flange',
- caption:'The rough exterior and smooth bore and flange distinguish the cast form from its working interfaces. Geometry illustration.',
+ caption:'The rough exterior shows the cast form; the smooth bore and flange are machined interfaces. Geometry illustration.',
 };
 const requestGroups=[
  {name:'Drawings & geometry',text:'Finished-part drawing and revision, blank photographs or model. Mark as-cast surfaces, locating targets, finished datums and sections for hidden features.'},
- {name:'Casting supply',text:'Casting supplier, alloy, condition and number of castings. Define blank acceptance, available machining allowance and responsibility for rejected blanks.'},
- {name:'Finish & acceptance',text:'Finish, inspection requirements and any separate pressure, porosity or non-destructive tests. Include any sample reconstruction, measurements and approval responsibility.'},
+ {name:'Casting supply',text:'Casting supplier, alloy, condition and number of castings. Tell us blank acceptance criteria, machining allowance and who covers rejected blanks.'},
+ {name:'Finish & acceptance',text:'Finish, inspection requirements and any pressure, porosity or non-destructive tests. For sample rebuilds, what to measure and who approves.'},
  {name:'Delivery',text:'Delivery destination and requested date.'},
 ];
 ---
@@ -56,7 +56,7 @@ const requestGroups=[
  <section class="casting-section casting-process" id="geometry-review" aria-labelledby="casting-process-title" data-core-section="process">
   <header class="casting-section-heading">
    <h2 id="casting-process-title">From cast blank to finished interfaces</h2>
-   <p>We check locating points and stock allowance before planning cuts on the working faces.</p>
+   <p>We check locating points and stock allowance before planning cuts on the functional faces.</p>
   </header>
   <div class="casting-process-grid" id="machining-studies">
    <CapabilityConcept art={castingIllustration} class="casting-process-image" sizes="(max-width:767px) calc(100vw - 40px), 560px"/>
@@ -80,7 +80,7 @@ const requestGroups=[
    <p>{guide.materialsIntro}</p>
   </header>
   <table class="rd-table rd-stacked casting-material-table">
-   <thead><tr><th scope="col">Material / scope</th><th scope="col">Specification</th><th scope="col">Finish / treatment</th><th scope="col">Agree for this drawing</th></tr></thead>
+   <thead><tr><th scope="col">Material / scope</th><th scope="col">Specification</th><th scope="col">Finish / treatment</th><th scope="col">Confirm for this drawing</th></tr></thead>
    <tbody>{materials.map(row=><tr><th scope="row">{row.name}</th><td data-label="Specification">{row.grades}</td><td data-label="Finish / treatment">{row.finish}</td><td data-label="Drawing agreement">{row.review}</td></tr>)}</tbody>
   </table>
   <a class="rd-link casting-material-link" href={materialGuide}>Material and finish checklist</a>
@@ -89,11 +89,11 @@ const requestGroups=[
  <section class="casting-section casting-quality" id="engineering-fit" aria-labelledby="casting-quality-title" data-core-section="inspection">
   <header class="casting-section-heading">
    <h2 id="casting-quality-title">Inspect the blank and finished interfaces</h2>
-   <p>Check the blank for usable stock, then measure the machined fits from the finished-part datums.</p>
+   <p>We check the blank for usable stock, then measure the machined fits from the finished-part datums.</p>
   </header>
   <div class="casting-quality-grid">
    <table class="rd-table rd-stacked casting-inspection-table" id="capability-scope">
-     <thead><tr><th scope="col">Feature / decision</th><th scope="col">Specify on the drawing</th><th scope="col">Agree before production</th></tr></thead>
+     <thead><tr><th scope="col">Feature / decision</th><th scope="col">Specify on the drawing</th><th scope="col">Confirm before production</th></tr></thead>
      <tbody>{finishedChecks.map(row=><tr><th scope="row">{row.feature}</th><td data-label="Drawing">{row.drawing}</td><td data-label="Before production">{row.inspection}</td></tr>)}</tbody>
    </table>
    <div class="casting-quality-scope">
@@ -112,8 +112,8 @@ const requestGroups=[
   </div>
   <aside class="casting-order" id="order-conditions" aria-labelledby="casting-order-title">
    <h3 id="casting-order-title">Order & timing</h3>
-   <dl class="casting-order-facts"><div><dt>Minimum order</dt><dd>1 piece</dd></div><div><dt>Production</dt><dd>7-14 business days</dd></div></dl>
-   <p>After drawing and order confirmation, including finishing. Shipping time is additional. Your quotation confirms the schedule.</p>
+   <dl class="casting-order-facts"><div><dt>Minimum order</dt><dd>1 piece</dd></div><div><dt>Production</dt><dd>7–14 business days</dd></div></dl>
+   <p>Timing starts once we confirm your drawing and order. It includes finishing, but not shipping time. See your quote for the schedule.</p>
    <a class="rd-button" href={quoteHref}>Request a quote</a>
   </aside>
  </section>

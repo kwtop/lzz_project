@@ -25,7 +25,7 @@ const reference=capabilityReferences[page.slug][0];
 const setupPhotos=[siteImage('setup-first'),siteImage('setup-second')];
 const requests=[
  {name:'Drawing & material',items:['Current 3D model and drawing, part number, units and revision.','Material grade, stock condition and stock dimensions.']},
- {name:'Geometry & setup',items:['Mating features, datums, holes, thin walls and permitted geometry or radius changes.','Protected surfaces, known clamping or access restrictions, and intended assembly or operating conditions.']},
+ {name:'Geometry & setup',items:['Mating features, datums, holes, thin walls, and any geometry or radius changes you allow.','Protected surfaces, clamping or access limits, and assembly or operating conditions.']},
  {name:'Acceptance & delivery',items:['Finish, masking, post-treatment acceptance and any required tests or records.','Quantity, delivery destination and requested date.']},
 ];
 ---
@@ -44,7 +44,7 @@ const requests=[
  <section class="pn-milling-section pn-milling-practice" id="machining-studies" data-core-section="setups" aria-labelledby="milling-setups-title">
   <header class="pn-milling-heading"><h2 id="milling-setups-title">One part, two milling setups</h2><p>We locate the side cuts from the first machined faces to keep features aligned across setups.</p></header>
   <div class="pn-milling-setup-pair">{page.plan.steps.slice(0,2).map((step,index)=><figure data-image-origin="image-reference"><img src={setupPhotos[index].src} srcset={setupPhotos[index].srcset} sizes="(max-width:900px) calc(100vw - 80px), 510px" width={setupPhotos[index].width} height={setupPhotos[index].height} alt={setupPhotos[index].alt} loading="lazy" decoding="async"/><figcaption><h3>{step.title}</h3><p>{step.text}</p></figcaption></figure>)}</div>
-  <div class="pn-milling-process-foot">{page.study&&<a class="rd-link" href={page.study.href}>See the two-operation workshop record</a>}</div>
+  <div class="pn-milling-process-foot">{page.study&&<a class="rd-link" href={page.study.href}>See the two-setup milling job</a>}</div>
  </section>
 
  <section class="pn-milling-section pn-milling-technical" data-core-section="Drawing, materials and acceptance"> <div class="pn-milling-materials" id="materials-finishes" data-technical-section="materials" aria-labelledby="milling-materials-title"><header class="pn-milling-heading"><h2 id="milling-materials-title">{page.plan.materialHeading||'Materials and finishing'}</h2><p>{guide.materialsIntro}</p></header>
@@ -66,6 +66,6 @@ const requests=[
 
  <section class="pn-milling-section pn-milling-rfq" id="enquiry" data-core-section="quotation" aria-labelledby="milling-rfq-title">
   <div><h2 id="milling-rfq-title">{page.plan.rfqTitle}</h2><p>Start with a drawing or a question.</p><dl class="pn-milling-request-list">{requests.map(group=><div><dt>{group.name}</dt><dd>{group.items.map(text=><p>{text}</p>)}</dd></div>)}</dl></div>
-  <aside class="pn-milling-order" id="order-conditions"><h3>Order & timing</h3><dl><div><dt>Minimum order</dt><dd>1 piece</dd></div><div><dt>Production</dt><dd>7-14 business days</dd></div></dl><p>After drawing and order confirmation, including finishing. Shipping time is additional. Your quotation confirms the schedule.</p><a class="rd-button" href={quoteHref}>Request a quote</a></aside>
+  <aside class="pn-milling-order" id="order-conditions"><h3>Order & timing</h3><dl><div><dt>Minimum order</dt><dd>1 piece</dd></div><div><dt>Production</dt><dd>7–14 business days</dd></div></dl><p>Timing starts once we confirm your drawing and order. It includes finishing, but not shipping time. See your quote for the schedule.</p><a class="rd-button" href={quoteHref}>Request a quote</a></aside>
  </section>
 </div>

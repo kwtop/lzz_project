@@ -17,7 +17,7 @@ export const drawingFeaturesGuide:Guide={
  title:'Drawing requirements & critical features',
  intro:"Faces and holes that locate, mate, seal or carry load need measurable requirements, references and a specified inspection condition. The worked plate follows three drawing callouts through example readings, including a failed dimension that prevents release.",
  visual:'drawing',
- closing:'Discuss your drawing requirements',
+ closing:'Send us your drawing for review',
  sections:[
   {
    id:'function-first',aliases:['part-requirements','working-surfaces','working-surfaces-heading','section-1'],title:'Connect the drawing to the working interfaces',

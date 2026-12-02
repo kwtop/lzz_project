@@ -20,7 +20,7 @@ export const aluminumAlloyGuide:Guide={
  title:aluminumAlloyMetadata.title,
  intro:"6061 is a starting point when its strength and finish suit the part and its environment. 7075 may help where a loaded section needs more strength within limited space. The alloys have similar elastic stiffness, so excessive wall deflection usually needs a geometry review too.",
  visual:'materials',
- closing:'Discuss the alloy for your part',
+ closing:'Not sure which alloy? Ask us',
  sections:[
   {
    id:'alloy-comparison',title:'Strength, deflection and appearance',

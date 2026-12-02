@@ -13,7 +13,7 @@ export const cncProcessGuide:Guide={
  title:'Choose the CNC machining route',
  intro:"The working surfaces of a part determine where a cutter needs to reach and how the part can be held. Turning, milling and multi-axis work address different shapes and access problems; one part may need a combination.",
  visual:'process',
- closing:'Review the machining route for your part',
+ closing:'Let us suggest a machining route',
  sections:[
   {
    id:'process-comparison',title:'Choose by geometry',aliases:['section-1'],
