@@ -8,9 +8,9 @@
       "reason": "Published the confirmed production lead time of 7–14 business days on the English homepage."
     },
     "/resources/": {
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-03",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Added links to the new editorial articles."
+      "reason": "Published links to the December 3 editorial articles."
     },
     "/resources/faq/": {
       "lastmod": "2026-11-08",
@@ -18,14 +18,14 @@
       "reason": "Published directory, introduction or FAQ copy changed."
     },
     "/resources/ordering/": {
-      "lastmod": "2026-11-12",
-      "evidence": "docs/article-editorial-review.md",
-      "reason": "Article titles or summaries updated through the shared reviewed article data in the local candidate."
+      "lastmod": "2026-12-03",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published links to the December 3 editorial articles."
     },
     "/resources/technical-guides/": {
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-03",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Added links to the new editorial articles."
+      "reason": "Published links to the December 3 editorial articles."
     },
     "/resources/ordering/cnc-machining-cost-factors/": {
       "lastmod": "2026-11-16",
@@ -226,6 +226,31 @@
       "lastmod": "2026-12-02",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "First publication of editorial article G26-A2."
+    },
+    "/resources/ordering/quote-customer-supplied-casting-machining/": {
+      "lastmod": "2026-12-03",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "First publication of editorial article G08-A1."
+    },
+    "/resources/technical-guides/ptfe-part-fits-creep-and-seal-design/": {
+      "lastmod": "2026-12-03",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "First publication of editorial article G15-A2."
+    },
+    "/resources/ordering/order-custom-precision-stepped-shafts/": {
+      "lastmod": "2026-12-03",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "First publication of editorial article G20-A1."
+    },
+    "/resources/technical-guides/intercooler-end-tank-design-ports-walls-and-joints/": {
+      "lastmod": "2026-12-03",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "First publication of editorial article G28-A2."
+    },
+    "/resources/technical-guides/covered-roller-hardness-diameter-runout-and-profile/": {
+      "lastmod": "2026-12-03",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "First publication of editorial article G32-A2."
     }
   }
 }

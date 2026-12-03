@@ -24,3 +24,13 @@ Publish the reviewed commit to GitHub `main` and the matching production package
 | G14-A2 | `peek-machining-grades-tolerances-and-finish` | Finished PEEK parts from the workshop video archive |
 | G19-A2 | `design-machined-bracket-datums-and-fits` | Bracket from the LZZ finished-parts gallery |
 | G26-A2 | `design-throttle-housing-bore-shaft-and-flange` | Throttle housing CAD reference from the LZZ parts gallery |
+
+## 2026-12-03
+
+| Source | Slug | Cover |
+| --- | --- | --- |
+| G08-A1 | `quote-customer-supplied-casting-machining` | Original housing photo from the LZZ parts gallery |
+| G15-A2 | `ptfe-part-fits-creep-and-seal-design` | Original PTFE workshop photo |
+| G20-A1 | `order-custom-precision-stepped-shafts` | Original turned-shaft workshop photo |
+| G28-A2 | `intercooler-end-tank-design-ports-walls-and-joints` | Original intercooler assembly reference photo |
+| G32-A2 | `covered-roller-hardness-diameter-runout-and-profile` | Original covered-roller archive photo |
