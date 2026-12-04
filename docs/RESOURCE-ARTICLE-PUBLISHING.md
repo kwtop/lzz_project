@@ -34,3 +34,12 @@ Publish the reviewed commit to GitHub `main` and the matching production package
 | G20-A1 | `order-custom-precision-stepped-shafts` | Original turned-shaft workshop photo |
 | G28-A2 | `intercooler-end-tank-design-ports-walls-and-joints` | Original intercooler assembly reference photo |
 | G32-A2 | `covered-roller-hardness-diameter-runout-and-profile` | Original covered-roller archive photo |
+
+## 2026-12-04
+
+| Source | Slug | Cover |
+| --- | --- | --- |
+| G10-A2 | `compare-stainless-grades-for-cnc-parts` | Turned parts from the LZZ stainless-steel gallery |
+| G18-A2 | `designing-aluminum-enclosures-for-cnc-machining` | Existing enclosure gallery photograph. Revised English and Spanish pages at their original URLs. |
+| G21-A2 | `design-bushing-press-fits-and-running-clearance` | Existing flanged-sleeve illustration |
+| G31-A1 | `order-gears-made-to-drawing-or-from-a-sample` | Original LZZ bevel gear archive photo |

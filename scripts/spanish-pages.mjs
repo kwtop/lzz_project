@@ -309,7 +309,7 @@ function translatePage(enDoc, esDoc, en, routeMap, translate, options) {
  return $.html();
 }
 
-export function buildSpanish({input = path.join(root, 'dist'), output = input, messages, extract = false, date, galleryComponent, interactionsAsset} = {}) {
+export function buildSpanish({input = path.join(root, 'dist'), output = input, messages, extract = false, date, pageDates = {}, galleryComponent, interactionsAsset} = {}) {
  const routes = routePairs(input);
  const collected = new Set();
  const missing = new Set();
@@ -326,7 +326,8 @@ export function buildSpanish({input = path.join(root, 'dist'), output = input, m
  };
  const pages = [];
  for (const [en, es] of routes) {
-  const html = translatePage(document(input,en),document(input,es),en,routes,translate,{date,galleryComponent,interactionsAsset,renderGallery});
+  const lastmod = pageDates[es]?.lastmod ?? date;
+  const html = translatePage(document(input,en),document(input,es),en,routes,translate,{date:lastmod,galleryComponent,interactionsAsset,renderGallery});
   pages.push([es,html]);
  }
  if (missing.size) throw new Error('Missing '+missing.size+' Spanish translations: '+[...missing].slice(0,6).join(' | '));
@@ -353,8 +354,9 @@ if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.me
  const dist = path.join(root,'dist');
  const messages = JSON.parse(fs.readFileSync(path.join(root,'src/data/es/translated-pages.json'),'utf8'));
  const {date} = JSON.parse(fs.readFileSync(path.join(root,'src/data/spanishRelease.json'),'utf8'));
+ const {pages:pageDates} = JSON.parse(fs.readFileSync(path.join(root,'src/data/pageLastModified.json'),'utf8'));
  const gallery = document(dist,'/machined-parts/gallery/');
  const galleryComponent = gallery('astro-island[component-url*="PartsCatalogueExplorerRedesigned"]').attr('component-url');
- const pages = buildSpanish({input:dist,date,messages,galleryComponent,interactionsAsset:localizedInteractionAsset(dist)});
+ const pages = buildSpanish({input:dist,date,pageDates,messages,galleryComponent,interactionsAsset:localizedInteractionAsset(dist)});
  console.log(JSON.stringify({fullSpanishPages:pages}));
 }

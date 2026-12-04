@@ -8,9 +8,9 @@
       "reason": "Published the confirmed production lead time of 7–14 business days on the English homepage."
     },
     "/resources/": {
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published links to the December 3 editorial articles."
+      "reason": "Added links to the December 4 editorial articles."
     },
     "/resources/faq/": {
       "lastmod": "2026-11-08",
@@ -18,14 +18,14 @@
       "reason": "Published directory, introduction or FAQ copy changed."
     },
     "/resources/ordering/": {
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published links to the December 3 editorial articles."
+      "reason": "Added the guide for quoting gear blanks and finished gears."
     },
     "/resources/technical-guides/": {
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-04",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published links to the December 3 editorial articles."
+      "reason": "Added stainless and bushing guides and refreshed the enclosure guide."
     },
     "/resources/ordering/cnc-machining-cost-factors/": {
       "lastmod": "2026-11-16",
@@ -78,9 +78,9 @@
       "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
     },
     "/resources/technical-guides/designing-aluminum-enclosures-for-cnc-machining/": {
-      "lastmod": "2026-11-16",
-      "evidence": "docs/resource-language-cleanup-20261116.md",
-      "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
+      "lastmod": "2026-12-04",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Revised enclosure wall support, connector access, gasket grooves, and finished lid clearance."
     },
     "/resources/technical-guides/what-to-check-before-machining-a-cast-housing/": {
       "lastmod": "2026-11-16",
@@ -251,6 +251,26 @@
       "lastmod": "2026-12-03",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "First publication of editorial article G32-A2."
+    },
+    "/es/recursos/guias-tecnicas/disenar-carcasas-de-aluminio/": {
+      "lastmod": "2026-12-04",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Updated the Spanish enclosure guide alongside its original English page."
+    },
+    "/resources/technical-guides/compare-stainless-grades-for-cnc-parts/": {
+      "lastmod": "2026-12-04",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the stainless steel grade and inspection guide."
+    },
+    "/resources/technical-guides/design-bushing-press-fits-and-running-clearance/": {
+      "lastmod": "2026-12-04",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the bushing press fit and running clearance guide."
+    },
+    "/resources/ordering/order-gears-made-to-drawing-or-from-a-sample/": {
+      "lastmod": "2026-12-04",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the procurement guide for gear blanks and finished gears."
     }
   }
 }

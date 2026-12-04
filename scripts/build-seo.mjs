@@ -13,7 +13,7 @@ export const resourceRoutes=readJSON(path.join(ROOT,'src/data/resourceRoutes.jso
 const baseLastModified=readJSON(path.join(ROOT,'src/data/pageLastModified.json'));
 const spanishRelease=readJSON(path.join(ROOT,'src/data/spanishRelease.json'));
 export const pageLastModified={...baseLastModified,pages:{...baseLastModified.pages,
- ...Object.fromEntries(spanishRelease.routes.map(route=>[route,{lastmod:spanishRelease.date,evidence:spanishRelease.evidence,reason:'Full Spanish localisation of the matching English page layout and content'}])),
+ ...Object.fromEntries(spanishRelease.routes.map(route=>[route,baseLastModified.pages[route]??{lastmod:spanishRelease.date,evidence:spanishRelease.evidence,reason:'Full Spanish localisation of the matching English page layout and content'}])),
 }};
 
 function sourceURLs() {
