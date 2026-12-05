@@ -34,9 +34,11 @@ const mainTable=mainTables[article.slug];
 const orderedModules=!plan.editorial&&mainTable&&modules.some(item=>item.section.id===mainTable)?[...modules.filter(item=>item.section.id===mainTable),...modules.filter(item=>item.section.id!==mainTable)]:modules;
 const guideSources=resourceSources(orderedModules);
 const articleSection=libraryGuide(article.slug).group==='machining'?'Technical guides':'RFQ & ordering';
-const coverCaption=article.slug==='designing-aluminum-enclosures-for-cnc-machining'
- ? 'Machined aluminum enclosure from the LZZ gallery with a recessed cavity, a closure rim and mounting features.'
- : undefined;
+const articleCoverCaptions:Partial<Record<string,string>>={
+ 'designing-aluminum-enclosures-for-cnc-machining':'Machined aluminum enclosure from the LZZ gallery with a recessed cavity, a closure rim and mounting features.',
+ 'datums-and-hole-position-on-circular-machined-parts':'Circular component from the LZZ gallery with a stepped bore and several sets of face holes.',
+};
+const coverCaption=articleCoverCaptions[article.slug];
 ---
 <Layout title={resourceSearchCopy[article.slug]?.seoTitle||productGuide?.seoTitle||title} description={article.description} article articleHeadline={plan.heading||title} articlePublished={productGuide?productGuidePublished:undefined} articleImage={resourceCovers[article.slug]?.src||articleImages[article.slug]} articleAuthor={Boolean(plan.editorial)} articleModified={plan.editorial?.updated} articleSection={articleSection} articleSources={guideSources} cta={false}>
  <article class:list={['rs-page','rs-guide','rs-guide-layout','rd-page','rs-guide--'+article.slug,{'rs-long-guide':Boolean(plan.editorial),'rs-product-guide':Boolean(productGuide)}]}><DisclosureAnchors/>

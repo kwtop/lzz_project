@@ -8,9 +8,9 @@
       "reason": "Published the confirmed production lead time of 7–14 business days on the English homepage."
     },
     "/resources/": {
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-05",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Added links to the December 4 editorial articles."
+      "reason": "Linked the latest illustrated technical and ordering guides."
     },
     "/resources/faq/": {
       "lastmod": "2026-11-08",
@@ -18,14 +18,14 @@
       "reason": "Published directory, introduction or FAQ copy changed."
     },
     "/resources/ordering/": {
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-05",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Added the guide for quoting gear blanks and finished gears."
+      "reason": "Added the machined plastic insulator ordering guide."
     },
     "/resources/technical-guides/": {
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-05",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Added stainless and bushing guides and refreshed the enclosure guide."
+      "reason": "Added pocket and brass guides and linked the revised flange guide."
     },
     "/resources/ordering/cnc-machining-cost-factors/": {
       "lastmod": "2026-11-16",
@@ -98,9 +98,9 @@
       "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
     },
     "/resources/technical-guides/datums-and-hole-position-on-circular-machined-parts/": {
-      "lastmod": "2026-11-16",
-      "evidence": "docs/resource-language-cleanup-20261116.md",
-      "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
+      "lastmod": "2026-12-05",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Revised flange bolt-circle dimensions, pattern clocking, runout and final inspection."
     },
     "/resources/technical-guides/choosing-thread-and-seal-requirements-for-machined-fittings/": {
       "lastmod": "2026-11-16",
@@ -271,6 +271,26 @@
       "lastmod": "2026-12-04",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Published the procurement guide for gear blanks and finished gears."
+    },
+    "/resources/technical-guides/milling-pocket-wall-datum-design/": {
+      "lastmod": "2026-12-05",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published a guide to CNC pocket radii, thin walls, tool access and finished bore fits."
+    },
+    "/resources/technical-guides/brass-alloy-plating-and-passage-design/": {
+      "lastmod": "2026-12-05",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published a guide to brass grades, plated fits and cross-hole deburring."
+    },
+    "/es/recursos/guias-tecnicas/referencias-y-posicion-de-agujeros/": {
+      "lastmod": "2026-12-05",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the matching Spanish revision at the existing flange guide URL."
+    },
+    "/resources/ordering/order-custom-cnc-machined-plastic-insulators/": {
+      "lastmod": "2026-12-05",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published an ordering guide to machined insulator prototypes, lot records and separate electrical checks."
     }
   }
 }

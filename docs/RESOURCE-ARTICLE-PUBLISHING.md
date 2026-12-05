@@ -43,3 +43,12 @@ Publish the reviewed commit to GitHub `main` and the matching production package
 | G18-A2 | `designing-aluminum-enclosures-for-cnc-machining` | Existing enclosure gallery photograph. Revised English and Spanish pages at their original URLs. |
 | G21-A2 | `design-bushing-press-fits-and-running-clearance` | Existing flanged-sleeve illustration |
 | G31-A1 | `order-gears-made-to-drawing-or-from-a-sample` | Original LZZ bevel gear archive photo |
+
+## 2026-12-05
+
+| Source | Slug | Cover |
+| --- | --- | --- |
+| G02-A2 | `milling-pocket-wall-datum-design` | Original LZZ workshop photo of a recessed component in a milling setup |
+| G12-A2 | `brass-alloy-plating-and-passage-design` | Original LZZ photo of a batch of brass fittings |
+| G23-A2 | `datums-and-hole-position-on-circular-machined-parts` | Existing circular-component gallery reference and datum diagram. Revised English and Spanish pages at their original URLs. |
+| G30-A1 | `order-custom-cnc-machined-plastic-insulators` | Slotted component reference from the LZZ insulating-parts gallery |
