@@ -8,7 +8,7 @@
       "reason": "Published the confirmed production lead time of 7–14 business days on the English homepage."
     },
     "/resources/": {
-      "lastmod": "2026-12-05",
+      "lastmod": "2026-12-06",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Linked the latest illustrated technical and ordering guides."
     },
@@ -18,14 +18,14 @@
       "reason": "Published directory, introduction or FAQ copy changed."
     },
     "/resources/ordering/": {
-      "lastmod": "2026-12-05",
+      "lastmod": "2026-12-06",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Added the machined plastic insulator ordering guide."
+      "reason": "Added the billet cover purchasing guide."
     },
     "/resources/technical-guides/": {
-      "lastmod": "2026-12-05",
+      "lastmod": "2026-12-06",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Added pocket and brass guides and linked the revised flange guide."
+      "reason": "Added batch repeatability and nylon guides and refreshed the existing plunger guide."
     },
     "/resources/ordering/cnc-machining-cost-factors/": {
       "lastmod": "2026-11-16",
@@ -118,9 +118,9 @@
       "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
     },
     "/resources/technical-guides/what-matters-when-ordering-a-custom-indexing-plunger/": {
-      "lastmod": "2026-11-16",
-      "evidence": "docs/resource-language-cleanup-20261116.md",
-      "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
+      "lastmod": "2026-12-06",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Updated the custom plunger guide with installed engagement, spring behavior and acceptance conditions."
     },
     "/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/": {
       "lastmod": "2026-11-16",
@@ -291,6 +291,26 @@
       "lastmod": "2026-12-05",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Published an ordering guide to machined insulator prototypes, lot records and separate electrical checks."
+    },
+    "/resources/technical-guides/low-volume-cnc-batch-repeatability/": {
+      "lastmod": "2026-12-06",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published low-volume repeatability, inspection and material traceability guidance."
+    },
+    "/resources/technical-guides/nylon-machining-moisture-fits-and-stock/": {
+      "lastmod": "2026-12-06",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published nylon stock, conditioning, fit and inspection guidance."
+    },
+    "/resources/ordering/order-custom-billet-engine-covers-with-fit-checks/": {
+      "lastmod": "2026-12-06",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published a billet cover quote and first-article guide."
+    },
+    "/es/recursos/guias-tecnicas/pedir-pasador-de-indexado-a-medida/": {
+      "lastmod": "2026-12-06",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the matching Spanish revision at the existing plunger guide URL."
     }
   }
 }

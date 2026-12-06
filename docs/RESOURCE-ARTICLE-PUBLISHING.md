@@ -52,3 +52,12 @@ Publish the reviewed commit to GitHub `main` and the matching production package
 | G12-A2 | `brass-alloy-plating-and-passage-design` | Original LZZ photo of a batch of brass fittings |
 | G23-A2 | `datums-and-hole-position-on-circular-machined-parts` | Existing circular-component gallery reference and datum diagram. Revised English and Spanish pages at their original URLs. |
 | G30-A1 | `order-custom-cnc-machined-plastic-insulators` | Slotted component reference from the LZZ insulating-parts gallery |
+
+## 2026-12-06
+
+| Source | Slug | Cover |
+| --- | --- | --- |
+| G06-A2 | `low-volume-cnc-batch-repeatability` | Original LZZ photo of a batch of stepped turned parts |
+| G17-A2 | `nylon-machining-moisture-fits-and-stock` | Existing illustration of a recessed polymer part on a fixture, captioned as an illustration |
+| G27-A1 | `order-custom-billet-engine-covers-with-fit-checks` | Original archive photograph of a contoured machined cover |
+| G29-A2 | `what-matters-when-ordering-a-custom-indexing-plunger` | Existing indexing-plunger gallery reference and cross-section illustration. Revised English and Spanish pages at their original URLs. |
