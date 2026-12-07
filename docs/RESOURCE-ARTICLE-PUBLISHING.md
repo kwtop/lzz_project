@@ -61,3 +61,12 @@ Publish the reviewed commit to GitHub `main` and the matching production package
 | G17-A2 | `nylon-machining-moisture-fits-and-stock` | Existing illustration of a recessed polymer part on a fixture, captioned as an illustration |
 | G27-A1 | `order-custom-billet-engine-covers-with-fit-checks` | Original archive photograph of a contoured machined cover |
 | G29-A2 | `what-matters-when-ordering-a-custom-indexing-plunger` | Existing indexing-plunger gallery reference and cross-section illustration. Revised English and Spanish pages at their original URLs. |
+
+## 2026-12-07
+
+| Source | Slug | Cover |
+| --- | --- | --- |
+| G03-A2 | `turning-bore-shoulder-seal-design` | Existing gallery reference of a threaded collar with side windows |
+| G11-A1 | `order-machined-copper-contact-thermal-parts` | Existing copper-alloy detail, identified as an illustration |
+| G24-A2 | `preparing-an-impeller-model-for-5-axis-machining` | Existing swept-blade impeller gallery reference and diagram. Revised English and Spanish pages at their original URLs. |
+| G31-A2 | `custom-gear-data-tooth-accuracy-and-mesh` | Original LZZ archive photograph of cylindrical gears |

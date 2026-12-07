@@ -8,7 +8,7 @@
       "reason": "Published the confirmed production lead time of 7–14 business days on the English homepage."
     },
     "/resources/": {
-      "lastmod": "2026-12-06",
+      "lastmod": "2026-12-07",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Linked the latest illustrated technical and ordering guides."
     },
@@ -18,14 +18,14 @@
       "reason": "Published directory, introduction or FAQ copy changed."
     },
     "/resources/ordering/": {
-      "lastmod": "2026-12-06",
+      "lastmod": "2026-12-07",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Added the billet cover purchasing guide."
+      "reason": "Added the copper contact and thermal part ordering guide."
     },
     "/resources/technical-guides/": {
-      "lastmod": "2026-12-06",
+      "lastmod": "2026-12-07",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Added batch repeatability and nylon guides and refreshed the existing plunger guide."
+      "reason": "Added the turned bore and gear mesh guides and refreshed the impeller guide."
     },
     "/resources/ordering/cnc-machining-cost-factors/": {
       "lastmod": "2026-11-16",
@@ -108,9 +108,9 @@
       "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
     },
     "/resources/technical-guides/preparing-an-impeller-model-for-5-axis-machining/": {
-      "lastmod": "2026-11-16",
-      "evidence": "docs/resource-final-review-20261116.md",
-      "reason": "Second paragraph-level language and intent review; redundant phrasing clarified while preserving explicit core long-tail terms, conditions and examples."
+      "lastmod": "2026-12-07",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Updated impeller passage access, tolerances, finish allowance and approval scope."
     },
     "/resources/technical-guides/specifying-a-billet-intake-manifold-for-machining/": {
       "lastmod": "2026-11-16",
@@ -311,6 +311,26 @@
       "lastmod": "2026-12-06",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Published the matching Spanish revision at the existing plunger guide URL."
+    },
+    "/resources/technical-guides/turning-bore-shoulder-seal-design/": {
+      "lastmod": "2026-12-07",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published a design guide for deep turned bores, shoulders and seal surfaces."
+    },
+    "/resources/ordering/order-machined-copper-contact-thermal-parts/": {
+      "lastmod": "2026-12-07",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published procurement guidance for copper contacts and thermal parts."
+    },
+    "/resources/technical-guides/custom-gear-data-tooth-accuracy-and-mesh/": {
+      "lastmod": "2026-12-07",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published gear geometry, flank accuracy and pair inspection guidance."
+    },
+    "/es/recursos/guias-tecnicas/modelo-de-impulsor-para-cinco-ejes/": {
+      "lastmod": "2026-12-07",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the matching Spanish revision at the existing impeller guide URL."
     }
   }
 }
