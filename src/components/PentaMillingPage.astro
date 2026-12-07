@@ -13,7 +13,6 @@ import CapabilityApplications from './CapabilityApplications.astro';
 import CapabilityDecisionGuide from './CapabilityDecisionGuide.astro';
 import {capabilityDecisions} from '../data/capabilityDecisions';
 import {siteImage} from '../data/siteImages';
-import PentaVisual from './PentaVisual.astro';
 
 interface Props {page:RevisedCapability;quoteHref:string}
 const {page,quoteHref}=Astro.props;
@@ -33,7 +32,7 @@ const requests=[
 <div class="pn-milling-page">
  <PentaInnerHero title={page.plan.title} id="milling-title" lead={guide.lead} slug={page.slug} part={hero} quoteHref={quoteHref} secondaryHref="#part-examples" secondaryLabel="See milled parts"/>
  <section class="pn-milling-section pi-milling-expertise" data-core-section="technical expertise"><div class="pn-milling-drawing" id="geometry-review" data-technical-section="drawing" aria-labelledby="milling-drawing-title">
-  <div class="pn-milling-drawing-grid"><div><h2 id="milling-drawing-title">{page.plan.geometry.title}</h2><p>{guide.featureIntro}</p><h3 id="size-and-setup-review">Size and workholding</h3><p>{page.overview.workholding}</p></div><PentaVisual image={siteImage('prismatic-process')} class="pn-milling-feature-image" sizes="(max-width:767px) calc(100vw - 40px), 46vw"/>
+  <div class="pn-milling-drawing-grid"><div><h2 id="milling-drawing-title">{page.plan.geometry.title}</h2><p>{guide.featureIntro}</p><h3 id="size-and-setup-review">Size and workholding</h3><p>{page.overview.workholding}</p></div><figure class="pn-milling-feature-image" data-image-origin="image-reference"><img src="/media/penta-next-20261017/tool-access-1440.webp" srcset="/media/penta-next-20261017/tool-access-480.webp 480w, /media/penta-next-20261017/tool-access-800.webp 800w, /media/penta-next-20261017/tool-access-1440.webp 1440w" sizes="(max-width:767px) calc(100vw - 40px), 46vw" width="1448" height="1086" alt="Pocket geometry and an end mill showing how depth and internal corner radii affect tool access" loading="lazy"/></figure>
   </div>
   <CapabilityDecisionGuide slug={page.slug}/>
   <div class="pn-milling-scope-answers">{page.scopeQuestions.map(item=><div><h3>{item.question}</h3><p>{item.answer}</p></div>)}</div>
@@ -44,7 +43,7 @@ const requests=[
 
  <section class="pn-milling-section pn-milling-practice" id="machining-studies" data-core-section="setups" aria-labelledby="milling-setups-title">
   <header class="pn-milling-heading"><h2 id="milling-setups-title">One part, two milling setups</h2><p>We locate the side cuts from the first machined faces to keep features aligned across setups.</p></header>
-  <div class="pn-milling-setup-pair">{page.plan.steps.slice(0,2).map((step,index)=><figure data-image-origin={setupPhotos[index].origin}><img src={setupPhotos[index].src} srcset={setupPhotos[index].srcset} sizes="(max-width:900px) calc(100vw - 80px), 510px" width={setupPhotos[index].width} height={setupPhotos[index].height} alt={setupPhotos[index].alt} loading="lazy" decoding="async"/><figcaption><h3>{step.title}</h3><p>{step.text}</p></figcaption></figure>)}</div>
+  <div class="pn-milling-setup-pair">{page.plan.steps.slice(0,2).map((step,index)=><figure data-image-origin="image-reference"><img src={setupPhotos[index].src} srcset={setupPhotos[index].srcset} sizes="(max-width:900px) calc(100vw - 80px), 510px" width={setupPhotos[index].width} height={setupPhotos[index].height} alt={setupPhotos[index].alt} loading="lazy" decoding="async"/><figcaption><h3>{step.title}</h3><p>{step.text}</p></figcaption></figure>)}</div>
   <div class="pn-milling-process-foot">{page.study&&<a class="rd-link" href={page.study.href}>See the two-setup milling job</a>}</div>
  </section>
 

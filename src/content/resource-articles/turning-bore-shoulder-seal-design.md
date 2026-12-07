@@ -6,7 +6,7 @@ title: "Designing turned bores, shoulders and sealing surfaces"
 seoTitle: "CNC Turning Design for Bores, Shoulders and Seals"
 description: "Review deep-bore reach, internal shoulders and seal surfaces for CNC turning. Define live-tool access, thin-wall support and finished fit."
 published: "2026-12-07"
-image: {"src":"/media/product-sources-20261015/p06-1200.webp","srcset":"/media/product-sources-20261015/p06-480.webp 480w, /media/product-sources-20261015/p06-800.webp 800w","width":800,"height":800,"id":"g03-a2-cover","alt":"Cylindrical machined components with bores and side openings","caption":"Cylindrical components from the LZZ archive, showing bores and side openings.","origin":"original-photo"}
+image: {"id":"g03-a2-cover","src":"/media/product-photography-20261018/p06-1440.webp","srcset":"/media/product-photography-20261018/p06-320.webp 320w, /media/product-photography-20261018/p06-480.webp 480w, /media/product-photography-20261018/p06-800.webp 800w, /media/product-photography-20261018/p06-1120.webp 1120w, /media/product-photography-20261018/p06-1440.webp 1440w","width":1440,"height":1080,"alt":"Threaded brass collar with a turned bore and side windows","caption":"Collar reference from the LZZ gallery, showing a bore and side openings. A section through the ordered part defines the working diameter, shoulder and any seal land.","origin":"image-reference"}
 sources: ["https://www.sandvik.coromant.com/en-us/knowledge/general-turning/internal-turning","https://cdn.skfmediahub.skf.com/api/public/093bfdd5380c6c45/pdf_preview_medium/093bfdd5380c6c45_pdf_preview_medium.pdf#page=31"]
 ---
 

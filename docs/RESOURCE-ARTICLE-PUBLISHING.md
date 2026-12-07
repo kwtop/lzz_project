@@ -6,8 +6,7 @@ The English editorial source is `D:/关键词研究汇总/lzz/文章`. The actua
 
 - Compare the draft ID and intended URL with the release records and the live sitemap. Review its search intent alongside existing articles on the same topic. For an update, keep the existing canonical URL and review localized equivalents where the revised facts or metadata apply.
 - Add new articles under `src/content/resource-articles/` using the first batch as the frontmatter example. Keep article IDs and slugs unique. The template adds the H1 and section links, so the Markdown body starts with the lead paragraph and uses H2s for its main sections.
-- Use an original, relevant photograph, workshop video frame or verified CAD asset when one is available. Give it accurate alt text and, where useful, a factual caption. Check each responsive variant. Publish without a cover when the source cannot be verified. Keep generated images and generatively edited derivatives out of the site, including thumbnails and social previews.
-- Attribute technical claims to their sources. Label verified teaching drawings and hypothetical calculations as examples.
+- Use an approved, relevant image with accurate alt text and a visible caption. Check the asset and each responsive variant. Identify diagrams, CAD and process illustrations as such. Attribute technical claims to the underlying references and label hypothetical calculations.
 - Record publication and meaningful directory changes in `src/data/pageLastModified.json`. The Resources page links the latest five articles. The applicable directory links every published article in its category. The English listing is omitted from Spanish pages until translated articles are available.
 
 ## Verify and release

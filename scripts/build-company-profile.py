@@ -1,13 +1,10 @@
-from io import BytesIO
 from pathlib import Path
 
-from PIL import Image
 from reportlab.lib import colors
 from reportlab.lib.colors import HexColor
 from reportlab.lib.enums import TA_LEFT
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.lib.units import mm
-from reportlab.lib.utils import ImageReader
 from reportlab.pdfbase import pdfmetrics
 from reportlab.pdfbase.ttfonts import TTFont
 from reportlab.pdfgen import canvas
@@ -17,8 +14,8 @@ from reportlab.platypus import Paragraph
 ROOT = Path(__file__).resolve().parents[1]
 OUTPUT = ROOT / "public" / "downloads" / "lzz-company-profile-2026.pdf"
 LOGO = ROOT / "public" / "media" / "lzz-logo.png"
-WORKSHOP_IMAGE = ROOT / "public" / "media" / "evidence" / "workshop-wide-1600.webp"
-INSPECTION_IMAGE = ROOT / "public" / "media" / "evidence" / "cmm-room-1600.webp"
+WORKSHOP_IMAGE = ROOT / "scripts" / "assets" / "company-profile-workshop.jpg"
+INSPECTION_IMAGE = ROOT / "scripts" / "assets" / "company-profile-inspection.jpg"
 
 PAGE_W, PAGE_H = 420 * mm, 285 * mm
 INK = HexColor("#1d252c")
@@ -64,14 +61,6 @@ def draw_paragraph(pdf, text, x, top, width, style):
     _, height = block.wrap(width, PAGE_H)
     block.drawOn(pdf, x, top - height)
     return top - height
-
-
-def photo_for_print(source):
-    with Image.open(source) as original:
-        data = BytesIO()
-        original.convert("RGB").save(data, format="JPEG", quality=90, optimize=True)
-    data.seek(0)
-    return ImageReader(data)
 
 
 def section_heading(pdf, text, x, y, size=16):
@@ -151,8 +140,9 @@ def main():
     y = draw_bullet(pdf, "5-axis and multi-axis machining, with tool access and machine capacity assessed from your drawing.", 54, y, 515)
     y = draw_bullet(pdf, "Orders from 1 piece. Production takes 7-14 business days after drawing and order confirmation, including surface finishing; shipping time is additional.", 54, y, 515)
 
-    pdf.drawImage(photo_for_print(WORKSHOP_IMAGE), 638, 370, width=450, height=300,
+    pdf.drawImage(str(WORKSHOP_IMAGE), 638, 370, width=450, height=300,
                   preserveAspectRatio=True, anchor="c", mask="auto")
+    # Internal provenance: workshop asset is AI-generated, not an LZZ factory photograph or equipment inventory.
     section_heading(pdf, "Parts and materials", 638, 319, 14)
     draw_paragraph(
         pdf,
@@ -253,8 +243,9 @@ def main():
         y = draw_bullet(pdf, text, 52, y, 520, NOTE) - 5
 
     # Lower-right inspection scene and careful tolerance language.
-    pdf.drawImage(photo_for_print(INSPECTION_IMAGE), 798, 210, width=330, height=220,
+    pdf.drawImage(str(INSPECTION_IMAGE), 798, 210, width=330, height=220,
                   preserveAspectRatio=True, anchor="c", mask="auto")
+    # Internal provenance: inspection asset is AI-generated, not LZZ staff, measurement results or calibration records.
     section_heading(pdf, "Inspection and feature-specific tolerances", 648, 170, 14)
     draw_paragraph(
         pdf,

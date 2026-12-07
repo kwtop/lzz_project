@@ -42,10 +42,10 @@ export function capabilityScene(slug:string):InteriorImage {
 
 export const resourceCovers:Record<string,InteriorImage>={
  ...productGuideCovers,
- 'cnc-machining-cost-factors':{...siteImage('guide-quotations'),caption:'Part review during a workshop visit.'},
+ 'cnc-machining-cost-factors':{...siteImage('guide-quotations'),caption:'Machining cost review · illustration'},
  'rfq-checklist':siteImage('guide-rfq'),
  'critical-features-cnc-drawing':siteImage('guide-critical-features'),
- '6061-vs-7075-cnc-aluminum':{...siteImage('guide-materials'),caption:'Coated metal parts from the workshop archive.'},
+ '6061-vs-7075-cnc-aluminum':{...siteImage('guide-materials'),caption:'Material and surface choices · illustration'},
  'cnc-process-selection':siteImage('guide-process-selection'),
  'material-and-finish-checklist':siteImage('guide-materials'),
  'compare-cnc-machining-quotations':siteImage('guide-quotations'),

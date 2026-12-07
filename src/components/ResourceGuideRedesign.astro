@@ -24,7 +24,7 @@ const {article}=Astro.props,productGuide=productGuideBySlug[article.slug],plan=s
 const title=plan.title||article.title,quoteHref='/quote/?'+new URLSearchParams({part:article.title,source:Astro.url.pathname}).toString();
 const hasTeachingExample=article.slug==='critical-features-cnc-drawing';
 const alloyExample=article.slug==='6061-vs-7075-cnc-aluminum';
-const articleImages:Record<string,string>={'6061-vs-7075-cnc-aluminum':resourceCovers['6061-vs-7075-cnc-aluminum'].src,'cnc-machining-cost-factors':resourceCovers['cnc-machining-cost-factors'].src,'critical-features-cnc-drawing':'/media/evidence/multi-feature-milling-parts-1600.webp','cnc-process-selection':'/media/evidence/turning-operation-1600.webp','material-and-finish-checklist':siteImage('coated-bars').src,'custom-cnc-parts-shipping-checklist':'/media/evidence/shipping-example-1600.webp'};
+const articleImages:Record<string,string>={'6061-vs-7075-cnc-aluminum':resourceCovers['6061-vs-7075-cnc-aluminum'].src,'cnc-machining-cost-factors':resourceCovers['cnc-machining-cost-factors'].src,'critical-features-cnc-drawing':'/media/evidence/multi-feature-milling-parts-1600.webp','cnc-process-selection':'/media/evidence/turning-operation-1600.webp','material-and-finish-checklist':siteImage('coated-round').src,'custom-cnc-parts-shipping-checklist':'/media/evidence/shipping-example-1600.webp'};
 const related=plan.related.map(libraryGuide);
 const modules=rfq?[...plan.modules.filter(item=>item.kind==='brief'),...plan.modules.filter(item=>item.kind!=='brief')]:plan.modules;
 const rfqNav:Record<string,string>={'rfq-template':'Inquiry template','drawing-package':'Drawings & inspection','material-finish':'Material & finish','commercial-brief':'Quantity & delivery'};

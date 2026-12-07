@@ -9,9 +9,8 @@ For every website design or redesign task:
    before changing the layout.
 3. Use 4–7 core sections for typical showcase pages,
    unless the content justifies an exception.
-4. Use original photos, workshop footage and verified drawings or CAD on the
-   public site. Keep generated and generatively edited imagery out of public
-   pages, social previews and downloadable materials.
+4. Design images and text together. Use ImageGen
+   when appropriate and available.
 5. Implement, inspect full-page screenshots,
    and revise visible problems.
 6. Preserve factual content, SEO, and functionality.
