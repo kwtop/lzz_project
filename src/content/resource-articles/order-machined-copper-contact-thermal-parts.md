@@ -6,7 +6,6 @@ title: "How to order machined copper contacts and thermal parts"
 seoTitle: "Order CNC Copper Parts for Electrical and Thermal Use"
 description: "Quote machined copper contacts and thermal parts with a controlled alloy, finished contact faces, lot traceability and separate electrical or thermal acceptance."
 published: "2026-12-07"
-image: {"id":"g11-a1-cover","src":"/media/brass-copper-detail-v3.webp","width":1600,"height":900,"alt":"Illustration of a brass-colored threaded ring beside a copper-colored turned component","caption":"Illustration of machined copper-alloy forms and contact faces. The drawing and material record establish the alloy and conductivity for the ordered parts.","origin":"image-reference"}
 sources: ["https://store.astm.org/e1004-23.html"]
 ---
 

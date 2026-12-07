@@ -6,7 +6,6 @@ title: "How to specify nylon parts that still fit after conditioning"
 seoTitle: "Nylon Machining: Moisture, Stock Selection and Fits"
 description: "Choose PA6, PA66, cast or extruded nylon for CNC parts. Specify the service moisture condition, running clearance, insert fit and measurement setup."
 published: "2026-12-06"
-image: {"id":"g17-a2-cover","src":"/media/capabilities-section-20261014/plastic-support-1200.webp","srcset":"/media/capabilities-section-20261014/plastic-support-480.webp 480w, /media/capabilities-section-20261014/plastic-support-800.webp 800w, /media/capabilities-section-20261014/plastic-support-1200.webp 1200w","width":1200,"height":800,"alt":"Illustration of a recessed polymer part held on a rectangular fixture plate","caption":"Illustration of fixture support for a recessed polymer part. The drawing defines how a nylon part is supported and conditioned at inspection.","origin":"image-reference"}
 sources: ["https://www.ensingerplastics.com/en-us/thermoplastic-materials/pa-polyamide","https://store.astm.org/standards/d570","https://store.astm.org/standards/d618","https://ca.spirol.com/assets/files/ins-wp-how-to-design-the-proper-hole-for-heat-ultrasonic-inserts-ca.pdf#page=2"]
 ---
 

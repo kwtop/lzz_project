@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import EvidenceImage from '../components/EvidenceImage.astro';
 import '../styles/utility-approved.css';
 ---
 <Layout title="Page not found" description="The requested LZZ page could not be found. Explore machining capabilities or browse machined part examples." noindex={true} cta={false} designPath="/404.html">
@@ -19,8 +20,8 @@ import '../styles/utility-approved.css';
     <img src="/media/products-real-details-20261015/milling-enclosure-operation.webp" width="736" height="564" alt="Original photograph showing the milling tool, workpiece and vise"/>
     <div><strong>Machining capabilities</strong><span>Explore processes, materials and order stages.</span></div>
    </a>
-   <a href="/resources/" data-image-origin="image-reference">
-    <img src="/media/penta-rollout-20261017/drawing-review-800.webp" srcset="/media/penta-rollout-20261017/drawing-review-480.webp 480w, /media/penta-rollout-20261017/drawing-review-800.webp 800w, /media/penta-rollout-20261017/drawing-review-1440.webp 1440w" sizes="(max-width:767px) calc(100vw - 40px), 360px" width="1536" height="1024" alt="a simple aluminum block beside schematic drawing and model views for guide navigation"/>
+   <a href="/resources/" data-image-origin="original-photo">
+    <EvidenceImage id="visitor-part-discussion" sizes="(max-width:767px) calc(100vw - 40px), 360px"/>
     <div><strong>Ordering &amp; machining guides</strong><span>Prepare drawing requirements, comparisons and approvals.</span></div>
    </a>
   </nav>

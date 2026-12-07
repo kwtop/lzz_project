@@ -1,11 +1,14 @@
 import {partUseContexts} from './productBrowse';
 import {photo} from './evidence';
-import {siteImage} from './siteImages';
 const realCrop=(id:string,width:number,height:number,alt:string)=>({src:'/media/products-real-details-20261015/'+id+'.webp',srcset:undefined as string|undefined,width,height,nativeWidth:width,alt,origin:'original-photo-crop',caption:'Real crop from the original workshop photograph.'});
+const originalDetail=(id:string)=>{
+ const {src,srcset,width,height,alt,caption,kind}=photo(id);
+ return {src,srcset,width,height,alt,caption,origin:kind,nativeWidth:width,sourceHref:src};
+};
 export const realProductDetails:Record<string,ReturnType<typeof realCrop>&{sourceHref?:string}>={
- P27:{...siteImage('brass-presentation'),nativeWidth:1120,sourceHref:photo('brass-plugs').src},
- P33:{...siteImage('enclosures-presentation'),nativeWidth:1440,sourceHref:photo('aluminum-housings').src},
- P34:{...siteImage('turned-presentation'),nativeWidth:1120,sourceHref:'/media/product-sources-20261015/p34-1200.webp'},
+ P27:originalDetail('brass-plugs'),
+ P33:originalDetail('aluminum-housings'),
+ P34:originalDetail('metal-turned-batch'),
 };export const realStudyDetails:Record<string,ReturnType<typeof realCrop>>={
  'five-axis-operation':realCrop('five-axis-operation',688,576,'Closer view of the spindle, component and rotary fixture in the original workshop photograph'),
  'turn-mill-operation':realCrop('turn-mill-operation',736,516,'Closer view of cylindrical components held beneath the milling spindle'),

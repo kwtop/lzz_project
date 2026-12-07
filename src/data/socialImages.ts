@@ -1,5 +1,7 @@
 import siteImages from './siteImages.generated.json';
-import productImages from './productPhotography.generated.json';
+import productSources from './productSourceMedia.generated.json';
+import {productPhotograph} from './productPhotography';
+import {siteImage,type SiteImageId} from './siteImages';
 import evidenceImages from './evidence.generated.json';
 import newsImages from './companyNewsMedia.json';
 import additionalMedia from './additionalMedia.generated.json';
@@ -16,7 +18,9 @@ const editorialCovers:DescribedImage[]=[
 
 const descriptions=new Map<string,string>();
 const images:DescribedImage[]=[
- ...Object.values(siteImages),...Object.values(productImages),...Object.values(evidenceImages),
+ ...Object.keys(siteImages).map(id=>siteImage(id as SiteImageId)),
+ ...Object.keys(productSources).map(slug=>productPhotograph(slug)!),
+ ...Object.values(evidenceImages),
  ...Object.values(additionalMedia.photos).filter(photo=>photo.kind==='original-photo').map(photo=>({...photo,alt:photo.caption})),
  ...newsImages.map(image=>({...image,alt:image.caption})),...editorialCovers,
 ];

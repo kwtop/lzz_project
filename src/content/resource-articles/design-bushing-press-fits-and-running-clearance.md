@@ -6,7 +6,6 @@ title: "Designing a bushing press fit and checking running clearance"
 seoTitle: "Bushing Press Fits, Running Clearance and Bore Finish"
 description: "Calculate bushing press fit and installed running clearance separately. See how the sleeve shape, support, bore finish and service temperature affect fit."
 published: "2026-12-04"
-image: {"id":"g21-a2-cover","src":"/media/brand-photography-20261018/service-stainless-1120.webp","width":1120,"height":1400,"alt":"Illustration of a flanged sleeve with a central bore and mounting holes","caption":"Illustration of a flanged sleeve. The locating diameter, seating face and working bore need separate callouts on the drawing.","origin":"image-reference","srcset":"/media/brand-photography-20261018/service-stainless-480.webp 480w, /media/brand-photography-20261018/service-stainless-800.webp 800w, /media/brand-photography-20261018/service-stainless-1120.webp 1120w"}
 sources: ["https://www.igus.com/company/plain-bearings-install-and-quality-test-ca"]
 ---
 
