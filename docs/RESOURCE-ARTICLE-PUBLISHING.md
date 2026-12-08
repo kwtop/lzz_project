@@ -5,13 +5,13 @@ The English editorial source is `D:/关键词研究汇总/lzz/文章`. The actua
 ## Select and prepare an article
 
 - Compare the draft ID and intended URL with the release records and the live sitemap. Review its search intent alongside existing articles on the same topic. For an update, keep the existing canonical URL and review localized equivalents where the revised facts or metadata apply.
-- Add new articles under `src/content/resource-articles/` using the first batch as the frontmatter example. Keep article IDs and slugs unique. The template adds the H1 and section links, so the Markdown body starts with the lead paragraph and uses H2s for its main sections.
+- Add new articles under `src/content/resource-articles/` with unique article IDs and slugs. Use the source H1 as the page title rendered by the template. Keep the full Markdown body from the source draft in its original order and wording, including the lead, headings, tables, examples, FAQ and source links. For a replacement, publish the complete approved manuscript at the existing address. Get approval for any changes to the source prose.
 - Use an approved, relevant image with accurate alt text and a visible caption. Check the asset and each responsive variant. Identify diagrams, CAD and process illustrations as such. Attribute technical claims to the underlying references and label hypothetical calculations.
 - Record publication and meaningful directory changes in `src/data/pageLastModified.json`. The Resources page links the latest five articles. The applicable directory links every published article in its category. The English listing is omitted from Spanish pages until translated articles are available.
 
 ## Verify and release
 
-Run `npm run build`, `npm run check`, `npm run test:site`, `npm run test:seo` and `node scripts/verify-spanish.mjs`. Open each article and its image at desktop and phone widths. Review headings and anchor links, internal links, the inquiry CTA, the page metadata and Article structured data.
+Run `npm run build`, `npm run check`, `npm run test:site`, `npm run test:seo` and `node scripts/verify-spanish.mjs`. Open each article and its image at desktop and phone widths. Compare the prepared body with the source Markdown and verify that every original section appears on the live page. Review headings and anchor links, internal links, the inquiry CTA, the page metadata and Article structured data.
 
 Publish the reviewed commit to GitHub `main` and the matching production package to Cloudflare Pages `lzz-precision`. Preserve the active Worker and production bindings for content-only releases. Keep the release evidence under `D:/lzz/项目记录/每日文章发布/YYYY-MM-DD/`. Record each completed source ID, canonical URL, image, Git commit and confirmed deployment. Verify the new routes, images and sitemap on the official hostname. Search Console indexing status has its own record.
 
@@ -79,3 +79,7 @@ Publish the reviewed commit to GitHub `main` and the matching production package
 | G23-A1 | `order-custom-machined-flanges-from-a-controlled-drawing` | Original gallery reference set, showing circular components and seating features. |
 | G22-A1 | `order-custom-threaded-fittings-and-adapters` | Original brass fitting batch photo in the workshop archive. |
 | G32-A1 | `order-custom-covered-rollers-for-existing-equipment` | Original covered-roller archive photo, showing the shaft ends beside the covers. |
+
+## Original manuscripts restored on 2026-12-08
+
+The December 2–8 batch uses the complete source manuscripts. The four older guides linked to Spanish editions use Markdown in `src/content/resource-guide-manuscripts/`. The build renders their English manuscripts after generating the established Spanish editions. Their existing URLs, diagram assets and section anchors still resolve. The published sources and per-page verification are recorded in the project release ledger.

@@ -10,7 +10,7 @@
     "/resources/": {
       "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Linked the latest technical and procurement articles."
+      "reason": "Restored original article titles on resource listings."
     },
     "/resources/faq/": {
       "lastmod": "2026-11-08",
@@ -20,12 +20,12 @@
     "/resources/ordering/": {
       "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Added procurement guides for custom flanges, threaded adapters and roller cores."
+      "reason": "Restored original article titles on resource listings."
     },
     "/resources/technical-guides/": {
       "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Added the acetal stock and press-fit guide."
+      "reason": "Restored original article titles on resource listings."
     },
     "/resources/ordering/cnc-machining-cost-factors/": {
       "lastmod": "2026-11-16",
@@ -78,9 +78,9 @@
       "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
     },
     "/resources/technical-guides/designing-aluminum-enclosures-for-cnc-machining/": {
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Revised enclosure wall support, connector access, gasket grooves, and finished lid clearance."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/what-to-check-before-machining-a-cast-housing/": {
       "lastmod": "2026-11-16",
@@ -98,9 +98,9 @@
       "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
     },
     "/resources/technical-guides/datums-and-hole-position-on-circular-machined-parts/": {
-      "lastmod": "2026-12-05",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Revised flange bolt-circle dimensions, pattern clocking, runout and final inspection."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/choosing-thread-and-seal-requirements-for-machined-fittings/": {
       "lastmod": "2026-11-16",
@@ -108,9 +108,9 @@
       "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
     },
     "/resources/technical-guides/preparing-an-impeller-model-for-5-axis-machining/": {
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Updated impeller passage access, tolerances, finish allowance and approval scope."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/specifying-a-billet-intake-manifold-for-machining/": {
       "lastmod": "2026-11-16",
@@ -118,9 +118,9 @@
       "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
     },
     "/resources/technical-guides/what-matters-when-ordering-a-custom-indexing-plunger/": {
-      "lastmod": "2026-12-06",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Updated the custom plunger guide with installed engagement, spring behavior and acceptance conditions."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/": {
       "lastmod": "2026-11-16",
@@ -203,54 +203,54 @@
       "reason": "Article titles or summaries updated through the shared reviewed article data in the local candidate."
     },
     "/resources/technical-guides/reverse-engineer-worn-part-measurements-cad/": {
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "First publication of editorial article G07-A2."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/copper-alloy-machining-contacts-and-plating/": {
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "First publication of editorial article G11-A2."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/peek-machining-grades-tolerances-and-finish/": {
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "First publication of editorial article G14-A2."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/design-machined-bracket-datums-and-fits/": {
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "First publication of editorial article G19-A2."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/design-throttle-housing-bore-shaft-and-flange/": {
-      "lastmod": "2026-12-02",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "First publication of editorial article G26-A2."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/ordering/quote-customer-supplied-casting-machining/": {
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "First publication of editorial article G08-A1."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/ptfe-part-fits-creep-and-seal-design/": {
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "First publication of editorial article G15-A2."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/ordering/order-custom-precision-stepped-shafts/": {
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "First publication of editorial article G20-A1."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/intercooler-end-tank-design-ports-walls-and-joints/": {
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "First publication of editorial article G28-A2."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/covered-roller-hardness-diameter-runout-and-profile/": {
-      "lastmod": "2026-12-03",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "First publication of editorial article G32-A2."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/es/recursos/guias-tecnicas/disenar-carcasas-de-aluminio/": {
       "lastmod": "2026-12-04",
@@ -258,29 +258,29 @@
       "reason": "Updated the Spanish enclosure guide alongside its original English page."
     },
     "/resources/technical-guides/compare-stainless-grades-for-cnc-parts/": {
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published the stainless steel grade and inspection guide."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/design-bushing-press-fits-and-running-clearance/": {
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published the bushing press fit and running clearance guide."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/ordering/order-gears-made-to-drawing-or-from-a-sample/": {
-      "lastmod": "2026-12-04",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published the procurement guide for gear blanks and finished gears."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/milling-pocket-wall-datum-design/": {
-      "lastmod": "2026-12-05",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published a guide to CNC pocket radii, thin walls, tool access and finished bore fits."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/brass-alloy-plating-and-passage-design/": {
-      "lastmod": "2026-12-05",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published a guide to brass grades, plated fits and cross-hole deburring."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/es/recursos/guias-tecnicas/referencias-y-posicion-de-agujeros/": {
       "lastmod": "2026-12-05",
@@ -288,24 +288,24 @@
       "reason": "Published the matching Spanish revision at the existing flange guide URL."
     },
     "/resources/ordering/order-custom-cnc-machined-plastic-insulators/": {
-      "lastmod": "2026-12-05",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published an ordering guide to machined insulator prototypes, lot records and separate electrical checks."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/low-volume-cnc-batch-repeatability/": {
-      "lastmod": "2026-12-06",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published low-volume repeatability, inspection and material traceability guidance."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/nylon-machining-moisture-fits-and-stock/": {
-      "lastmod": "2026-12-06",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published nylon stock, conditioning, fit and inspection guidance."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/ordering/order-custom-billet-engine-covers-with-fit-checks/": {
-      "lastmod": "2026-12-06",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published a billet cover quote and first-article guide."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/es/recursos/guias-tecnicas/pedir-pasador-de-indexado-a-medida/": {
       "lastmod": "2026-12-06",
@@ -313,19 +313,19 @@
       "reason": "Published the matching Spanish revision at the existing plunger guide URL."
     },
     "/resources/technical-guides/turning-bore-shoulder-seal-design/": {
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published a design guide for deep turned bores, shoulders and seal surfaces."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/ordering/order-machined-copper-contact-thermal-parts/": {
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published procurement guidance for copper contacts and thermal parts."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/custom-gear-data-tooth-accuracy-and-mesh/": {
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published gear geometry, flank accuracy and pair inspection guidance."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/es/recursos/guias-tecnicas/modelo-de-impulsor-para-cinco-ejes/": {
       "lastmod": "2026-12-07",
@@ -335,22 +335,22 @@
     "/resources/technical-guides/acetal-machining-press-fits-and-stock-selection/": {
       "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published a new illustrated resource article."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/ordering/order-custom-machined-flanges-from-a-controlled-drawing/": {
       "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published a new illustrated resource article."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/ordering/order-custom-threaded-fittings-and-adapters/": {
       "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published a new illustrated resource article."
+      "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/ordering/order-custom-covered-rollers-for-existing-equipment/": {
       "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Published a new illustrated resource article."
+      "reason": "Restored the full source manuscript on the existing article URL."
     }
   }
 }

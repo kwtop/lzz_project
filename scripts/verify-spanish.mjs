@@ -63,7 +63,14 @@ async function verifyPair([en,es]) {
  stats.tables += a('main table').length;
  stats.cases += Number(en.includes('/machining-examples/') && en !== '/machined-parts/machining-examples/');
  stats.guideArticles += Number(/^\/resources\/(?:technical-guides|ordering)\/[^/]+\/$/.test(en));
- const aLandmarks=landmarks(a), bLandmarks=landmarks(b);
+ const hasManuscript = a('main .rs-guide-body[data-guide-manuscript]').length === 1;
+ const sourceLayout = hasManuscript ? loadPage(a.html()) : a;
+ const targetLayout = hasManuscript ? loadPage(b.html()) : b;
+ if (hasManuscript) {
+  verify(es,b('main .rs-guide-body .rs-module').length > 0,'missing Spanish guide text');
+  for (const page of [sourceLayout,targetLayout]) page('main .rs-guide-body, main .rs-reading-nav').remove();
+ }
+ const aLandmarks=landmarks(sourceLayout), bLandmarks=landmarks(targetLayout);
  const normalize = list => list.map(row=>{
   // The locale-aware quote uses the same inputs and English assets; one CSS
   // class on the Spanish form shell controls text expansion.
@@ -85,15 +92,16 @@ async function verifyPair([en,es]) {
    'missing Spanish image viewer or connection text');
   verify(es,!script.includes('Zoom in') && !script.includes('Fit image'),'English image viewer labels after interaction');
  }
- const expectedLabels = mobileLabels(a).map(label => {
+ const expectedLabels = mobileLabels(sourceLayout).map(label => {
   const key = label.replaceAll('&','&amp;');
   return Object.hasOwn(translations,key) ? load(translations[key],null,false).text() : label;
  });
- verify(es,digest(expectedLabels)===digest(mobileLabels(b)),'incorrect mobile table labels');
+ verify(es,digest(expectedLabels)===digest(mobileLabels(targetLayout)),'incorrect mobile table labels');
  verify(es,digest(schema(a).map(x=>x['@type']))===digest(schema(b).map(x=>x['@type'])),'schema types differ');
  verify(es,schema(b).filter(x=>x['@type']==='WebPage').every(x=>x.url===site+es && x.inLanguage==='es'),'wrong schema language or URL');
  const interactive = 'main a:not([download]), main input, main select, main button, main dialog, main astro-island';
- verify(es,a(interactive).length===b(interactive).length,'different control count '+a(interactive).length+'/'+b(interactive).length);
+ verify(es,sourceLayout(interactive).length===targetLayout(interactive).length,
+  'different control count '+sourceLayout(interactive).length+'/'+targetLayout(interactive).length);
  for (const el of b('main a[href]').toArray()) {
   let url;
   try {url=localPath(b(el).attr('href'),es);} catch {continue;}
