@@ -8,9 +8,9 @@
       "reason": "Published the confirmed production lead time of 7–14 business days on the English homepage."
     },
     "/resources/": {
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Linked the latest illustrated technical and ordering guides."
+      "reason": "Linked the latest technical and procurement articles."
     },
     "/resources/faq/": {
       "lastmod": "2026-11-08",
@@ -18,14 +18,14 @@
       "reason": "Published directory, introduction or FAQ copy changed."
     },
     "/resources/ordering/": {
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Added the copper contact and thermal part ordering guide."
+      "reason": "Added procurement guides for custom flanges, threaded adapters and roller cores."
     },
     "/resources/technical-guides/": {
-      "lastmod": "2026-12-07",
+      "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Added the turned bore and gear mesh guides and refreshed the impeller guide."
+      "reason": "Added the acetal stock and press-fit guide."
     },
     "/resources/ordering/cnc-machining-cost-factors/": {
       "lastmod": "2026-11-16",
@@ -331,6 +331,26 @@
       "lastmod": "2026-12-07",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Published the matching Spanish revision at the existing impeller guide URL."
+    },
+    "/resources/technical-guides/acetal-machining-press-fits-and-stock-selection/": {
+      "lastmod": "2026-12-08",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published a new illustrated resource article."
+    },
+    "/resources/ordering/order-custom-machined-flanges-from-a-controlled-drawing/": {
+      "lastmod": "2026-12-08",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published a new illustrated resource article."
+    },
+    "/resources/ordering/order-custom-threaded-fittings-and-adapters/": {
+      "lastmod": "2026-12-08",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published a new illustrated resource article."
+    },
+    "/resources/ordering/order-custom-covered-rollers-for-existing-equipment/": {
+      "lastmod": "2026-12-08",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published a new illustrated resource article."
     }
   }
 }

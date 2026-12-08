@@ -70,3 +70,12 @@ Publish the reviewed commit to GitHub `main` and the matching production package
 | G11-A1 | `order-machined-copper-contact-thermal-parts` | Existing copper-alloy detail, identified as an illustration |
 | G24-A2 | `preparing-an-impeller-model-for-5-axis-machining` | Existing swept-blade impeller gallery reference and diagram. Revised English and Spanish pages at their original URLs. |
 | G31-A2 | `custom-gear-data-tooth-accuracy-and-mesh` | Original LZZ archive photograph of cylindrical gears |
+
+## 2026-12-08
+
+| Source | Slug | Cover |
+| --- | --- | --- |
+| G16-A2 | `acetal-machining-press-fits-and-stock-selection` | Existing POM workshop video still, identified in the collection. |
+| G23-A1 | `order-custom-machined-flanges-from-a-controlled-drawing` | Original gallery reference set, showing circular components and seating features. |
+| G22-A1 | `order-custom-threaded-fittings-and-adapters` | Original brass fitting batch photo in the workshop archive. |
+| G32-A1 | `order-custom-covered-rollers-for-existing-equipment` | Original covered-roller archive photo, showing the shaft ends beside the covers. |
