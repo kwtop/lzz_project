@@ -8,9 +8,9 @@
       "reason": "Published the confirmed production lead time of 7–14 business days on the English homepage."
     },
     "/resources/": {
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Restored original article titles on resource listings."
+      "reason": "Linked four new CNC procurement articles."
     },
     "/resources/faq/": {
       "lastmod": "2026-11-08",
@@ -18,9 +18,9 @@
       "reason": "Published directory, introduction or FAQ copy changed."
     },
     "/resources/ordering/": {
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-09",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Restored original article titles on resource listings."
+      "reason": "Linked four new CNC procurement articles."
     },
     "/resources/technical-guides/": {
       "lastmod": "2026-12-08",
@@ -351,6 +351,26 @@
       "lastmod": "2026-12-08",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Restored the full source manuscript on the existing article URL."
+    },
+    "/resources/ordering/custom-cnc-milling-order/": {
+      "lastmod": "2026-12-09",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the complete illustrated source manuscript."
+    },
+    "/resources/ordering/five-axis-cnc-quote-and-inspection/": {
+      "lastmod": "2026-12-09",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the complete illustrated source manuscript."
+    },
+    "/resources/ordering/order-single-cnc-machined-prototype/": {
+      "lastmod": "2026-12-09",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the complete illustrated source manuscript."
+    },
+    "/resources/ordering/order-precision-cnc-machined-mounting-brackets/": {
+      "lastmod": "2026-12-09",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the complete illustrated source manuscript."
     }
   }
 }

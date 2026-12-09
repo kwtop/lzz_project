@@ -83,3 +83,12 @@ Publish the reviewed commit to GitHub `main` and the matching production package
 ## Original manuscripts restored on 2026-12-08
 
 The December 2–8 batch uses the complete source manuscripts. The four older guides linked to Spanish editions use Markdown in `src/content/resource-guide-manuscripts/`. The build renders their English manuscripts after generating the established Spanish editions. Their existing URLs, diagram assets and section anchors still resolve. The published sources and per-page verification are recorded in the project release ledger.
+
+## 2026-12-09
+
+| Source | Slug | Cover |
+| --- | --- | --- |
+| G02-A1 | custom-cnc-milling-order | LZZ December 2025 multi-feature milling workshop archive |
+| G04-A1 | five-axis-cnc-quote-and-inspection | LZZ December 2025 five-axis machining workshop archive |
+| G05-A1 | order-single-cnc-machined-prototype | LZZ January 2025 29-inch display housing workshop archive |
+| G19-A1 | order-precision-cnc-machined-mounting-brackets | LZZ finished-parts gallery P08 original reference image |
