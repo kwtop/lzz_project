@@ -8,9 +8,9 @@
       "reason": "Published the confirmed production lead time of 7–14 business days on the English homepage."
     },
     "/resources/": {
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-10",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Linked four new CNC procurement articles."
+      "reason": "Linked the new CNC resource articles."
     },
     "/resources/faq/": {
       "lastmod": "2026-11-08",
@@ -18,14 +18,14 @@
       "reason": "Published directory, introduction or FAQ copy changed."
     },
     "/resources/ordering/": {
-      "lastmod": "2026-12-09",
+      "lastmod": "2026-12-10",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Linked four new CNC procurement articles."
+      "reason": "Linked the new CNC resource articles."
     },
     "/resources/technical-guides/": {
-      "lastmod": "2026-12-08",
+      "lastmod": "2026-12-10",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Restored original article titles on resource listings."
+      "reason": "Linked the new CNC resource articles."
     },
     "/resources/ordering/cnc-machining-cost-factors/": {
       "lastmod": "2026-11-16",
@@ -369,6 +369,26 @@
     },
     "/resources/ordering/order-precision-cnc-machined-mounting-brackets/": {
       "lastmod": "2026-12-09",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the complete illustrated source manuscript."
+    },
+    "/resources/ordering/buy-custom-cnc-turned-parts/": {
+      "lastmod": "2026-12-10",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the complete illustrated source manuscript."
+    },
+    "/resources/ordering/order-low-volume-cnc-plastic-parts/": {
+      "lastmod": "2026-12-10",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the complete illustrated source manuscript."
+    },
+    "/resources/technical-guides/billet-engine-cover-pockets-seals-and-finish/": {
+      "lastmod": "2026-12-10",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the complete illustrated source manuscript."
+    },
+    "/resources/ordering/order-custom-intercooler-end-tanks-for-an-existing-core/": {
+      "lastmod": "2026-12-10",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Published the complete illustrated source manuscript."
     }

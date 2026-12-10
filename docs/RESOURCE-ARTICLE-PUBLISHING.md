@@ -92,3 +92,12 @@ The December 2–8 batch uses the complete source manuscripts. The four older gu
 | G04-A1 | five-axis-cnc-quote-and-inspection | LZZ December 2025 five-axis machining workshop archive |
 | G05-A1 | order-single-cnc-machined-prototype | LZZ January 2025 29-inch display housing workshop archive |
 | G19-A1 | order-precision-cnc-machined-mounting-brackets | LZZ finished-parts gallery P08 original reference image |
+
+## 2026-12-10
+
+| Source | Slug | Cover |
+| --- | --- | --- |
+| G03-A1 | buy-custom-cnc-turned-parts | LZZ December 2025 turning and milling photo archive |
+| G13-A1 | order-low-volume-cnc-plastic-parts | LZZ December 2025 PTFE components source photo |
+| G27-A2 | billet-engine-cover-pockets-seals-and-finish | Approved engine cover reference photo from existing LZZ gallery |
+| G28-A1 | order-custom-intercooler-end-tanks-for-an-existing-core | Approved intercooler reference photo from existing LZZ gallery |
