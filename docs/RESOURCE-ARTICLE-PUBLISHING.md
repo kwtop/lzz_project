@@ -101,3 +101,12 @@ The December 2–8 batch uses the complete source manuscripts. The four older gu
 | G13-A1 | order-low-volume-cnc-plastic-parts | LZZ December 2025 PTFE components source photo |
 | G27-A2 | billet-engine-cover-pockets-seals-and-finish | Approved engine cover reference photo from existing LZZ gallery |
 | G28-A1 | order-custom-intercooler-end-tanks-for-an-existing-core | Approved intercooler reference photo from existing LZZ gallery |
+
+## 2026-12-11
+
+| Source | Slug | Cover |
+| --- | --- | --- |
+| G07-A1 | reproduce-obsolete-machined-parts-from-sample | LZZ coordinate measuring machine inspection archive |
+| G16-A1 | order-machined-acetal-wear-parts | LZZ POM gear workshop video still |
+| G24-A1 | order-custom-five-axis-machined-impeller-prototypes | Approved P02 impeller gallery reference photograph |
+| G26-A1 | order-custom-cnc-throttle-body-housings | Approved P15 throttle housing CAD reference from the LZZ parts gallery |

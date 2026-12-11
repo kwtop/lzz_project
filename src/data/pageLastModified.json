@@ -8,9 +8,9 @@
       "reason": "Published the confirmed production lead time of 7–14 business days on the English homepage."
     },
     "/resources/": {
-      "lastmod": "2026-12-10",
+      "lastmod": "2026-12-11",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Linked the new CNC resource articles."
+      "reason": "Linked the new CNC procurement articles."
     },
     "/resources/faq/": {
       "lastmod": "2026-11-08",
@@ -18,9 +18,9 @@
       "reason": "Published directory, introduction or FAQ copy changed."
     },
     "/resources/ordering/": {
-      "lastmod": "2026-12-10",
+      "lastmod": "2026-12-11",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Linked the new CNC resource articles."
+      "reason": "Linked the new CNC procurement articles."
     },
     "/resources/technical-guides/": {
       "lastmod": "2026-12-10",
@@ -389,6 +389,26 @@
     },
     "/resources/ordering/order-custom-intercooler-end-tanks-for-an-existing-core/": {
       "lastmod": "2026-12-10",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the complete illustrated source manuscript."
+    },
+    "/resources/ordering/reproduce-obsolete-machined-parts-from-sample/": {
+      "lastmod": "2026-12-11",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the complete illustrated source manuscript."
+    },
+    "/resources/ordering/order-machined-acetal-wear-parts/": {
+      "lastmod": "2026-12-11",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the complete illustrated source manuscript."
+    },
+    "/resources/ordering/order-custom-five-axis-machined-impeller-prototypes/": {
+      "lastmod": "2026-12-11",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the complete illustrated source manuscript."
+    },
+    "/resources/ordering/order-custom-cnc-throttle-body-housings/": {
+      "lastmod": "2026-12-11",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Published the complete illustrated source manuscript."
     }
