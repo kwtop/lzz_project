@@ -6,9 +6,9 @@ import {platformSQL,sourcePlatform} from './attribution';
 import type {Acquisition,AcquisitionSource,StatsV2,TrendBucket,SourceRow,ProductInterest,EventRecord,VisitOrigin,VisitRecord,JourneyV2} from "../src/lib/insightTypes";
 export type {StatsV2,TrendBucket,SourceRow,Paged,EventRecord,VisitRecord,JourneyV2} from "../src/lib/insightTypes";
 
-async function metrics(env:Env,url:URL,bounds:{start:number;end:number}):Promise<Record<string,number>>{
+function metricStatements(env:Env,url:URL,bounds:{start:number;end:number}){
  const e=reportFilter(url,'e',bounds),i=reportFilter(url,'i',bounds,true);
- const data = await env.DB.prepare(`
+ const events = env.DB.prepare(`
    SELECT COUNT(*) totalEvents,COUNT(DISTINCT e.visitor_id) visitors,
      COUNT(DISTINCT e.visit_id) visits,COALESCE(SUM(e.type='page_view'),0) pageViews,
      COUNT(DISTINCT CASE WHEN browser.first_seen < ${eventDayStartSQL} THEN e.visitor_id END) returningVisitors,
@@ -25,24 +25,26 @@ async function metrics(env:Env,url:URL,bounds:{start:number;end:number}):Promise
      COALESCE(SUM(e.type='form_error'),0) formErrors
    FROM events e LEFT JOIN visitors browser ON browser.id=e.visitor_id
    WHERE ${e.sql}
- `).bind(...e.args).first<Record<string,number>>();
- return {...data,inquiries:await total(env,`SELECT COUNT(*) total FROM inquiries i WHERE ${i.sql}`,i.args)};
+ `).bind(...e.args);
+ const inquiries = env.DB.prepare(`SELECT COUNT(*) total FROM inquiries i WHERE ${i.sql}`).bind(...i.args);
+ return [events,inquiries];
 }
-async function trend(env: Env, url: URL, start: number, calendarEnd: number, dataEnd: number, granularity: 'hour' | 'day'): Promise<TrendBucket[]> {
- const hourly = granularity === 'hour';
- const step = hourly ? HOUR : DAY;
- const count = Math.round((calendarEnd - start) / step);
+function trendStatements(env: Env, url: URL, start: number, dataEnd: number, step: number) {
  const e = reportFilter(url, 'e', {start, end: dataEnd});
  const i = reportFilter(url, 'i', {start, end: dataEnd}, true);
- type EventBucket = {bucket: number; visitors: number; visits: number; pageViews: number; whatsappClicks: number; emailClicks: number};
- const [eventRows, inquiryRows] = await Promise.all([
-  records<EventBucket>(env, `SELECT CAST((e.created_at-?)/? AS INTEGER) bucket,
+ return [
+  env.DB.prepare(`SELECT CAST((e.created_at-?)/? AS INTEGER) bucket,
     COUNT(DISTINCT e.visitor_id) visitors, COUNT(DISTINCT e.visit_id) visits,
     SUM(e.type='page_view') pageViews, SUM(e.type='whatsapp_click') whatsappClicks, SUM(e.type='email_click') emailClicks
-    FROM events e WHERE ${e.sql} GROUP BY bucket`, [start, step, ...e.args]),
-  records<{bucket: number; inquiries: number}>(env, `SELECT CAST((i.created_at-?)/? AS INTEGER) bucket,
-    COUNT(*) inquiries FROM inquiries i WHERE ${i.sql} GROUP BY bucket`, [start, step, ...i.args]),
- ]);
+    FROM events e WHERE ${e.sql} GROUP BY bucket`).bind(start, step, ...e.args),
+  env.DB.prepare(`SELECT CAST((i.created_at-?)/? AS INTEGER) bucket,
+    COUNT(*) inquiries FROM inquiries i WHERE ${i.sql} GROUP BY bucket`).bind(start, step, ...i.args),
+ ];
+}
+type EventBucket = Pick<TrendBucket,'bucket'|'visitors'|'visits'|'pageViews'|'whatsappClicks'|'emailClicks'>;
+type InquiryBucket = Pick<TrendBucket,'bucket'|'inquiries'>;
+function formatTrend(start: number, calendarEnd: number, dataEnd: number, step: number, eventRows: EventBucket[], inquiryRows: InquiryBucket[]): TrendBucket[] {
+ const count = Math.round((calendarEnd - start) / step);
  const events = new Map(eventRows.map(row => [row.bucket, row]));
  const inquiries = new Map(inquiryRows.map(row => [row.bucket, row.inquiries]));
  return Array.from({length: count}, (_, bucket) => {
@@ -50,7 +52,7 @@ async function trend(env: Env, url: URL, start: number, calendarEnd: number, dat
   const date = beijingDate(from), future = from >= dataEnd;
   const event = events.get(bucket);
   return {
-   bucket, date, label: hourly ? String(bucket).padStart(2, '0') + ':00' : date,
+   bucket, date, label: step === HOUR ? String(bucket).padStart(2, '0') + ':00' : date,
    from, to: Math.min(to, dataEnd), future, partial: !future && to > dataEnd,
    visitors: future ? null : event?.visitors ?? 0,
    visits: future ? null : event?.visits ?? 0,
@@ -62,32 +64,48 @@ async function trend(env: Env, url: URL, start: number, calendarEnd: number, dat
  });
 }
 
-async function acquisitionSources(env: Env, filter: ReturnType<typeof reportFilter>): Promise<Acquisition> {
+function acquisitionStatement(env: Env, filter: ReturnType<typeof reportFilter>) {
  const fields = attributionFields('e');
  // Count each matching visit once while retaining the linked event's filter dimensions.
- const rows = await records<AcquisitionSource & {allVisits: number}>(env, `WITH matched AS (
+ return env.DB.prepare(`WITH matched AS (
    SELECT MIN(e.id) eventId FROM events e WHERE ${filter.sql} GROUP BY e.visit_id
   ), grouped AS (
    SELECT ${fields.platform} platform, COALESCE(NULLIF(e.channel,''),'unknown') channel, COUNT(*) visits
    FROM matched JOIN events e ON e.id=matched.eventId GROUP BY platform,channel
   )
-  SELECT *,SUM(visits) OVER () allVisits FROM grouped ORDER BY visits DESC,platform,channel LIMIT 5`, filter.args);
+  SELECT *,SUM(visits) OVER () allVisits FROM grouped ORDER BY visits DESC,platform,channel LIMIT 5`).bind(...filter.args);
+}
+function formatAcquisition(rows: (AcquisitionSource & {allVisits: number})[]): Acquisition {
  const count = rows[0]?.allVisits ?? 0;
  const items = rows.map(({platform, channel, visits}) => ({platform, channel, visits}));
  return {total: count, items, other: count - items.reduce((sum, source) => sum + source.visits, 0)};
 }
 export async function detailedOverview(env:Env,url:URL){
- const range=reportPeriod(url),e=reportFilter(url,'e',range),breakdowns:StatsV2['breakdowns']={};
- const current=await metrics(env,url,range),previous=await metrics(env,url,{start:range.previousStart,end:range.previousEnd});
- for(const field of ['source','channel','country','device','language'])breakdowns[field]=await records(env,`SELECT COALESCE(NULLIF(${field},''),'unknown') name,COUNT(*) views,COUNT(DISTINCT visitor_id) visitors FROM events e WHERE ${e.sql} AND type='page_view' GROUP BY name ORDER BY views DESC LIMIT 30`,e.args);
- const pages=await records<{name:string;views:number;visitors:number}>(env,`SELECT page name,COUNT(*) views,COUNT(DISTINCT visitor_id) visitors FROM events e WHERE ${e.sql} AND type='page_view' GROUP BY page ORDER BY views DESC LIMIT 30`,e.args);
- const products=await records<{name:string;views:number;visitors:number}>(env,`SELECT product name,COUNT(*) views,COUNT(DISTINCT visitor_id) visitors FROM events e WHERE ${e.sql} AND type='product_view' AND product<>'' GROUP BY product ORDER BY views DESC LIMIT 30`,e.args);
- const [currentTrend, previousTrend, acquisition] = await Promise.all([
-  trend(env, url, range.start, range.calendarEnd, range.end, range.granularity),
-  trend(env, url, range.previousStart, range.previousChartEnd, range.previousChartEnd, range.granularity),
-  acquisitionSources(env, e),
+ const range=reportPeriod(url),e=reportFilter(url,'e',range),i=reportFilter(url,'i',range,true);
+ const step = range.granularity === 'hour' ? HOUR : DAY;
+ const fields = ['source','channel','country','device','language'];
+ const started = performance.now();
+ const [currentEvents,currentInquiries,previousEvents,previousInquiries,
+  currentEventBuckets,currentInquiryBuckets,previousEventBuckets,previousInquiryBuckets,
+  acquisitionRows,pages,products,statuses,...breakdownRows] = await env.DB.batch<Record<string,string|number|null>>([
+  ...metricStatements(env,url,range),
+  ...metricStatements(env,url,{start:range.previousStart,end:range.previousEnd}),
+  ...trendStatements(env,url,range.start,range.end,step),
+  ...trendStatements(env,url,range.previousStart,range.previousChartEnd,step),
+  acquisitionStatement(env,e),
+  env.DB.prepare(`SELECT page name,COUNT(*) views,COUNT(DISTINCT visitor_id) visitors FROM events e WHERE ${e.sql} AND type='page_view' GROUP BY page ORDER BY views DESC LIMIT 30`).bind(...e.args),
+  env.DB.prepare(`SELECT product name,COUNT(*) views,COUNT(DISTINCT visitor_id) visitors FROM events e WHERE ${e.sql} AND type='product_view' AND product<>'' GROUP BY product ORDER BY views DESC LIMIT 30`).bind(...e.args),
+  env.DB.prepare(`SELECT status,COUNT(*) total FROM inquiries i WHERE ${i.sql} GROUP BY status`).bind(...i.args),
+  ...fields.map(field=>env.DB.prepare(`SELECT COALESCE(NULLIF(${field},''),'unknown') name,COUNT(*) views,COUNT(DISTINCT visitor_id) visitors FROM events e WHERE ${e.sql} AND type='page_view' GROUP BY name ORDER BY views DESC LIMIT 30`).bind(...e.args)),
  ]);
- return json({mode:'detailed',range,current,previous,trend:currentTrend,previousTrend,acquisition,breakdowns,pages,products,updatedAt:Date.now(),checks:{pageViewsByCountry:current.pageViews,inquiriesByStatus:await records(env,`SELECT status,COUNT(*) total FROM inquiries i WHERE ${reportFilter(url,'i',range,true).sql} GROUP BY status`,reportFilter(url,'i',range,true).args)},scope:'每天每个浏览器计一位访客，首次记录日期早于当日即标记为回访。多天总览按所选范围内的浏览器去重，小时数据按小时去重。一次访问可以包含多次浏览或点击，连续30分钟无活动或入口来源改变时会开启新访问。'});
+ const batchDuration = performance.now() - started;
+ const current:Record<string,number>={...currentEvents.results[0] as Record<string,number>,inquiries:Number(currentInquiries.results[0]?.total||0)};
+ const previous:Record<string,number>={...previousEvents.results[0] as Record<string,number>,inquiries:Number(previousInquiries.results[0]?.total||0)};
+ const breakdowns=Object.fromEntries(fields.map((field,index)=>[field,breakdownRows[index].results])) as StatsV2['breakdowns'];
+ const currentTrend=formatTrend(range.start,range.calendarEnd,range.end,step,currentEventBuckets.results as EventBucket[],currentInquiryBuckets.results as InquiryBucket[]);
+ const previousTrend=formatTrend(range.previousStart,range.previousChartEnd,range.previousChartEnd,step,previousEventBuckets.results as EventBucket[],previousInquiryBuckets.results as InquiryBucket[]);
+ const acquisition=formatAcquisition(acquisitionRows.results as (AcquisitionSource & {allVisits:number})[]);
+ return json({mode:'detailed',range,current,previous,trend:currentTrend,previousTrend,acquisition,breakdowns,pages:pages.results,products:products.results,updatedAt:Date.now(),checks:{pageViewsByCountry:current.pageViews,inquiriesByStatus:statuses.results},scope:'每天每个浏览器计一位访客，首次记录日期早于当日即标记为回访。多天总览按所选范围内的浏览器去重，小时数据按小时去重。一次访问可以包含多次浏览或点击，连续30分钟无活动或入口来源改变时会开启新访问。'},200,{'Server-Timing':`d1;dur=${batchDuration.toFixed(1)}`});
 }
 
 function sourceData(url:URL,bounds:{start:number;end:number}){

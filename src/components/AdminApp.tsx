@@ -151,34 +151,51 @@ function useData<T>(
   enabled: boolean,
   version: number,
   onUnauthorized: () => void,
+  keepPrevious = false,
 ) {
   const [state, setState] = useState<{
-    data?: T;
+    result?: { data: T; path: string; version: number };
+    request?: { path: string; version: number };
     loading: boolean;
     error: string;
   }>({ loading: false, error: "" });
   useEffect(() => {
-    let alive = true;
     if (!enabled) {
       setState({ loading: false, error: "" });
       return;
     }
-    setState({ loading: true, error: "" });
-    void api<T>(path)
+    const controller = new AbortController();
+    const request = { path, version };
+    setState((previous) => ({
+      result: keepPrevious ? previous.result : undefined,
+      request,
+      loading: true,
+      error: "",
+    }));
+    void api<T>(path, { signal: controller.signal })
       .then((data) => {
-        if (alive) setState({ data, loading: false, error: "" });
+        if (!controller.signal.aborted) {
+          setState({ request, result: { ...request, data }, loading: false, error: "" });
+        }
       })
       .catch((error: ApiError) => {
-        if (alive) {
+        if (!controller.signal.aborted) {
           if (error.status === 401) onUnauthorized();
-          setState({ loading: false, error: error.message });
+          setState((previous) => ({ ...previous, loading: false, error: error.message }));
         }
       });
-    return () => {
-      alive = false;
-    };
-  }, [path, enabled, version]);
-  return state;
+    return () => controller.abort();
+  }, [path, enabled, version, keepPrevious]);
+  const sameRequest = state.request?.path === path && state.request.version === version;
+  const result = enabled && (sameRequest || keepPrevious) ? state.result : undefined;
+  return {
+    data: result?.data,
+    dataPath: result?.path,
+    dataVersion: result?.version,
+    stale: !!result && (result.path !== path || result.version !== version),
+    loading: enabled && (!sameRequest || state.loading),
+    error: enabled && sameRequest ? state.error : "",
+  };
 }
 function Loading() {
   return (
@@ -367,6 +384,7 @@ export default function AdminApp() {
     !!session && tab === "overview",
     version,
     invalidate,
+    true,
   );
   const list = useData<Page<Inquiry>>(
     "/api/admin/inquiries?" + query(filters, "inquiries", page),
@@ -880,14 +898,24 @@ export default function AdminApp() {
             {actionError}
           </p>
         )}
-        {tab === "overview" &&
-          (stats.loading ? (
-            <Loading />
-          ) : stats.error ? (
-            <Problem message={stats.error} retry={reload} />
-          ) : stats.data ? (
-            <InsightsOverview stats={stats.data} query={query(analyticsFilters,'overview')} api={api} unauthorized={invalidate} version={version} onRecords={openRecords} onInquiries={openPeriodInquiries} onDay={openDay} onVisitors={()=>changeTab('visitors')} onJourney={openJourney} sourcePage={sourcePage} sourceDisclosure={sourceDisclosure} onSourceDisclosure={setSourceDisclosure} onSourcePage={setSourcePage} productName={productName} onChannel={channel=>{const value={...analyticsFilters,channel};setAnalyticsFilters(value);setDraft(value);setPage(1);setSourcePage(1);setSourceDisclosure({key:'',page:1});}}/>
-          ) : null)}
+        {tab === "overview" && (
+          <>
+            {stats.error && (
+              <Problem
+                message={stats.data ? stats.error + " 当前仍显示上一次的统计。" : stats.error}
+                retry={reload}
+              />
+            )}
+            {stats.loading && (stats.data ? (
+              <p className="admin-loading" role="status"><span />正在更新，当前显示上一次的统计…</p>
+            ) : <Loading />)}
+            {stats.data && (
+              <div inert={stats.stale} aria-busy={stats.loading}>
+                <InsightsOverview stats={stats.data} query={stats.dataPath?.split("?")[1] ?? ""} api={api} unauthorized={invalidate} version={stats.dataVersion ?? version} onRecords={openRecords} onInquiries={openPeriodInquiries} onDay={openDay} onVisitors={()=>changeTab('visitors')} onJourney={openJourney} sourcePage={sourcePage} sourceDisclosure={sourceDisclosure} onSourceDisclosure={setSourceDisclosure} onSourcePage={setSourcePage} productName={productName} onChannel={channel=>{const value={...analyticsFilters,channel};setAnalyticsFilters(value);setDraft(value);setPage(1);setSourcePage(1);setSourceDisclosure({key:'',page:1});}}/>
+              </div>
+            )}
+          </>
+        )}
         {tab === "inquiries" && (
           <section className="admin-section">
             <div className="admin-section-head">

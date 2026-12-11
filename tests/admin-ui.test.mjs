@@ -228,7 +228,7 @@ test("Chinese admin operates against real local D1 and R2 APIs", async (t) => {
     const testing = await import("@testing-library/react");
     cleanup = testing.cleanup;
     testing.configure({getElementError:(message)=>new Error(message)});
-    const { render, screen, fireEvent, waitFor, within } = testing;
+    const { act, render, screen, fireEvent, waitFor, within } = testing;
     const { default: AdminApp } = await import(pathToFileURL(compiled).href);
     render(createElement(AdminApp));
     await screen.findByRole("heading", { name: "登录工作台" });
@@ -268,6 +268,40 @@ test("Chinese admin operates against real local D1 and R2 APIs", async (t) => {
     assert.ok((await db.prepare("SELECT visitor_id FROM inquiries WHERE id=?").bind(inquiryId).first()).visitor_id);
     assert.equal(screen.getByRole('button',{name:'今日',exact:true}).getAttribute('aria-pressed'),'true');
     assert.ok(screen.getByRole('button',{name:'昨日',exact:true}));
+    const originalChart = document.getElementById("admin-trend-heading");
+    const normalFetch = globalThis.fetch;
+    const delayedStats = Promise.withResolvers();
+    let staleSignal, staleRoute;
+    globalThis.fetch = (route, init) => {
+      if (!staleSignal && String(route).startsWith("/api/admin/stats?")) {
+        staleSignal = init.signal;
+        staleRoute = route;
+        return delayedStats.promise;
+      }
+      return normalFetch(route, init);
+    };
+    fireEvent.click(screen.getByRole("button", { name: "昨日", exact: true }));
+    assert.ok(screen.getByText(/正在更新，当前显示上一次的统计/));
+    assert.equal(document.getElementById("admin-trend-heading"), originalChart);
+    assert.ok(originalChart.closest("[inert]"));
+    fireEvent.click(screen.getByRole("button", { name: "今日", exact: true }));
+    await waitFor(() => assert.equal(originalChart.closest("[aria-busy]").getAttribute("aria-busy"), "false"));
+    const yesterdayStats = await normalFetch(staleRoute);
+    assert.equal(staleSignal.aborted, true);
+    await act(async () => delayedStats.resolve(yesterdayStats));
+    assert.ok(screen.getByText("对比昨日同时段", { exact: true }));
+    globalThis.fetch = (route, init) => String(route).startsWith("/api/admin/stats?")
+      ? Promise.reject(new Error("测试中的网络错误"))
+      : normalFetch(route, init);
+    fireEvent.click(screen.getByRole("button", { name: "昨日", exact: true }));
+    const error = await screen.findByRole("alert");
+    assert.match(error.textContent, /测试中的网络错误.*仍显示上一次的统计/);
+    assert.equal(document.getElementById("admin-trend-heading"), originalChart);
+    globalThis.fetch = normalFetch;
+    fireEvent.click(within(error).getByRole("button", { name: "重新加载" }));
+    await screen.findByText("对比前一日", { exact: true }, { timeout: 5000 });
+    fireEvent.click(screen.getByRole("button", { name: "今日", exact: true }));
+    await screen.findByText("对比昨日同时段", { exact: true });
     fireEvent.click(await screen.findByRole('button',{name:/点击 WhatsApp \/factory\/，查看轨迹/}));
     const latestDialog=await screen.findByRole('dialog');
     await within(latestDialog).findByText(/点击 WhatsApp · 当前定位/);
@@ -301,7 +335,7 @@ test("Chinese admin operates against real local D1 and R2 APIs", async (t) => {
     assert.equal(screen.queryByLabelText('包含内部测试'),null);
     assert.equal(screen.queryByRole('button',{name:'将当前浏览器排除统计'}),null);
     await waitFor(()=>assert.equal(screen.queryAllByRole('status').length,0));
-    await screen.findByRole('button',{name:'查看WhatsApp 点击明细',exact:true});
+    await waitFor(()=>assert.equal(document.querySelector('.admin-overview-metrics').closest('[aria-busy]').getAttribute('aria-busy'),'false'));
     const sourceSection=screen.getByRole('heading',{name:'访问来源',exact:true}).closest('section');
     fireEvent.click(within(sourceSection).getByRole('button',{name:'查看落地页',exact:true}));
     await within(sourceSection).findByRole('heading',{name:'该来源的落地页'});
