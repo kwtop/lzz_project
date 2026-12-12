@@ -110,3 +110,12 @@ The December 2–8 batch uses the complete source manuscripts. The four older gu
 | G16-A1 | order-machined-acetal-wear-parts | LZZ POM gear workshop video still |
 | G24-A1 | order-custom-five-axis-machined-impeller-prototypes | Approved P02 impeller gallery reference photograph |
 | G26-A1 | order-custom-cnc-throttle-body-housings | Approved P15 throttle housing CAD reference from the LZZ parts gallery |
+
+## 2026-12-12
+
+| Source | Slug | Cover |
+| --- | --- | --- |
+| G15-A1 | order-small-batch-machined-ptfe-parts | LZZ workshop photograph of a batch of PTFE components |
+| G21-A1 | order-custom-machined-bushings-and-sleeves | LZZ turning and milling archive showing stepped bores and flanges |
+| G25-A1 | order-custom-billet-intake-manifold-prototypes | Approved P16 intake runner CAD reference from the LZZ gallery |
+| G29-A1 | order-custom-indexing-plungers-for-fixtures | Approved P32 indexing plunger photograph from the LZZ gallery |
