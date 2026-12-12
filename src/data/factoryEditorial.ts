@@ -40,9 +40,7 @@ export const orderRecords=[
 ];
 export const qualificationFields=[
  ['Legal entity','Hangzhou Lizhizao Precision Machinery Co., Ltd.'],
- ['Certificate','Current certificate copy, number and issuing certification body.'],
- ['Validity & scope','Issue and expiry dates, covered site and certified activities.'],
- ['Verification','Verification method, relevant inspection records and calibration evidence.'],
+ ['Workshop address','No. 4 Fengcheng Road, Pingyao, Yuhang District, Hangzhou, Zhejiang, China'],
 ];
 const qualificationBody='Please provide the current ISO 9001 certificate for Hangzhou Lizhizao Precision Machinery Co., Ltd., including certificate number, issuing body, validity dates, covered site, scope and verification method.\n\nProject / drawing reference:\nRequired inspection records:';
 export const qualificationHref='mailto:roger@lzz-cnc.com?subject='+encodeURIComponent('Supplier qualification documents')+'&body='+encodeURIComponent(qualificationBody);

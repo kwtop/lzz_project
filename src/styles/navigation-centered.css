@@ -76,6 +76,9 @@ body.redesign-site:has(>.site-header #main-nav[data-navigation-layout="centered"
   .site-header .header-actions {justify-self:end;margin:0;gap:12px}
   .site-header .header-quote {min-height:58px;padding:15px 22px;font-size:clamp(15px,1.17vw,18px)}
   .site-header .header-surface {inset:0;border:0;border-bottom:1px solid #ffffff24;border-radius:0;transform:none;box-shadow:0 8px 24px #10130f26}
+  .site-header.navigation-polished.is-floating {--site-nav-height:86px}
+  .site-header.is-floating .brand-logo {width:98px;height:55px}
+  .site-header.is-floating .header-quote {min-height:46px;padding-block:10px}
   .site-header.is-floating>.header-surface {inset:8px 24px;border-radius:12px}
   .site-header #main-nav {position:static;display:flex;align-items:center;justify-self:center;gap:clamp(12px,1.56vw,24px);margin:0;padding:0}
   .site-header #main-nav>.nav-item {position:static;display:flex;align-items:center;min-width:0}

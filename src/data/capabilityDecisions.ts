@@ -28,7 +28,7 @@ export const capabilityDecisions:Record<string,CapabilityDecisionGuide>={
   links:[{title:'Aluminum machining',href:'/capabilities/aluminum-cnc-parts/'},{title:'Stainless steel machining',href:'/capabilities/stainless-steel-cnc-parts/'},{title:'Compare multi-axis access',href:'/capabilities/5-axis-cnc-machining/'}],
  },
  'aluminum-cnc-parts':{
-  lead:"We machine lightweight aluminum housings, covers and structural parts, planning the fit around the final surface treatment.",
+  lead:"We machine lightweight aluminum housings, covers and structural components. When a finish adds thickness, we allow for it in the fit between parts.",
   description:'Aluminum CNC machining for housings, covers and structural parts. Compare alloy, temper, thin-wall support and finishing requirements for your drawing.',
   heading:'Choose aluminum for what the part does',
   intro:'Pick an alloy and temper that suit the job, then a finish that protects the mating faces.',
@@ -70,7 +70,7 @@ export const capabilityDecisions:Record<string,CapabilityDecisionGuide>={
   links:[{title:'CNC milling and additional setups',href:'/capabilities/cnc-milling-service/'},{title:'Aluminum parts and finishing',href:'/capabilities/aluminum-cnc-parts/'},{title:'Stainless material requirements',href:'/capabilities/stainless-steel-cnc-parts/'}],
  },
  'casting-machining':{
-  lead:"We finish-machine bores, seal lands and mounting faces on cast housings and pump bodies without recutting the whole form.",
+  lead:"On cast housings and pump bodies, we machine the bores, seal seats and mounting faces to size while leaving the rest of the casting intact.",
   description:'Finish machining for cast housings and pump bodies. Understand cast surfaces, machining allowance, locating datums and finished interfaces before quotation.',
   heading:'Decide which surfaces need machining',
   intro:'Accepting the raw casting and checking the finished part are two different steps.',
@@ -84,7 +84,7 @@ export const capabilityDecisions:Record<string,CapabilityDecisionGuide>={
   links:[{title:'CNC milling of finished interfaces',href:'/capabilities/cnc-milling-service/'},{title:'Aluminum alloy and finish review',href:'/capabilities/aluminum-cnc-parts/'}],
  },
  'stainless-steel-cnc-parts':{
-  lead:"We machine stainless shafts, fittings and locking parts in grades selected for the service environment and load.",
+  lead:"For stainless steel shafts, fittings and locking components, we review the load and operating environment with you before settling on a grade.",
   description:'Stainless steel CNC machining for shafts, fittings and locking parts. Review grade selection, service environment, machining sequence and final treatment.',
   heading:'Match the stainless grade to its use',
   intro:'The service environment and mating faces decide the grade. Condition and treatment follow from there.',
@@ -98,7 +98,7 @@ export const capabilityDecisions:Record<string,CapabilityDecisionGuide>={
   links:[{title:'CNC turning of shafts and fittings',href:'/capabilities/cnc-turning-service/'},{title:'CNC milling of secondary features',href:'/capabilities/cnc-milling-service/'}],
  },
  'copper-brass-cnc-parts':{
-  lead:"We machine copper and brass contacts, connectors and fittings around the surfaces that carry current, transfer heat or seal.",
+  lead:"On copper and brass contacts, connectors and fittings, we pay particular attention to the surfaces that carry current, transfer heat or form a seal.",
   description:'Copper and brass CNC machining for contacts, connectors and fittings. Compare functional needs, alloy selection, burr control and dimensions after plating.',
   heading:'Let the functional surface guide the alloy',
   intro:'Copper and brass behave differently. What the part does decides which grade, surfaces and treatment we review most closely.',

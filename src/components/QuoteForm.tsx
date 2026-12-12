@@ -10,6 +10,7 @@ import {
   Paperclip,
   X,
 } from "lucide-react";
+import {useBuyerLanguageLink} from "../lib/useBuyerLanguageLink";
 import { resolveInquiry } from "../lib/inquiryContext";
 import type { InquiryContext, InquiryReference } from "../lib/inquiryContext";
 import {
@@ -42,6 +43,16 @@ import type { InquiryAdapter, InquiryResult } from "../lib/inquirySubmission";
 type SubmissionState = "idle" | "submitting" | InquiryResult["status"];
 type Props = { references: InquiryReference[]; adapter?: InquiryAdapter; locale?: "en"|"es" };
 
+const galleryMaterials:Record<string,readonly [string,string]> = {
+  'Aluminum-CNC-Parts':['Aluminum','Aluminio'],
+  'Stainless-Steel-CNC-Parts':['Stainless steel','Acero inoxidable'],
+  'Copper-Brass-CNC-Parts':['Copper or brass','Cobre o latón'],
+  'Plastic-Machined-Parts':['Engineering plastics','Plásticos técnicos'],
+  'Titanium':['Titanium','Titanio'],
+  'Inconel':['Inconel','Inconel'],
+  'Carbon-steel':['Carbon steel','Acero al carbono'],
+};
+
 export default function QuoteForm({ references, adapter, locale="en" }: Props) {
   const es=locale==="es";
   const t=(message:string)=>quoteText(locale,message);
@@ -49,6 +60,7 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
     part: "",
     source: "",
   });
+  const [materialFilter,setMaterialFilter]=useState("");
   const [fields, setFields] = useState<InquiryFields>(emptyInquiryFields);
   const [files, setFiles] = useState<File[]>([]);
   const [errors, setErrors] = useState<InquiryErrors>({});
@@ -67,15 +79,23 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
   const fileInput = useRef<HTMLInputElement>(null);
   const fileButton = useRef<HTMLButtonElement>(null);
   const result = useRef<HTMLDivElement>(null);
+  const options = useRef<HTMLDetailsElement>(null);
 
   useEffect(() => {
     const entry = resolveInquiry(window.location.search, references);
+    const query = new URLSearchParams(window.location.search);
+    const material = query.get("material")||"";
+    setMaterialFilter(entry.reference?.kind==="product" && Object.hasOwn(galleryMaterials,material)?material:"");
+    const type = inquiryPartTypes.find(item => item.value === query.get("partType"));
+    const chosen = machiningProcesses.filter(item => query.getAll("process").includes(item.value));
+    const processes = chosen.some(item => item.value === "not-sure")
+      ? ["not-sure" as const] : chosen.map(item => item.value);
     setContext(entry);
     setFields((current) => ({
       ...current,
       product: entry.reference?.kind === "product" ? entry.reference.id : "",
-      partType: entry.reference?.partType || "",
-      processes: [...(entry.reference?.processes || [])],
+      partType: query.has("partType") ? type?.value || "" : entry.reference?.partType || "",
+      processes: query.has("process") ? processes : [...(entry.reference?.processes || [])],
     }));
     setReady(true);
     if (!adapter) void inquiryConfiguration().then(setConfiguration);
@@ -97,6 +117,17 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
       ...current,
       [key]: current[key] ? validateInquiry(next)[key] : undefined,
     }));
+    if (state !== "idle") setState("idle");
+  }
+
+  function chooseProduct(id: string) {
+    const product = references.find(item => item.kind === "product" && item.id === id);
+    requestKey.current = "";
+    setFields(current => ({...current, product:id, partType:product?.partType || "",
+      processes:[...(product?.processes || [])]}));
+    setMaterialFilter("");
+    setContext(current => ({source:current.source, part:product?.title || "", reference:product}));
+    setErrors(current => ({...current,product:undefined,partType:undefined,processes:undefined}));
     if (state !== "idle") setState("idle");
   }
 
@@ -165,15 +196,18 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
       const first = (
         [
           "name",
-          "company",
           "country",
           fields.method,
+          "message",
           "product",
           "partType",
           "processes",
-          "message",
+          "company",
         ] as const
       ).find((key) => nextErrors[key]);
+      if (options.current && (first === "company" || first === "product" || first === "partType" || first === "processes")) {
+        options.current.open = true;
+      }
       if (first === "phone" || first === "email") contactInput.current?.focus();
       else if (first === "processes")
         event.currentTarget
@@ -269,6 +303,22 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
     requestAnimationFrame(() => nameInput.current?.focus());
   }
 
+  const alternate = new URLSearchParams();
+  if (materialFilter) alternate.set("material",materialFilter);
+  if (context.source) alternate.set("source", context.source);
+  if (context.reference) alternate.set(context.reference.kind,context.reference.id);
+  else if (context.part) alternate.set("part",context.part);
+  if (fields.partType || context.reference?.partType) alternate.set("partType",fields.partType);
+  if (fields.processes.length) fields.processes.forEach(value=>alternate.append("process",value));
+  else if (context.reference?.processes?.length) alternate.set("process","");
+  useBuyerLanguageLink(alternate.toString(),ready);
+  const typeLabel = inquiryPartTypes.find(item=>item.value===fields.partType)?.label;
+  const selection = [
+    ...(typeLabel ? [t(typeLabel)] : []),
+    ...machiningProcesses.filter(item=>fields.processes.includes(item.value)).map(item=>t(item.label))
+  ].join(" · ");
+  const originPage = !context.reference && context.part && context.source;
+  const sample = context.reference?.id === "starting-with-a-sample";
   const busy = state === "submitting";
   const totalBytes = files.reduce((total, file) => total + file.size, 0);
   return (
@@ -297,23 +347,6 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
         className="inquiry-panel"
         data-core-section={t("Contact and optional part information")}
       >
-        {(context.part || context.source) && (
-          <div className="inquiry-reference" aria-label={t("Inquiry context")}>
-            <p>
-              {context.reference?.kind === "product"
-                ? t("About this part example")
-                : context.reference?.kind === "capability"
-                  ? t("Machining service")
-                  : t("About your inquiry")}
-            </p>
-            {context.part && <h2>{context.part}</h2>}
-            {context.source && (
-              <a href={context.source}>
-                {t("View source page")}{" "}<ArrowRight size={16} aria-hidden="true" />
-              </a>
-            )}
-          </div>
-        )}
         <h2 id="inquiry-heading" className="sr-only">
           {t("Your inquiry")}
         </h2>
@@ -328,10 +361,128 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
             <legend className="sr-only">
               {t("Contact details, part requirements and files")}
             </legend>
+            {originPage && (
+              <p className="inquiry-page-origin">
+                {t("Source page")} <a href={context.source}>{context.part}</a>
+              </p>
+            )}
+            {((context.part && !originPage) || selection) && (
+              <div className="inquiry-reference" aria-label={t("Inquiry context")}>
+                <div>
+                  {context.part && !originPage && <strong>{context.part}</strong>}
+                  {selection && <p>{selection}</p>}
+                  {materialFilter && <p>{es ? "Filtro de material" : "Material filter"} · {galleryMaterials[materialFilter][es ? 1 : 0]}</p>}
+                </div>
+                <button type="button" onClick={()=>{
+                  if (!options.current) return;
+                  options.current.open = true;
+                  options.current.querySelector("select")?.focus();
+                }}>{t("Edit")}</button>
+              </div>
+            )}
+            <div className="inquiry-field inquiry-attachments">
+              <label htmlFor="inquiry-choose-files">
+                {sample ? t("Photos of your sample") : t("Drawings or files")}{" "}
+                <span className="inquiry-optional">{t("(optional)")}</span>
+              </label>
+              <div className="inquiry-file-picker">
+                <Paperclip size={21} aria-hidden="true" />
+                <button
+                  ref={fileButton}
+                  id="inquiry-choose-files"
+                  className="inquiry-file-button"
+                  type="button"
+                  onClick={() => fileInput.current?.click()}
+                  aria-describedby={
+                    "inquiry-files-status inquiry-files-help inquiry-files-privacy" +
+                    (sample ? " inquiry-sample-help" : "") +
+                    (fileErrors.length ? " inquiry-file-errors" : "")
+                  }
+                  aria-invalid={fileErrors.length > 0}
+                >
+                  {t("Choose files")}
+                </button>
+                <span
+                  id="inquiry-files-status"
+                  className="inquiry-file-status" data-empty={!files.length||undefined}
+                  role="status"
+                >
+                  {files.length
+                    ? `${files.length} ${files.length === 1 ? (es?"archivo adjunto":"file selected") : (es?"archivos adjuntos":"files selected")}`
+                    : t("No files selected")}
+                </span>
+                <input
+                  ref={fileInput}
+                  id="inquiry-files"
+                  name="attachments"
+                  type="file"
+                  hidden
+                  multiple
+                  accept={attachmentAccept}
+                  onChange={chooseFiles}
+                  aria-label={sample ? t("Photos of your sample") : t("Drawings or files")}
+                />
+              </div>
+              {sample && <p className="inquiry-field-help" id="inquiry-sample-help">
+                {t("Include a ruler in the photos and show how the part fits. We’ll let you know if we need the physical sample.")}
+              </p>}
+              <div className="inquiry-file-notes">
+                <span id="inquiry-files-help">
+                  {es ? 'Hasta '+attachmentPolicy.maxFiles+' archivos, '+attachmentTotalLimitLabel+' en total' : 'Up to '+attachmentPolicy.maxFiles+' files, '+attachmentTotalLimitLabel+' total'}
+                </span>
+                <a href={es ? "/es/privacidad/#selected-files" : "/privacy/#selected-files"} target="_blank" rel="noopener">{t("File privacy")}</a>
+              </div>
+              <details className="inquiry-file-help">
+                <summary>{t("File formats and larger files")}</summary>
+                <p>{es?attachmentFormatsLabel.replace(" or "," o "):attachmentFormatsLabel}.</p>
+                <p>{t("For larger files, tell us the file size in your message. We’ll arrange a transfer with you.")}</p>
+                <p id="inquiry-files-privacy">{t("Files are sent only when you submit. Only signed-in administrators can download them.")}</p>
+              </details>
+              {files.length > 0 && (
+                <>
+                  <ul className="inquiry-file-list" aria-label={t("Selected files")}>
+                    {files.map((file, index) => (
+                      <li key={file.name + file.size + index}>
+                        <span>
+                          <strong>{file.name}</strong>
+                          <span>{formatFileSize(file.size)}</span>
+                        </span>
+                        <button
+                          type="button"
+                          onClick={() => removeFile(index)}
+                          aria-label={t("Remove ") + file.name}
+                        >
+                          <X size={18} aria-hidden="true" />
+                        </button>
+                      </li>
+                    ))}
+                  </ul>
+                  <p className="inquiry-file-total" aria-live="polite">
+                    {es? `${files.length} de ${attachmentPolicy.maxFiles} archivos · ${formatFileSize(totalBytes)} de ${attachmentTotalLimitLabel}` : `${files.length} of ${attachmentPolicy.maxFiles} files · ${formatFileSize(totalBytes)} of ${attachmentTotalLimitLabel} selected`}
+                  </p>
+                </>
+              )}
+              {fileErrors.length > 0 && (
+                <div
+                  className="inquiry-field-error"
+                  id="inquiry-file-errors"
+                  role="alert"
+                >
+                  <p>
+                    {t("Those files were not added. Your earlier selection is unchanged.")}
+                  </p>
+                  <ul>
+                    {fileErrors.map((message, index) => (
+                      <li key={index}>{attachmentMessage(locale,message)}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+            </div>
             <div className="inquiry-person-row">
               <div className="inquiry-field">
                 <label htmlFor="inquiry-name">
-                  {t("Your name")}{" "}<span className="inquiry-required">{t("(required)")}</span>
+                  {t("Your name")}{" "}<span className="inquiry-required" aria-hidden="true">*</span><span className="sr-only">{t("(required)")}</span>
                 </label>
                 <input
                   ref={nameInput}
@@ -367,7 +518,7 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
               <div className="inquiry-field">
                 <label htmlFor="inquiry-country">
                   {t("Destination country")}{" "}
-                  <span className="inquiry-required">{t("(required)")}</span>
+                  <span className="inquiry-required" aria-hidden="true">*</span><span className="sr-only">{t("(required)")}</span>
                 </label>
                 <input
                   id="inquiry-country"
@@ -399,26 +550,6 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
                   </p>
                 )}
               </div>
-            </div>
-            <div className="inquiry-field">
-              <label htmlFor="inquiry-company">
-                {t("Company")}{" "}<span className="inquiry-optional">{t("(optional)")}</span>
-              </label>
-              <input
-                id="inquiry-company"
-                type="text"
-                name="company"
-                autoComplete="organization"
-                maxLength={inquiryLimits.company}
-                value={fields.company}
-                onChange={(event) => update("company", event.target.value)}
-                aria-invalid={!!errors.company}
-              />
-              {errors.company && (
-                <p className="inquiry-field-error" role="alert">
-                  {t(errors.company!)}
-                </p>
-              )}
             </div>
             <fieldset className="inquiry-contact-method">
               <legend>{t("How should we reply?")}</legend>
@@ -457,7 +588,7 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
                   {fields.method === "phone"
                     ? t("WhatsApp / Phone number")
                     : t("Email address")}{" "}
-                  <span className="inquiry-required">{t("(required)")}</span>
+                  <span className="inquiry-required" aria-hidden="true">*</span><span className="sr-only">{t("(required)")}</span>
                 </label>
                 <input
                   ref={contactInput}
@@ -507,18 +638,47 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
                 )}
               </div>
             </fieldset>
+            <div className="inquiry-field">
+              <label htmlFor="inquiry-message">
+                {t("Message")}{" "}<span className="inquiry-optional">{t("(optional)")}</span>
+              </label>
+              <p id="inquiry-message-help" className="inquiry-field-help">
+                {t("Include quantity, material, finish and any dimensions or inspection records that matter.")}
+              </p>
+              <textarea
+                id="inquiry-message"
+                name="message"
+                rows={4}
+                maxLength={inquiryLimits.message}
+                value={fields.message}
+                onChange={(event) => update("message", event.target.value)}
+                aria-invalid={!!errors.message}
+                aria-describedby={
+                  errors.message ? "inquiry-message-help inquiry-message-error" : "inquiry-message-help"
+                }
+              />
+              {errors.message && (
+                <p
+                  id="inquiry-message-error"
+                  className="inquiry-field-error"
+                  role="alert"
+                >
+                  {t(errors.message!)}
+                </p>
+              )}
+            </div>
+            <details ref={options} className="inquiry-options">
+              <summary>{t("Part, process and company")} <span>{t("(optional)")}</span></summary>
             <fieldset className="inquiry-part-fields">
-              <legend>
-                {t("About your part")}{" "}
-                <span className="inquiry-optional">{t("(optional)")}</span>
-              </legend>
+              <legend className="sr-only">{t("About your part")}</legend>
               <div className="inquiry-field">
                 <label htmlFor="inquiry-product">{t("Product or part example")}</label>
+                <div className="inquiry-choice">
                 <select
                   id="inquiry-product"
                   name="product"
                   value={fields.product}
-                  onChange={(event) => update("product", event.target.value)}
+                  onChange={(event) => chooseProduct(event.target.value)}
                 >
                   <option value="">{t("Not sure / a different custom part")}</option>
                   {references
@@ -529,9 +689,12 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
                       </option>
                     ))}
                 </select>
+                <span aria-hidden="true">{fields.product ? context.part : t("Not sure / a different custom part")}</span>
+                </div>
               </div>
               <div className="inquiry-field">
                 <label htmlFor="inquiry-part-type">{t("Part type")}</label>
+                <div className="inquiry-choice">
                 <select
                   id="inquiry-part-type"
                   name="partType"
@@ -554,6 +717,8 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
                     </option>
                   ))}
                 </select>
+                <span aria-hidden="true">{typeLabel ? t(typeLabel) : t("Select a part type")}</span>
+                </div>
                 {errors.partType && (
                   <p
                     id="inquiry-part-type-error"
@@ -599,120 +764,31 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
                   </p>
                 )}
               </fieldset>
-            </fieldset>
             <div className="inquiry-field">
-              <label htmlFor="inquiry-message">
-                {t("Message")}{" "}<span className="inquiry-optional">{t("(optional)")}</span>
+              <label htmlFor="inquiry-company">
+                {t("Company")}{" "}<span className="inquiry-optional">{t("(optional)")}</span>
               </label>
-              <textarea
-                id="inquiry-message"
-                name="message"
-                rows={5}
-                maxLength={inquiryLimits.message}
-                value={fields.message}
-                onChange={(event) => update("message", event.target.value)}
-                placeholder={t("What would you like us to make? Material, quantity and any critical features are helpful.")}
-                aria-invalid={!!errors.message}
-                aria-describedby={
-                  errors.message ? "inquiry-message-error" : undefined
-                }
+              <input
+                id="inquiry-company"
+                type="text"
+                name="company"
+                autoComplete="organization"
+                maxLength={inquiryLimits.company}
+                value={fields.company}
+                onChange={(event) => update("company", event.target.value)}
+                aria-invalid={!!errors.company}
               />
-              {errors.message && (
-                <p
-                  id="inquiry-message-error"
-                  className="inquiry-field-error"
-                  role="alert"
-                >
-                  {t(errors.message!)}
+              {errors.company && (
+                <p className="inquiry-field-error" role="alert">
+                  {t(errors.company!)}
                 </p>
               )}
             </div>
-            <div className="inquiry-field inquiry-attachments">
-              <label htmlFor="inquiry-choose-files">
-                {t("Drawings or files")}{" "}
-                <span className="inquiry-optional">{t("(optional)")}</span>
-              </label>
-              <div className="inquiry-file-picker">
-                <Paperclip size={21} aria-hidden="true" />
-                <button
-                  ref={fileButton}
-                  id="inquiry-choose-files"
-                  className="inquiry-file-button"
-                  type="button"
-                  onClick={() => fileInput.current?.click()}
-                  aria-describedby={
-                    "inquiry-files-status inquiry-files-help" +
-                    (fileErrors.length ? " inquiry-file-errors" : "")
-                  }
-                  aria-invalid={fileErrors.length > 0}
-                >
-                  {t("Choose files")}
-                </button>
-                <span
-                  id="inquiry-files-status"
-                  className="inquiry-file-status"
-                  role="status"
-                >
-                  {files.length
-                    ? `${files.length} ${files.length === 1 ? (es?"archivo adjunto":"file selected") : (es?"archivos adjuntos":"files selected")}`
-                    : t("No files selected")}
-                </span>
-                <input
-                  ref={fileInput}
-                  id="inquiry-files"
-                  name="attachments"
-                  type="file"
-                  hidden
-                  multiple
-                  accept={attachmentAccept}
-                  onChange={chooseFiles}
-                  aria-label={t("Drawings or files")}
-                />
-              </div>
-              <p id="inquiry-files-help" className="inquiry-field-help">
-                {es? `Hasta ${attachmentPolicy.maxFiles} archivos, ${attachmentTotalLimitLabel} en total. ${attachmentFormatsLabel.replace(" or "," o ")}.` : `Up to ${attachmentPolicy.maxFiles} files, ${attachmentTotalLimitLabel} total. ${attachmentFormatsLabel}.`}
-              </p>
-              {files.length > 0 && (
-                <>
-                  <ul className="inquiry-file-list" aria-label={t("Selected files")}>
-                    {files.map((file, index) => (
-                      <li key={file.name + file.size + index}>
-                        <span>
-                          <strong>{file.name}</strong>
-                          <span>{formatFileSize(file.size)}</span>
-                        </span>
-                        <button
-                          type="button"
-                          onClick={() => removeFile(index)}
-                          aria-label={t("Remove ") + file.name}
-                        >
-                          <X size={18} aria-hidden="true" />
-                        </button>
-                      </li>
-                    ))}
-                  </ul>
-                  <p className="inquiry-file-total" aria-live="polite">
-                    {es? `${files.length} de ${attachmentPolicy.maxFiles} archivos · ${formatFileSize(totalBytes)} de ${attachmentTotalLimitLabel}` : `${files.length} of ${attachmentPolicy.maxFiles} files · ${formatFileSize(totalBytes)} of ${attachmentTotalLimitLabel} selected`}
-                  </p>
-                </>
+            </fieldset>
+              {!originPage && context.source && context.source!=="/" && context.source!=="/es/" && (
+                <a className="inquiry-source" href={context.source}>{t("View source page")} <ArrowRight size={16} aria-hidden="true"/></a>
               )}
-              {fileErrors.length > 0 && (
-                <div
-                  className="inquiry-field-error"
-                  id="inquiry-file-errors"
-                  role="alert"
-                >
-                  <p>
-                    {t("Those files were not added. Your earlier selection is unchanged.")}
-                  </p>
-                  <ul>
-                    {fileErrors.map((message, index) => (
-                      <li key={index}>{attachmentMessage(locale,message)}</li>
-                    ))}
-                  </ul>
-                </div>
-              )}
-            </div>
+            </details>
             <div className="inquiry-form-actions">
               {configuration?.captchaSiteKey && state !== "sent" && (
                 <InquiryCaptcha

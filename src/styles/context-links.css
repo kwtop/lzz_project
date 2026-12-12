@@ -77,7 +77,22 @@ body.redesign-site[data-penta-sample][data-page-template][data-visual-system] {
  }
 }
 
-/* Part page jump links read as clear navigation chips rather than a small text row. */
-body.redesign-site[data-penta-sample][data-page-template][data-visual-system] main#main .pd-part-actions .pd-part-index {gap:10px;padding:16px 0;border-block:1px solid var(--related-border)}
-body.redesign-site[data-penta-sample][data-page-template][data-visual-system] main#main .pd-part-actions .pd-part-index a {min-height:44px;padding:9px 16px;border:1px solid #d9d3ca;border-radius:999px;background:#fff;font-size:15px;transition:border-color .2s,background .2s}
-body.redesign-site[data-penta-sample][data-page-template][data-visual-system] main#main .pd-part-actions .pd-part-index a:hover {border-color:var(--related-accent);background:#fbf6f2;text-decoration:none}
+/* Let the call to action lead. On small screens the shared index opens
+   inline, leaving the first buying conditions just below the product. */
+body.redesign-site[data-penta-sample][data-page-template][data-visual-system] main#main .pd-part-actions {
+ .reading-index {position:static;overflow:visible;max-height:none;padding:0;border:0;background:none}
+ .pd-part-index {padding:0;margin:16px 0 0;gap:0 22px;border:0}
+ .pd-part-index a {gap:7px;min-height:44px;font-size:1rem;padding:8px 0}
+ @media(max-width:960px){
+  display:flex;align-items:flex-start;gap:6px 16px;flex-wrap:wrap;
+  .pd-hero-action {order:0;margin:0;flex:0 0 auto}
+  .pd-hero-action .rd-button {padding-inline:16px}
+  .reading-index {flex:1 1 max-content;min-width:0}
+  .reading-index[open] {flex-basis:100%}
+  .reading-index > summary {width:fit-content;gap:6px;min-height:48px;justify-content:flex-start;cursor:pointer}
+  .reading-index:not([open]) > summary {margin-inline-start:auto}
+  @media(max-width:370px){.reading-index:not([open]) > summary {margin:0}}
+  .pd-part-index {margin:0;border-top:1px solid var(--related-border);display:grid;grid-template-columns:minmax(0,1fr)}
+  .pd-part-index a {justify-content:space-between}
+ }
+}

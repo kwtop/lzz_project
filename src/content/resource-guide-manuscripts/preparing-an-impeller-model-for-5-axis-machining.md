@@ -2,7 +2,7 @@
 
 ## Quick Answer
 
-Before committing to simultaneous five-axis impeller machining, check that the whole tool assembly clears the tightest blade passage, not just that the tip reaches the root. We check the blank and fixture as well as the cutter and holder, from entry through withdrawal. For inspection, the bore and seat that locate the rotor give you repeatable references, with clocking where the drawing calls for it. The finished thickness sections and profile zones use that same setup. If a shroud hides a surface you need to cut or measure, settle the route and inspection stage before buying stock.
+The tip of a cutter can reach the blade root while the holder still fouls the next blade. Before choosing simultaneous five-axis machining for an impeller, we follow the whole tool assembly through the narrowest passage. The cutter and holder need to clear the blank and fixture all the way in and back out. For inspection, the bore and seat that locate the rotor give you repeatable references, with clocking where the drawing calls for it. The finished thickness sections and profile zones use that same setup. If a shroud hides a surface you need to cut or measure, settle the route and inspection stage before buying stock.
 
 ## Will the cutter and holder clear the blade root?
 

@@ -2,7 +2,7 @@
 
 ## Quick Answer
 
-Show the circle diameter, hole count, hole size and spacing when you give flange bolt circle dimensions. A dowel, key or port reference sets the angle if the pattern only fits one way. Your pilot and seating face establish the working datums, and any face runout requirement needs that working axis. The selected gasket and joint determine face finish and flatness. Your fits should be right after plating or anodizing. If you split an integral hub into a separate flange, the new joint needs locating and retention details and, where it seals, its own acceptance requirements.
+A bolt circle diameter alone will not tell the machinist where to drill. The flange drawing also needs the number, size and spacing of the holes. If the flange fits in only one orientation, a dowel, key or port can establish the angle. Your pilot and seating face establish the working datums, and any face runout requirement needs that working axis. The selected gasket and joint determine face finish and flatness. Your fits should be right after plating or anodizing. If you split an integral hub into a separate flange, the new joint needs locating and retention details and, where it seals, its own acceptance requirements.
 
 ## What should flange bolt circle dimensions show?
 

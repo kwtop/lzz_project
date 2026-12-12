@@ -1,7 +1,7 @@
 ---
 import ProductsFigure from './ProductsFigure.astro';
 import PartDrawingRequirements from './PartRequirementsTable.astro';
-import ProductsInquiryAction from './ProductsInquiryAction.astro';
+import QuotePanel from './QuotePanel.astro';
 import ProductsFinishReview from './ProductsFinishReview.astro';
 import {partReadingPolish} from '../data/readingPolish';
 import {engineeringCases} from '../data/cases';
@@ -11,14 +11,14 @@ import {partPlan,partVisual,partDisplayTitle,type PartRecord} from '../data/prod
 import {productIdentity,primaryReferenceIds} from '../data/productIdentity';
 import {productFocus} from '../data/productFocus';
 import {productSourceReview} from '../data/productSourceReview';
-import {partMaterialStatus} from '../data/productBrowse';
+import {partMaterialStatus,materialPatterns,matchesBrowseFilter} from '../data/productBrowse';
 import {productManufacturing} from '../data/manufacturing';
 import {productReferences} from '../data/productReferences';
 import {partReadingLinks} from '../data/productReadingLinks';
 import {relatedPartDecisions} from '../data/productDecisions';
 import {productQuestion} from '../data/productReading';
 import {castingReview} from '../data/castingReview';
-import {partTask,taskScope,orderProduction,productApplicationContexts,partSupplement,realProductDetails} from '../data/productsRebuild';
+import {partTask,taskScope,productApplicationContexts,partSupplement,realProductDetails} from '../data/productsRebuild';
 import sourceMedia from '../data/productSourceMedia.generated.json';
 import {productPhotograph} from '../data/productPhotography';
 import additional from '../data/additionalMedia.generated.json';
@@ -53,13 +53,19 @@ const drawing={scopeAnchor:!casting&&!externalScope,conceptId:review.id==='P04'?
 const resourceCandidates=[{href:'/capabilities/'+links.capability+'/',label:links.label},...contexts.map(c=>({href:c.href,label:reading.contextResourceLabel||c.title+' requirements'})),...(casting?[{href:casting.href,label:casting.label}]:[])];
 const resourceLinks=resourceCandidates.filter((item,index)=>resourceCandidates.findIndex(other=>other.href.split("#")[0]===item.href.split("#")[0])===index);
 import AdvantageStrip from './AdvantageStrip.astro';
+import ReadingIndex from './ReadingIndex.astro';
 ---
-<article class="rd-page pd-page pd-part-page" data-part={product.slug} data-layout={task} data-form={plan.kind}><div class="rd-wrap">
+<article class="rd-page pd-page pd-part-page" data-part={product.slug} data-material-options={Object.keys(materialPatterns).filter(key=>matchesBrowseFilter(product,key)).join(' ')} data-layout={task} data-form={plan.kind}><div class="rd-wrap">
  <section class="pd-part-opening" aria-labelledby="part-title" data-product-module="Part and material" data-core-section="Part, material and final condition">
   <header class="pd-part-heading"><h1 id="part-title">{title}</h1><p class="pd-lead">{focus.lead}</p>{task==='assembly'&&!reading.omitIdentityScope&&<p class="pd-supply-identity">{identity.scope}</p>}</header>
-  <div class="pd-part-media"><div class="pd-main-image" id="reference-views"><span id="reference-title" class="pd-anchor"/><ProductsFigure {...heroVisual} showSourceLink caption={heroVisual.caption} eager/>{!casting&&(reading.scopeInIntro||reading.scopeInCaption)&&scope&&<p class="pd-intro-scope" id={casting?'casting-blank':'supply-scope'}>{scope}</p>}</div>
+  <div class="pd-part-media"><div class="pd-main-image" id="reference-views"><span id="reference-title" class="pd-anchor"/><ProductsFigure {...heroVisual} showSourceLink caption={heroVisual.caption} eager/>
+   {review.id==='P14'&&<p class="pd-assembly-note">Assembly view. The machining enquiry covers the intake components shown with the engine.</p>}
+   {review.id==='P15'&&<p class="pd-assembly-note">CAD reference. The machined part is the throttle housing. Specify any actuator or shaft requirements separately.</p>}
+   {!casting&&(reading.scopeInIntro||reading.scopeInCaption)&&scope&&<p class="pd-intro-scope" id={casting?'casting-blank':'supply-scope'}>{scope}</p>}</div>
 {runnerReference&&(reading.omitRunnerCaption?<span id="additional-reference-views" class="pd-anchor"/>:<aside class="pd-small pd-runner-source-note" id="additional-reference-views">{!reading.compactRunnerNote&&<strong>Additional reference views</strong>}<p>{additional.photos['intake-runner-cad'].caption}</p>{!reading.compactRunnerNote&&<p>Independent CAD reference; a common controlled revision with the listing has not been established.</p>}</aside>)}</div>
-  <div class="pd-part-actions"><div class="pd-hero-action"><a class="rd-button" href={quoteHref}>Request a quote</a></div><nav class="pd-part-index" aria-label="Part requirements"><a href="#fit-review">Drawing & acceptance</a><a href="#part-information">Material & finish</a><a href="#order-details">Order conditions</a></nav></div>
+  <div class="pd-part-actions"><div class="pd-hero-action"><a class="rd-button" href={quoteHref}>Request a quote</a></div>
+   <ReadingIndex><nav class="pd-part-index" aria-label="Part requirements"><a href="#fit-review">Drawing & acceptance</a><a href="#part-information">Material & finish</a><a href="#order-details">Order conditions</a></nav></ReadingIndex>
+  </div>
 
  </section>
  <AdvantageStrip/>
@@ -75,7 +81,12 @@ import AdvantageStrip from './AdvantageStrip.astro';
    {!reading.compactResources&&casting&&<a class="rd-link" href={casting.href}>{casting.label}</a>}
   </div>
   <aside class="pd-material-rail pd-specification-summary" id="part-information" aria-labelledby="material-title">
-    <div class="pd-material-section"><h3 id="material-title">{material.label}</h3><p>{reading.materialIntro||material.value}</p>{!reading.materialIntro&&<p class="pd-small">{material.value.toLowerCase().includes('confirm')?'Put the material condition on the drawing.':'Put the exact grade and condition on your drawing.'}</p>}</div>
+    <div class="pd-material-section"><h3 id="material-title">{material.label}</h3><p>{reading.materialIntro||material.value}</p>
+    {['P30','P33'].includes(review.id)&&<div class="pd-housing-spec">
+     <p>Ordering 6061-T6 with black anodizing? Mark the visible faces, masking areas and any fits that must hold after coating. We’ll quote the alloy, temper and finish against your drawing.</p>
+     <a href="/machined-parts/machining-examples/milling-a-pocketed-enclosure-form/">See a housing being milled</a>
+     <a href="/resources/technical-guides/which-aluminum-features-need-masking-before-anodizing/">Masking and finished dimensions</a>
+    </div>}{!reading.materialIntro&&<p class="pd-small">{material.value.toLowerCase().includes('confirm')?'Put the material condition on the drawing.':'Put the exact grade and condition on your drawing.'}</p>}</div>
     {!reading.finishReview&&<div class="pd-material-section"><h3>Final surface condition</h3>{reading.finishItems?<ul class="pd-finish-options">{reading.finishItems.map(item=><li>{item}</li>)}</ul>:<p>{manufacturing.finishes}</p>}<p class="pd-small pd-object-material">{focus.materialNote}</p></div>}
     {reading.finishReview&&<p class="pd-small pd-object-material">{focus.materialNote}</p>}
     {plan.kind==='polymer'&&!reading.polymerConditionsInRequirements&&<div class="pd-material-state" id={scope?'measurement-state':'supply-scope'}><h3>Polymer and measurement state</h3><p>Tell us the grade, fillers and stock condition, plus service temperature, moisture, chemical contact, loads and mounting. We measure at the conditioning, support and temperature we confirm with you.</p><p class="pd-small">Electrical, optical, food-contact or medical requirements need their test criteria and records in the order.</p></div>}
@@ -84,5 +95,25 @@ import AdvantageStrip from './AdvantageStrip.astro';
   
  {distinctReferences.length>0&&!reading.referenceInFeatures&&<section class="rd-section" id="additional-reference-views" data-core-section="Additional source references"><header><h2>{reading.referenceHeading||'Additional reference views'}</h2>{reading.sharedReferenceNote&&<p>{referenceNote(distinctReferences[0])}</p>}</header><div class="pd-reference-list">{distinctReferences.map(id=>{const im=additional.photos[id];return <div><ProductsFigure {...im} alt={im.caption} origin={im.kind}/>{!reading.sharedReferenceNote&&<p class="pd-small">{referenceNote(id)}</p>}</div>})}</div></section>}
  {!reading.finishReview&&<section class="rd-section pd-next pd-related-objects" id="related-reading" data-core-section="Related forms and technical reading"><span id="related-part-requirements" class="pd-anchor"/><h2 id="continue-title">Related parts</h2><div class="pd-related-layout">{related.map(({product:other})=><div class="pd-related-comparison"><ProductsFigure {...partVisual(other)} caption={partVisual(other).sourceHref?undefined:reading.relatedCaption}/><div><a class="pd-related-title" href={'/machined-parts/gallery/'+other.slug+'/'}><h3>{partDisplayTitle(other)}</h3></a><p class="pd-object-comparison">{focus.comparison}</p>{reading.compactResources?<nav class="pd-reading-resources" aria-label="Related technical requirements">{resourceLinks.map(item=><a class="rd-link" href={item.href}>{item.label}</a>)}</nav>:<div class="pd-related-capability"><h3>{links.label}</h3><a class="rd-link" href={'/capabilities/'+links.capability+'/'}>Explore this machining service</a></div>}</div></div>)}</div></section>}
- <section class="rd-section pd-order-band" id="order-details" data-core-section="Drawing review and quotation"><div><h2>Request a quote for your part</h2>{scopeInOrder&&scope&&<div class="pd-order-scope" id={casting?'casting-blank':'supply-scope'}><h3>{task==='batch'?'Ordering in batches':'Who supplies the castings'}</h3><p>{scope}</p></div>}{reading.rfqItems?<ul class="pd-order-inputs">{reading.rfqItems.map(item=><li><strong>{item.label}</strong>{item.text}</li>)}</ul>:<p>{review.rfq} Add the revision, quantity and destination.</p>}{!reading.orderAfterConditions&&<ProductsInquiryAction quoteHref={quoteHref}/>}</div><aside id="order-conditions"><h3>Minimum order</h3><p>From 1 piece.</p><h3>Production and shipping</h3><p>{orderProduction}</p>{reading.orderAfterConditions&&<ProductsInquiryAction quoteHref={quoteHref}/>}</aside></section>
+ <QuotePanel id="order-details" title="Have a similar part?" href={quoteHref} actionId="prepare-rfq" core="Drawing review and quotation" sample>
+  {scopeInOrder&&scope&&<details slot="scope">
+   <summary>{task==='batch'?'Ordering in batches':'Who supplies the castings'}</summary>
+   <p id={casting?'casting-blank':'supply-scope'}>{scope}</p>
+  </details>}
+  {reading.rfqItems?<ul>{reading.rfqItems.map(item=><li><strong>{item.label}</strong>{item.text}</li>)}</ul>:<p>{review.rfq} Add the revision, quantity and destination.</p>}
+ </QuotePanel>
  </div></article>
+<script>
+ // Pass only a supported catalogue filter. It is a hint, never a confirmed alloy.
+ const part=document.querySelector<HTMLElement>('.pd-part-page[data-material-options]');
+ const material=new URLSearchParams(location.search).get('material');
+ if(part && material && part.dataset.materialOptions?.split(' ').includes(material)){
+  for(const link of document.querySelectorAll<HTMLAnchorElement>('a[href*="product="],a.lzz-language-switch')){
+   const url=new URL(link.href);
+   if(url.origin!==location.origin) continue;
+   if(!link.matches('.lzz-language-switch') && url.searchParams.get('product')!==part.dataset.part) continue;
+   url.searchParams.set('material',material);
+   link.setAttribute('href',url.pathname+url.search+url.hash);
+  }
+ }
+</script>

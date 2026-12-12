@@ -1,4 +1,5 @@
 ---
+import QuotePanel from './QuotePanel.astro';
 import type {RevisedCapability} from '../data/capabilityRedesign';
 import {materialGuide} from '../data/capabilityRedesign';
 import {capabilityHeroPart} from '../data/capabilityRebuild';
@@ -104,17 +105,7 @@ const requestGroups=[
   </div>
  </section>
 
- <section class="casting-section casting-rfq" id="enquiry" aria-labelledby="casting-rfq-title" data-core-section="quotation">
-  <div class="casting-rfq-inputs">
-   <h2 id="casting-rfq-title">{page.plan.rfqTitle}</h2>
-   <dl class="casting-request-list">{requestGroups.map(group=><div><dt>{group.name}</dt><dd>{group.text}</dd></div>)}</dl>
-
-  </div>
-  <aside class="casting-order" id="order-conditions" aria-labelledby="casting-order-title">
-   <h3 id="casting-order-title">Order & timing</h3>
-   <dl class="casting-order-facts"><div><dt>Minimum order</dt><dd>1 piece</dd></div><div><dt>Production</dt><dd>7–14 business days</dd></div></dl>
-   <p>Timing starts once we confirm your drawing and order. It includes finishing, but not shipping time. See your quote for the schedule.</p>
-   <a class="rd-button" href={quoteHref}>Request a quote</a>
-  </aside>
- </section>
+ <QuotePanel id="enquiry" headingId="casting-rfq-title" timingId="casting-order-title" title={page.plan.rfqTitle} href={quoteHref} core="quotation">
+  <dl>{requestGroups.map(group=><div><dt>{group.name}</dt><dd>{group.text}</dd></div>)}</dl>
+ </QuotePanel>
 </div>

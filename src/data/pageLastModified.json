@@ -3,9 +3,9 @@
   "policy": "Record significant content updates with review evidence. Omit unknown dates; never substitute build time, file mtime or event dates.",
   "pages": {
     "/": {
-      "lastmod": "2026-11-21",
-      "evidence": "docs/SPANISH-PAGE-PARITY-20261121.md",
-      "reason": "Published the confirmed production lead time of 7–14 business days on the English homepage."
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Added Hangzhou manufacturing capacity, sample enquiries, workshop visits and supplier verification."
     },
     "/resources/": {
       "lastmod": "2026-12-12",
@@ -19,13 +19,13 @@
     },
     "/resources/ordering/": {
       "lastmod": "2026-12-12",
-      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Linked the new CNC procurement articles."
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Added topic and text search across the purchasing directory."
     },
     "/resources/technical-guides/": {
-      "lastmod": "2026-12-10",
-      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Linked the new CNC resource articles."
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Added topic and text search across all technical guides."
     },
     "/resources/ordering/cnc-machining-cost-factors/": {
       "lastmod": "2026-11-16",
@@ -128,14 +128,14 @@
       "reason": "Second paragraph-level language and intent review; redundant phrasing clarified while preserving explicit core long-tail terms, conditions and examples."
     },
     "/machined-parts/machining-examples/turning-then-milling-cylindrical-parts/": {
-      "lastmod": "2026-11-12",
-      "evidence": "docs/article-editorial-review.md",
-      "reason": "Reader-question editorial revision; metadata, source limits and search intent reviewed in the local candidate."
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Restored the original workshop photographs and source crops for the machining example."
     },
     "/machined-parts/machining-examples/five-axis-machining-multi-face-parts/": {
-      "lastmod": "2026-11-12",
-      "evidence": "docs/article-editorial-review.md",
-      "reason": "Reader-question editorial revision; metadata, source limits and search intent reviewed in the local candidate."
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Restored the original workshop photographs and source crops for the machining example."
     },
     "/machined-parts/machining-examples/two-stage-cnc-milling/": {
       "lastmod": "2026-11-12",
@@ -143,19 +143,19 @@
       "reason": "Reader-question editorial revision; metadata, source limits and search intent reviewed in the local candidate."
     },
     "/machined-parts/machining-examples/milling-a-pocketed-enclosure-form/": {
-      "lastmod": "2026-11-12",
-      "evidence": "docs/article-editorial-review.md",
-      "reason": "Reader-question editorial revision; metadata, source limits and search intent reviewed in the local candidate."
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Restored the original workshop photographs and source crops for the machining example."
     },
     "/machined-parts/machining-examples/milling-prismatic-components/": {
-      "lastmod": "2026-11-12",
-      "evidence": "docs/article-editorial-review.md",
-      "reason": "Reader-question editorial revision; metadata, source limits and search intent reviewed in the local candidate."
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Restored the original workshop photographs and source crops for the machining example."
     },
     "/machined-parts/machining-examples/29-inch-display-housing-cnc-machining/": {
-      "lastmod": "2026-11-12",
-      "evidence": "docs/article-editorial-review.md",
-      "reason": "Reader-question editorial revision; metadata, source limits and search intent reviewed in the local candidate."
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Restored the original workshop photographs and source crops for the machining example."
     },
     "/machined-parts/machining-examples/custom-plastic-parts-ptfe-pom-pe-acrylic/": {
       "lastmod": "2026-11-12",
@@ -431,6 +431,436 @@
       "lastmod": "2026-12-12",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Published the complete illustrated source manuscript."
+    },
+    "/es/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Added Hangzhou manufacturing capacity, sample enquiries, workshop visits and supplier verification."
+    },
+    "/quote/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Moved optional attachments ahead of contact fields and added sample and file handling guidance."
+    },
+    "/es/cotizacion/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Moved optional attachments ahead of contact fields and added sample and file handling guidance."
+    },
+    "/about/company-profile/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Clarified the term of the archived 2023 enterprise recognition and how to request current status."
+    },
+    "/es/empresa/perfil/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Clarified the term of the archived 2023 enterprise recognition and how to request current status."
+    },
+    "/factory/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Added an English supplier profile and original CMM photograph."
+    },
+    "/es/taller/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Added an English supplier profile and original CMM photograph."
+    },
+    "/machined-parts/gallery/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Improved reference matching, relevance ordering and mobile browsing."
+    },
+    "/es/piezas/galeria/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Improved reference matching, relevance ordering and mobile browsing."
+    },
+    "/es/recursos/guias-tecnicas/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Added topic and text search across all technical guides."
+    },
+    "/es/recursos/pedidos/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Added topic and text search across the purchasing directory."
+    },
+    "/es/piezas/ejemplos-de-mecanizado/torneado-y-fresado-de-pieza-cilindrica/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Restored the original workshop photographs and source crops for the machining example."
+    },
+    "/es/piezas/ejemplos-de-mecanizado/pieza-de-varias-caras-en-cinco-ejes/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Restored the original workshop photographs and source crops for the machining example."
+    },
+    "/es/piezas/ejemplos-de-mecanizado/fresado-de-cavidades-en-carcasa/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Restored the original workshop photographs and source crops for the machining example."
+    },
+    "/es/piezas/ejemplos-de-mecanizado/fresado-de-piezas-prismaticas/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Restored the original workshop photographs and source crops for the machining example."
+    },
+    "/es/piezas/ejemplos-de-mecanizado/carcasa-pantalla-29-pulgadas/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Restored the original workshop photographs and source crops for the machining example."
+    },
+    "/machined-parts/gallery/custom-billet-intake-manifold-manufacturer-and-automotive-performance-prototype-supplier/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Clarified which component is in scope in the assembly or CAD view."
+    },
+    "/es/piezas/galeria/componentes-del-sistema-de-admision/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Clarified which component is in scope in the assembly or CAD view."
+    },
+    "/machined-parts/gallery/custom-cnc-machined-electronic-throttle-body-manufacturer-and-automotive-prototype-supplier/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Clarified which component is in scope in the assembly or CAD view."
+    },
+    "/es/piezas/galeria/carcasas-de-cuerpo-de-mariposa/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Clarified which component is in scope in the assembly or CAD view."
+    },
+    "/machined-parts/gallery/precision-small-batch-cnc-milling-manufacturer-for-complex-aluminum-enclosures/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Added material and finish guidance with links to a machining example and masking instructions."
+    },
+    "/es/piezas/galeria/carcasas-abiertas-de-aluminio/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Added material and finish guidance with links to a machining example and masking instructions."
+    },
+    "/machined-parts/gallery/small-batch-cnc-machining-manufacturer-complex-aluminum-housings/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Added material and finish guidance with links to a machining example and masking instructions."
+    },
+    "/es/piezas/galeria/carcasas-de-aluminio-con-cavidades/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BUYER-PATHS-20261212.md",
+      "reason": "Added material and finish guidance with links to a machining example and masking instructions."
+    },
+    "/machined-parts/gallery/custom-oem-high-precision-cnc-milling-manufacturer/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/bloques-y-soportes-para-instrumentacion/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/custom-billet-aluminum-intake-plenum-manufacturer-and-high-performance-tuning-parts-supplier/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/camaras-de-admision-de-aluminio/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/precision-cnc-machined-castings-manufacturer/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/carcasas-de-fundicion-mecanizadas/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/custom-cnc-machined-castings-transmission-housings-pump-bodies/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/carcasas-de-transmision-y-bombas/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/oem-precision-cnc-machined-casting-housing-structural-enclosures/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/carcasas-estructurales-de-fundicion/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/oem-precision-cnc-machined-casting-housings/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/carcasas-fundidas-con-conexiones/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/precision-cnc-machined-castings-custom-oem-housings/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/carcasas-irregulares-con-bridas/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/precision-low-volume-cnc-machining-manufacturer-and-hmlv-components-supplier/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/carcasas-para-lotes-piloto/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/custom-billet-aluminum-intake-manifold-manufacturer-and-automotive-prototype-supplier/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/colectores-con-alojamientos-de-inyectores/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/custom-rotary-cylindrical-components/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/componentes-cilindricos-de-rotacion/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/precision-machining-for-functional-plastic-blocks-structural-components/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/componentes-circulares-de-plastico/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/small-batch-cnc-machining-manufacturer-precision-aluminum-components-hmlv/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/componentes-cnc-para-series-piloto/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/custom-oem-cnc-machined-non-metallic-components-insulating-parts/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/componentes-no-metalicos-aislantes/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/high-reliability-precision-machining-turbine-fluid-complex-curve-component-oem/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/componentes-para-turbinas-y-fluidos/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/custom-cnc-turned-stainless-steel-components-manufacturer-and-precision-shaft-supplier/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/componentes-torneados-con-brida/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/global-oem-precision-machining-solutions/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/componentes-torneados-con-cuello-inclinado/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/global-manufacturer-of-multi-sided-precision-machined-components/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/cuerpos-con-puertos-en-varias-caras/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/precision-stainless-steel-cnc-turned-parts-manufacturer-and-316l-components-supplier/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/cuerpos-giratorios-y-bridas/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/ultra-high-precision-machining-services/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/impulsores-a-medida/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/pasadores-de-indexado-y-bloqueo/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/custom-high-precision-cnc-milling-5-axis-machining-services-oem-odm/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/pieza-circular-con-agujeros-escalonados/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/custom-oem-cnc-machined-plastic-parts-manufacturer/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/piezas-de-plastico-a-medida/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/custom-high-precision-machining-for-structural-aesthetic-components-oem/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/piezas-estructurales-y-vistas/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/custom-oem-cnc-turning-manufacturer/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/piezas-torneadas-a-medida/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/high-volume-cnc-turning-for-complex-internal-external-features/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/piezas-torneadas-de-geometria-compleja/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/precision-cnc-turned-brass-components-manufacturer-and-copper-parts-supplier/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/piezas-torneadas-de-laton-y-cobre/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/custom-automotive-performance-parts-manufacturer-and-aluminum-intercooler-prototype-supplier/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/prototipos-de-intercooler/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/custom-oem-cnc-turned-fittings-connectors-and-flanges-manufacturer/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/racores-conectores-y-bridas/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/full-service-cnc-milling-solutions-custom-metal-parts-manufacturer-with-finishing/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/soportes-y-carcasas-con-acabado/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/custom-billet-aluminum-engine-cover-manufacturer-and-automotive-prototype-supplier/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/tapas-de-motor-de-aluminio/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/machined-parts/gallery/precision-cnc-machining-for-complex-plastic-geometries-and-tight-tolerances/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
+    },
+    "/es/piezas/galeria/tiras-de-plastico-con-agujeros/": {
+      "lastmod": "2026-12-12",
+      "evidence": "docs/BILINGUAL-COPY-20261212.md",
+      "reason": "Revised part-specific drawing, inspection and finish guidance in English and Spanish."
     }
   }
 }

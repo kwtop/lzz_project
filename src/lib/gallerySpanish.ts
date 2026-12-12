@@ -3,6 +3,7 @@ export const gallerySpanish = {
   'The search was shortened to 160 characters.': 'La búsqueda se ha limitado a 160 caracteres.',
   'Filters apply on this page. Your browser could not update the link.': 'Se aplicaron los filtros. El navegador no pudo actualizar el enlace.',
   'Search parts': 'Buscar piezas',
+  'Show part details': 'Mostrar detalles de las piezas',
   'Part, feature or material': 'Pieza, detalle o material',
   'Clear part search': 'Borrar la búsqueda de piezas',
   'Part form': 'Tipo de pieza',

@@ -2,8 +2,8 @@ import type {SpanishPage} from './types';
 
 export const corePages: SpanishPage[] = [
  {
-  en:'/', path:'/', title:'Mecanizado CNC de precisión para piezas a medida',
-  lead:'Mecanizamos carcasas de aluminio, ejes y otras piezas complejas según tu plano. Podemos fabricar una primera pieza para validar el diseño o preparar una serie corta.',
+  en:'/', path:'/', title:'Mecanizado CNC de precisión en China',
+  lead:'En nuestra fábrica de Hangzhou, China, mecanizamos piezas a medida, desde un prototipo hasta series cortas. Ofrecemos fresado de 5 ejes, torneado e inspección con CMM.',
   cover:'milling-enclosure-operation', alt:'Fresa y carcasa de aluminio dentro de un centro de mecanizado CNC',
   sections:[
    {title:'Fresado, torneado y mecanizado de cinco ejes', body:['Una cavidad profunda limita el alcance de la fresa. Un agujero inclinado obliga a orientar la pieza o la herramienta. Revisamos el plano para decidir cómo sujetar la pieza y qué operaciones conviene hacer en cada montaje.'], links:['/capabilities/cnc-milling-service/','/capabilities/cnc-turning-service/','/capabilities/5-axis-cnc-machining/']},
@@ -13,7 +13,7 @@ export const corePages: SpanishPage[] = [
  },
  {
   en:'/capabilities/',path:'/capacidades/',title:'Procesos de mecanizado CNC y materiales',
-  lead:'La elección del proceso empieza por la forma de la pieza, la posición de las cotas críticas y el acceso de la herramienta. También cuentan el material, el acabado y la cantidad.',
+  lead:'Compara el fresado, el torneado y el mecanizado de 5 ejes y de piezas fundidas en nuestro taller de Hangzhou. Consulta ejemplos, materiales y métodos de inspección.',
   cover:'milling-enclosure-operation',alt:'Carcasa de aluminio sujeta en una fresadora CNC',
   sections:[
    {title:'Fresado, torneado y mecanizado de varias caras',body:['Con el fresado se hacen cavidades, caras planas y grupos de agujeros. El torneado se utiliza para mecanizar diámetros coaxiales, escalones y roscas. Si el plano combina caras inclinadas o perfiles curvos, revisamos si bastan varios montajes o conviene una máquina de cinco ejes.'],links:['/capabilities/cnc-milling-service/','/capabilities/cnc-turning-service/','/capabilities/5-axis-cnc-machining/','/capabilities/casting-machining/']},
@@ -106,7 +106,7 @@ export const corePages: SpanishPage[] = [
   ],
  },
  {en:'/about/company-news/',path:'/empresa/noticias/',title:'Noticias de LZZ Precision',lead:'Visitas al taller, encuentros del sector y actividades del equipo de LZZ en Hangzhou.',listing:'news'},
- {en:'/quote/',path:'/cotizacion/',title:'Solicita una cotización de mecanizado CNC',lead:'Pide una cotización para fabricar tu pieza por CNC. Indica el material, la cantidad y el país de destino. Si tienes un plano, puedes adjuntarlo al formulario.',kind:'quote'},
+ {en:'/quote/',path:'/cotizacion/',title:'Solicita una cotización de mecanizado CNC',lead:'Pide una cotización de mecanizado CNC a LZZ. Envíanos un plano o fotos de la pieza, la cantidad y el destino. Te responderemos en un máximo de 12 horas.',kind:'quote'},
  {
   en:'/privacy/',path:'/privacidad/',title:'Privacidad e información del sitio',
   lead:'Cómo tratamos tus datos de contacto, los archivos del proyecto y los datos de navegación.',

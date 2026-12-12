@@ -212,4 +212,42 @@ body.redesign-site[data-penta-sample][data-page-template][data-visual-system][da
  .redesign-site .fx-document-actions{display:flex;flex-direction:column;align-items:flex-start;margin-top:16px}
  .redesign-site .fx-anchor{scroll-margin-top:98px}
 }
+body.redesign-site main#main .fx-page {
+ .fx-document-list {border-top:1px solid #d4d4cd;margin-block:20px}
+ .fx-document-list details {border-bottom:1px solid #d4d4cd;padding:0}
+ .fx-document-list summary {min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none;cursor:pointer;padding:12px 0;font-weight:600}
+ .fx-document-list summary::-webkit-details-marker {display:none}
+ .fx-document-list summary::after {content:'+';font:400 22px var(--body);color:#9b3f23}
+ .fx-document-list details[open] summary::after {content:'−'}
+ .fx-document-list p {font-size:16px;line-height:1.55;margin:0 0 12px}
+ .fx-document-list a {display:inline-block;margin:0 0 18px;color:#993c21;text-decoration:underline;text-underline-offset:4px;font-size:16px}
+ :is(#inspection-equipment,#quality-management,#documents) {scroll-margin-block-start:28px}
+ .fx-anchor:target {outline:0}
+ :is(#inspection-equipment,#quality-management,#documents) :is(h2,h3)[tabindex="-1"]:focus {outline:0;box-shadow:inset 3px 0 #ab4828;padding-left:14px}
+ #quality-management > .rd-link {margin:12px 0 14px}
+}
 
+body.redesign-site main#main .fx-inspection-sample {
+ margin:20px 0 24px;border-radius:12px;background:#fff;padding:20px 22px;
+ h4 {font:700 22px/1.25 var(--heading);margin-bottom:9px}
+ p {font-size:1rem;line-height:1.5}
+ table {display:table;width:100%;border-collapse:collapse;margin:0;table-layout:fixed;font-variant-numeric:tabular-nums}
+ caption {text-align:left;color:#515851;font-weight:500;padding:8px 0 4px}
+ thead {display:table-header-group}
+ tbody {display:table-row-group}
+ tr {display:table-row}
+ th,td {display:table-cell;padding:10px 6px;border:0;border-bottom:1px solid #d9dad4;font:400 1rem/1.45 var(--body);text-align:left;vertical-align:top;overflow-wrap:normal}
+ th:first-child {width:42%;padding-left:0}
+ thead th {font-weight:600}
+ td strong {display:block;font-size:1rem;color:#983c21}
+ .fx-inspection-files {display:flex;flex-wrap:wrap;gap:0 18px;margin-top:8px}
+ .fx-inspection-files a {padding:10px 0;margin:0;font-size:1rem}
+ @media(max-width:600px){
+  padding:16px 0;background:none;
+  table {table-layout:auto}
+  th,td,td strong {font-size:1rem;padding:10px 4px;overflow-wrap:anywhere}
+  td strong {padding:0}
+  th:first-child {width:35%}
+  td::before {content:none}
+ }
+}

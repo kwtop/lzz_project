@@ -121,14 +121,14 @@ const structured={'@context':'https://schema.org','@graph':[
   <header class="site-header navigation-polished" data-navigation={floatingNavigation?'floating':undefined} data-header-tone={headerOverPhoto?'light':'dark'}>
    {floatingNavigation&&<span class="header-surface" aria-hidden="true"></span>}
    <div class:list={['header-inner',{'header-no-quote':isQuotePage}]}>
-    <a href={spanish?'/es/':'/'} class="brand" aria-label={spanish?'Inicio de LZZ Precision':'LZZ Precision home'}><img class="brand-logo" src="/media/lzz-logo.png" alt="LZZ" width="108" height="60"/></a>
+    <a href={spanish?'/es/':'/'} class="brand" aria-label={spanish?'Inicio de LZZ Precision':'LZZ Precision home'}><img class="brand-logo" src={englishPath==='/'?'/media/lzz-logo.png':'/media/lzz-wordmark-432.png'} srcset={englishPath==='/'?'/media/lzz-logo.png 1x, /media/lzz-wordmark-432.png 2x':undefined} alt="LZZ" width="108" height="60"/></a>
     <MainNavigation centered={floatingNavigation} locale={locale} current={englishPath}/>
     {modern?<div class="header-actions">
      {!noindex&&<a class="lzz-language-switch" style="display:inline-flex;align-items:center;justify-content:center;min-width:36px;min-height:44px;color:inherit;font-size:13px;font-weight:650;text-underline-offset:4px" href={languageHref} lang={spanish?'en':'es'} hreflang={spanish?'en':'es'} aria-label={spanish?'Read in English':'Leer en español'}>{spanish?'EN':'ES'}</a>}
      <a class="header-whatsapp" href="https://wa.me/8613858102479" target="_blank" rel="noopener noreferrer" aria-label={spanish?'WhatsApp +86 138 5810 2479 (se abre en otra pestaña)':'WhatsApp +86 138 5810 2479 (opens in a new tab)'}>
       <ContactIcon kind="whatsapp"/>
      </a>
-     {!isQuotePage&&<a class="button header-quote" href={contextualHeaderQuote}>{quoteLabel}</a>}
+     {!isQuotePage&&<a class="button header-quote" href={contextualHeaderQuote}>{spanish?quoteLabel:<span class="nav-quote-text"><span>Request a </span>quote</span>}</a>}
     </div>:!isQuotePage&&<a class="button header-quote" href={contextualHeaderQuote}>{quoteLabel}</a>}
     <button class="menu-toggle" aria-label={spanish?'Abrir el menú':'Open navigation'} aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button>
    </div>

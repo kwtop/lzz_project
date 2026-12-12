@@ -1,4 +1,5 @@
 ---
+import FactoryReply from './FactoryReply.astro';
 import type {EngineeringCase} from '../data/cases';
 import {caseReading} from '../data/caseReading';
 import {caseStories} from '../data/caseStories';
@@ -28,5 +29,5 @@ const reading=caseReading[item.slug],story=caseStories[item.slug],polish=studyRe
   <header><h2>Check that features line up after both setups</h2><p>{polish.stepText![2]}</p></header>
   <div class="study-acceptance-layout"><ProductsFigure {...siteImage('two-stage-inspection')}/><div><table class="rd-table rd-stacked"><thead><tr><th scope="col">Acceptance stage</th><th scope="col">Drawing and inspection requirements</th></tr></thead><tbody>{studyChecks[item.slug].map(([feature],i)=><tr><th scope="row">{feature}</th><td><p>{polish.acceptanceText![i]}</p></td></tr>)}</tbody></table><p class="pd-small">Before production, we'll confirm how each feature is measured, how the part is supported, how many parts we check and what report you get.</p></div></div>
  </section>
- <section class="rd-section pd-order-band" id="drawing-review" data-core-section="Drawing inputs and quotation"><span id="prepare-email" class="pd-anchor"/><div><span id="questions" class="pd-anchor"/><span id="case-faq-title" class="pd-anchor"/><h2>Have a similar part?</h2><ul>{reading.rfq.map(text=><li>{text}</li>)}</ul><div id="prepare-rfq"><a class="rd-button" href={quoteHref}>Request a quote</a></div></div><nav class="ps-two-reading" id="related-studies" aria-label="Related machining review"><a class="rd-link" href={'/machined-parts/machining-examples/'+next.slug+'/'}>{caseReading[next.slug].title}</a><p>{next.reason}</p><a class="rd-link" href="/capabilities/cnc-milling-service/">CNC milling</a></nav></section>
+ <section class="rd-section pd-order-band" id="drawing-review" data-core-section="Drawing inputs and quotation"><span id="prepare-email" class="pd-anchor"/><div><span id="questions" class="pd-anchor"/><span id="case-faq-title" class="pd-anchor"/><h2>Have a similar part?</h2><ul>{reading.rfq.map(text=><li>{text}</li>)}</ul><div id="prepare-rfq"><a class="rd-button" href={quoteHref}>Request a quote</a><FactoryReply/></div></div><nav class="ps-two-reading" id="related-studies" aria-label="Related machining review"><a class="rd-link" href={'/machined-parts/machining-examples/'+next.slug+'/'}>{caseReading[next.slug].title}</a><p>{next.reason}</p><a class="rd-link" href="/capabilities/cnc-milling-service/">CNC milling</a></nav></section>
 </div></article>

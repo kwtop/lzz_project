@@ -11,7 +11,7 @@ export type CaseReading={
 };
 export const caseReading:Record<string,CaseReading>={
   "five-axis-machining-multi-face-parts": {
-    "title": "Five-Axis Machining for Multi-Face CNC Parts",
+    "title": "Reaching several faces in one five-axis machining setup",
     "focus": "Access to angled faces and side openings",
     "inspectionFocus": "Feature positions and profiles from common datums",
     "partHeading": "Reaching every face from one set of datums",
@@ -83,7 +83,7 @@ export const caseReading:Record<string,CaseReading>={
     ]
   },
   "turning-then-milling-cylindrical-parts": {
-    "title": "Turning Then Milling: Locating Off-Axis CNC Features",
+    "title": "Locating a cross-hole after CNC turning",
     "focus": "Off-axis features located from the turned body",
     "inspectionFocus": "Diameters, runout and milled-feature positions",
     "partHeading": "Locating from the turned bore and face",
@@ -155,7 +155,7 @@ export const caseReading:Record<string,CaseReading>={
     ]
   },
   "two-stage-cnc-milling": {
-    "title": "Two CNC Milling Setups: Datum Transfer and Inspection",
+    "title": "How we keep a part aligned between two CNC milling setups",
     "focus": "Access to different faces in two orientations",
     "inspectionFocus": "Dimensional relationships retained between setups",
     "partHeading": "Locating a second operation from the first",
@@ -225,7 +225,7 @@ export const caseReading:Record<string,CaseReading>={
     ]
   },
   "milling-a-pocketed-enclosure-form": {
-    "title": "Milling a Pocketed Enclosure: Depth, Walls and Fit",
+    "title": "Milling a deep enclosure without weakening the walls",
     "focus": "Pocket depth, walls and mounting interfaces",
     "inspectionFocus": "Depth, hole positions, flatness and the finished mating faces",
     "partHeading": "The cavity must leave a usable enclosure",
@@ -296,7 +296,7 @@ export const caseReading:Record<string,CaseReading>={
     ]
   },
   "milling-prismatic-components": {
-    "title": "CNC Milling Prismatic Parts: Faces, Bores and Pockets",
+    "title": "How we locate bores and pockets on a prismatic part",
     "focus": "Faces, bores, pockets and repeated forms",
     "inspectionFocus": "Relative positions and flatness, sampled across the batch",
     "partHeading": "Start with the surfaces that locate the block",
@@ -367,7 +367,7 @@ export const caseReading:Record<string,CaseReading>={
     ]
   },
   "29-inch-display-housing-cnc-machining": {
-    "title": "29-Inch Display Housing: CNC Support and Flatness",
+    "title": "How we support a 29-inch display housing for a flatness check",
     "focus": "Broad panels, recessed faces and narrow edges",
     "inspectionFocus": "Flatness, mounting positions and cosmetic faces",
     "partHeading": "Support matters across the whole panel",

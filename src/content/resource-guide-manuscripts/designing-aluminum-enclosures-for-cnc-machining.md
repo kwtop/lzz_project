@@ -2,7 +2,7 @@
 
 ## Quick Answer
 
-Aluminum enclosure wall thickness is set by four things: the unsupported span, the pocket depth, how far the cutter has to reach and what the wall carries once assembled. There is no single correct figure, so start your drawing from the lid, board and connector positions and add a deeper rib only where it clears them. The lid register locates the cover; the gasket groove is sized for the chosen seal. Your inspector measures the working floor and lid face on the supports the drawing names. A bare fit that is right before anodizing can be wrong after it, so mark the masked areas and accept critical dimensions in the finished state.
+A deep enclosure with a long unsupported wall behaves differently from a shallow box with ribs. The wall thickness you need depends on that span, the pocket depth, the reach of the cutter and the load after assembly. Start by placing the lid, board and connectors on the drawing. A deeper rib helps only where it clears those parts. The lid register locates the cover. The gasket groove is sized for the chosen seal. Your inspector measures the working floor and lid face on the supports the drawing names. A bare fit that is right before anodizing can be wrong after it, so mark the masked areas and accept critical dimensions in the finished state.
 
 ## How do you set aluminum enclosure wall thickness and corner radii?
 

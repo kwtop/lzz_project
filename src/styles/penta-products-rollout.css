@@ -44,7 +44,7 @@ body.redesign-site[data-penta-sample][data-page-template] .pd-page .pd-route-lis
 body.redesign-site[data-penta-sample][data-page-template] .pd-catalogue-page .pd-catalogue-head {margin-bottom:32px}
 body.redesign-site[data-penta-sample][data-page-template] .pd-catalogue-page .px-tools {gap:24px}
 body.redesign-site[data-penta-sample][data-page-template] .pd-catalogue-page .px-browser :is(label>span,.px-facets small,.px-results button) {font-size:var(--text-detail)}
-body.redesign-site[data-penta-sample][data-page-template] .pd-catalogue-page .px-browser :is(input,select,.px-filter-toggle) {min-height:50px;border:1px solid #DEA47C;border-radius:7px;background:#fff;font-size:16px}
+body.redesign-site[data-penta-sample][data-page-template] .pd-catalogue-page .px-browser :is(input[type="search"],select,.px-filter-toggle) {min-height:50px;border:1px solid #DEA47C;border-radius:7px;background:#fff;font-size:16px}
 body.redesign-site[data-penta-sample][data-page-template] .pd-catalogue-page .px-results {padding:18px 0}
 body.redesign-site[data-penta-sample][data-page-template] .pd-catalogue-page .px-results p {font-size:15px}
 body.redesign-site[data-penta-sample][data-page-template] .pd-catalogue-page .px-grid {gap:40px 28px;margin-top:28px}

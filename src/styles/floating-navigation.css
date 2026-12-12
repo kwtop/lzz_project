@@ -90,3 +90,8 @@ body.redesign-site[data-penta-sample][data-page-template][data-visual-system][da
  .site-header.navigation-polished .header-quote {flex:0 1 auto!important;min-width:0!important;min-height:44px!important;padding:6px 10px!important;font-size:12px!important;line-height:1.2!important;white-space:normal!important;text-align:center}
  .site-header.navigation-polished .menu-toggle {flex:0 0 auto}
 }
+@media(max-width:349px) {
+ .site-header.navigation-polished .header-inner .nav-quote-text > span {display:none}
+ .site-header.navigation-polished .nav-quote-text {text-transform:capitalize}
+ .site-header.navigation-polished .header-inner .menu-toggle {width:44px;flex:0 0 44px}
+}

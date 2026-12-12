@@ -1,0 +1,83 @@
+---
+import {guideTopics} from '../data/guidePaths';
+---
+<div class="guide-finder" data-guide-finder hidden>
+ <div class="guide-controls" role="search" aria-label="Find a guide">
+  <input type="search" maxlength="120" aria-label="Search guides" placeholder="Search by part, material or process" autocomplete="off"/>
+  <select aria-label="Filter by topic">
+   <option value="">All topics</option>
+   {Object.entries(guideTopics).map(([key,label])=><option value={key}>{label}</option>)}
+  </select>
+  <button type="button" disabled>Clear filters</button>
+ </div>
+ <div class="guide-match" role="status" aria-live="polite">
+  <span></span><strong hidden>No guides found. Try another term or clear the filters.</strong>
+ </div>
+</div>
+<script>
+ import {searchTerms,relevance} from '../lib/catalogueSearch';
+ for(const finder of document.querySelectorAll<HTMLElement>('[data-guide-finder]')){
+  const directory=finder.closest('article')!;
+  const input=finder.querySelector('input')!,select=finder.querySelector('select')!,clear=finder.querySelector('button')!;
+  const status=finder.querySelector('span')!,empty=finder.querySelector('strong')!;
+  const items=Array.from(directory.querySelectorAll<HTMLElement>('li[data-guide-topics]'),el=>({
+    el,topics:el.dataset.guideTopics!.split(' '),
+    words:searchTerms([el.querySelector('h2,h3')?.textContent,el.querySelector('p')?.textContent].join(' ')),
+  }));
+  const sections=directory.querySelectorAll<HTMLElement>('.rh-technical,.rh-stage,.rh-ordering');
+  for (const option of Array.from(select.options)) {
+   if(option.value&&!items.some(i=>i.topics.includes(option.value))) option.remove();
+  }
+  function refresh(save=true){
+   const terms=searchTerms(input.value);
+   let visible=0;
+   for(const {el,words,topics} of items){
+    el.hidden=!!(select.value&&!topics.includes(select.value))||relevance([words],terms)<0;
+    if(!el.hidden)visible++;
+   }
+   for(const section of sections) section.hidden=!section.querySelector('li[data-guide-topics]:not([hidden])');
+   status.textContent=visible+' / '+items.length;
+   empty.hidden=visible>0;
+   clear.disabled=!input.value&&!select.value;
+   if(save){
+    const url=new URL(location.href);
+    for(const [key,value] of [['q',input.value],['topic',select.value]]){
+     if(value)url.searchParams.set(key,value);else url.searchParams.delete(key);
+    }
+    history.replaceState(history.state,'',url);
+   }
+  }
+  function restore(){
+   const params=new URLSearchParams(location.search);
+   input.value=(params.get('q')||'').slice(0,120);
+   select.value=params.get('topic')||'';
+   if(!select.value)select.value='';
+   refresh(false);
+  }
+  input.addEventListener('input',()=>refresh());
+  select.addEventListener('change',()=>refresh());
+  clear.addEventListener('click',()=>{input.value='';select.value='';refresh();input.focus()});
+  window.addEventListener('popstate',restore);
+  restore();
+  finder.hidden=false;
+ }
+</script>
+<style>
+ .guide-finder {margin:30px 0 22px;scroll-margin-top:124px}
+ .guide-controls {display:grid;grid-template-columns:minmax(0,1.7fr) minmax(205px,1fr) auto;gap:15px}
+ .guide-controls :is(input,select,button){min-width:0;min-height:50px;border-radius:6px;padding:10px 14px;font:400 16px/1.45 var(--body)}
+ .guide-controls :is(input,select){background:#fff;border:1px solid #bbbcb6;color:#242724;width:100%}
+ .guide-controls button {cursor:pointer;border:0;color:#fff;background:#ac4829;font-weight:500}
+ .guide-controls button:disabled{color:#625e59;background:#eae6df;cursor:default}
+ .guide-controls :focus-visible{outline:2px solid #a54220;outline-offset:3px}
+ .guide-match{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--muted);font-size:16px;margin:18px min(220px,34%) 0 0}
+ :global(.rh-page [hidden]) {display:none!important}
+ @media(max-width:767px) {
+  .guide-controls{grid-template-columns:minmax(0,1fr) auto;gap:10px}
+  .guide-controls input{grid-column:1/-1}
+  .guide-controls button{padding-inline:10px;font-size:15px}
+  .guide-finder{margin-top:22px}
+ }
+ @media(max-width:600px){.guide-match{margin:12px 0 0}}
+ @media(max-width:375px){.guide-controls{grid-template-columns:minmax(0,1fr)}}
+</style>

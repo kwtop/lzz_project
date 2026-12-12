@@ -1,7 +1,7 @@
 ---
 import type {RevisedCapability} from '../data/capabilityRedesign';
 import {capabilityConcepts,inquiryInputs,heroPartSlugs} from '../data/capabilityRebuild';
-import {orderConditions} from '../data/capabilityRedesign';
+import QuotePanel from './QuotePanel.astro';
 import CapabilityIntro from './CapabilityIntro.astro';
 import CapabilityConcept from './CapabilityConcept.astro';
 import CapabilityEvidence from './CapabilityEvidence.astro';
@@ -37,5 +37,7 @@ const inputs=inquiryInputs[page.slug];
   <table class="rd-table rd-stacked turning-checks" id="capability-scope"><thead><tr><th scope="col">Feature</th><th scope="col">Specify on the drawing</th><th scope="col">Confirm before production</th></tr></thead><tbody>{page.acceptanceChecks.map(row=><tr><th scope="row">{row.feature}</th><td data-label="Drawing">{row.drawing}</td><td data-label="Before production">{row.inspection}</td></tr>)}</tbody></table>
   <div class="turning-quality-context"><CapabilityEvidence id="cmm-room" caption="LZZ CMM. Check measurement range and current calibration for your features." sizes="220px"/><div><CapabilityApplications slug={page.slug}/></div></div>
  </section>
- <section class="turning-section turning-rfq" id="enquiry" data-core-section="quotation"><header><h2>{page.plan.rfqTitle}</h2><p id="order-conditions">{orderConditions}</p></header><div class="turning-rfq-body"><ol>{inputs.map(input=><li>{input}</li>)}</ol><div><a class="rd-button" href={quoteHref}>Request a quote</a></div></div></section>
+ <QuotePanel id="enquiry" title={page.plan.rfqTitle} href={quoteHref} core="quotation">
+  <ul>{inputs.map(input=><li>{input}</li>)}</ul>
+ </QuotePanel>
 </div>

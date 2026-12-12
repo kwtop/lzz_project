@@ -1,24 +1,32 @@
 ---
+import FactoryReply from './FactoryReply.astro';
 import ImmersiveInnerHero from './ImmersiveInnerHero.astro';
 import ProductsFigure from './ProductsFigure.astro';
 import {partVisual} from '../data/productsEditorial';
-import {orderProduction} from '../data/productsRebuild';
+import QuotePanel from './QuotePanel.astro';
 import {photo} from '../data/evidence';
 import catalog from '../data/catalog.json';
 import '../styles/products-20261015.css';
 const pick=(slug:string)=>catalog.products.find(p=>p.slug===slug)!;
 const forms=[
- {key:'housings',label:'Housings & covers',slug:'small-batch-cnc-machining-manufacturer-complex-aluminum-housings',note:'Cavities, sealing faces and mounting features.'},
- {key:'shafts',label:'Shafts, fittings & pins',slug:'precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier',note:'Diameters, threads and engagement.'},
- {key:'blocks',label:'Blocks, brackets & circular forms',slug:'custom-high-precision-cnc-milling-5-axis-machining-services-oem-odm',note:'Locating faces, bores and hole patterns.'},
- {key:'impellers',label:'Impellers',slug:'ultra-high-precision-machining-services',note:'Blade profiles, roots and the hub bore.'},
- {key:'castings',label:'Machined castings',slug:'oem-precision-cnc-machined-casting-housing-structural-enclosures',note:'Blank allowance, support points and machined faces.'},
- {key:'assemblies',label:'Component & assembly references',slug:'custom-cnc-machined-electronic-throttle-body-manufacturer-and-automotive-prototype-supplier',note:'Tell us the part, what it mates with and what the order should include.'},
+ {key:'housings',label:'Housings & covers',slug:'small-batch-cnc-machining-manufacturer-complex-aluminum-housings'},
+ {key:'shafts',label:'Shafts, fittings & pins',slug:'precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier'},
+ {key:'blocks',label:'Blocks, brackets & circular forms',slug:'custom-high-precision-cnc-milling-5-axis-machining-services-oem-odm'},
+ {key:'impellers',label:'Impellers',slug:'ultra-high-precision-machining-services'},
+ {key:'castings',label:'Machined castings',slug:'oem-precision-cnc-machined-casting-housing-structural-enclosures'},
+ {key:'assemblies',label:'Components & assemblies',slug:'custom-cnc-machined-electronic-throttle-body-manufacturer-and-automotive-prototype-supplier'},
 ];
 ---
 <article class="rd-page pd-page pd-overview-page"><div class="rd-wrap">
- <ImmersiveInnerHero title="Machined parts, made to your drawing" lead="We mill and turn custom parts for prototypes and production. Find a similar shape below, then send your drawing with the material, mating parts and how you want the part checked." secondaryHref="/machined-parts/gallery/" secondaryLabel="Find a part form"><p class="ar-legal">Starting from a sample? Rebuilding the model and approving the drawing add time before machining.</p></ImmersiveInnerHero>
- <section class="rd-section" id="part-examples" data-core-section="Choose by part form"><header><h2>Find a similar part form</h2></header><nav class="pd-forms" aria-label="Six part forms">{forms.map(f=><a class="pd-form" href={'/machined-parts/gallery/?form='+f.key}><ProductsFigure {...partVisual(pick(f.slug))} caption={undefined}/><div><h3>{f.label}</h3><p>{f.note}</p></div></a>)}</nav><nav class="pd-collection-links pn-link-index" aria-label="Material and order tasks"><div><a href="/machined-parts/gallery/?form=plastics">Engineering plastic parts</a><p>Tell us the polymer grade, functional surfaces and how to measure the part.</p></div><a href="/machined-parts/gallery/?form=batches">Plan a batch by part number</a></nav></section>
- <section class="rd-section pd-workshop" id="machining-studies" data-core-section="How the part is held and reached"><ProductsFigure {...photo('turn-mill-operation')} caption="Original workshop photograph · milling after turning." origin="original-photo"/><div><h2>See how parts are held and machined</h2><nav class="pd-route-list" aria-label="Machining questions"><a href="/machined-parts/machining-examples/turning-then-milling-cylindrical-parts/"><strong>Turning followed by milling</strong><span>Locate side holes and flats from the turned body.</span></a><a href="/machined-parts/machining-examples/two-stage-cnc-milling/"><strong>Two milling setups</strong><span>Keep features lined up after the part is moved.</span></a><a href="/machined-parts/machining-examples/29-inch-display-housing-cnc-machining/"><strong>Display housing machining</strong><span>See panel support and finished interfaces.</span></a></nav><a class="rd-link" href="/machined-parts/machining-examples/">All machining examples</a></div></section>
- <section class="rd-section pd-order-band" id="buyer-review" data-core-section="Part requirements and inquiry"><div><h2>What to send for a quote</h2><ul class="pd-order-inputs"><li><strong>Drawings</strong>Current model and drawing revision, units, mating parts, datums and key dimensions.</li><li><strong>Material &amp; finish</strong>Exact grade, stock condition and finish, plus the surfaces and dimensions to protect.</li><li><strong>Quantity &amp; shipping</strong>Quantity, the checks and reports you need, destination and date.</li></ul></div><aside id="enquiry"><h3>Minimum order</h3><p>From 1 piece.</p><h3>Production &amp; shipping</h3><p>{orderProduction}</p><div id="prepare-rfq"><a class="rd-button" href={'/quote/?'+new URLSearchParams({part:'Custom part reference review',source:Astro.url.pathname}).toString()}>Request a quote</a></div></aside></section>
+ <ImmersiveInnerHero title="Machined parts, made to your drawing" lead="CNC milling and turning for prototypes and production." secondaryHref="/machined-parts/gallery/" secondaryLabel="Browse the gallery"/>
+ <section class="rd-section" id="part-examples" data-core-section="Choose by part form"><header><h2>Parts by shape</h2></header><nav class="pd-forms" aria-label="Six part forms">{forms.map(f=><a class="pd-form" href={'/machined-parts/gallery/?form='+f.key}><ProductsFigure {...partVisual(pick(f.slug))} caption={undefined}/><div><h3>{f.label}</h3></div></a>)}</nav><nav class="pd-collection-links pn-link-index" aria-label="Material and order tasks"><a href="/machined-parts/gallery/?form=plastics">Engineering plastic parts</a><a href="/machined-parts/gallery/?form=batches">Plan a batch by part number</a></nav></section>
+ <section class="rd-section pd-workshop" id="machining-studies" data-core-section="How the part is held and reached"><ProductsFigure {...photo('turn-mill-operation')} caption="Original workshop photograph · milling after turning." origin="original-photo"/><div><h2>Workholding and machining</h2><nav class="pd-route-list" aria-label="Machining questions"><a href="/machined-parts/machining-examples/turning-then-milling-cylindrical-parts/"><strong>Locating side holes after turning</strong></a><a href="/machined-parts/machining-examples/two-stage-cnc-milling/"><strong>Alignment across two milling setups</strong></a><a href="/machined-parts/machining-examples/29-inch-display-housing-cnc-machining/"><strong>Supporting a display housing</strong></a></nav><a class="rd-link" href="/machined-parts/machining-examples/">All machining examples</a></div></section>
+ <QuotePanel id="buyer-review" title="Have a drawing or a sample?" href={'/quote/?'+new URLSearchParams({part:'Custom part reference review',source:Astro.url.pathname}).toString()} core="Part requirements and inquiry" actionId="prepare-rfq" sample>
+  <div slot="links" id="enquiry"><FactoryReply/></div>
+  <ul>
+   <li><strong>Drawings</strong>Current model and drawing revision, units, mating parts, datums and key dimensions.</li>
+   <li><strong>Material &amp; finish</strong>Exact grade, stock condition and finish, plus the surfaces and dimensions to protect.</li>
+   <li><strong>Quantity &amp; shipping</strong>Quantity, the checks and reports you need, destination and date.</li>
+  </ul>
+ </QuotePanel>
  </div></article>

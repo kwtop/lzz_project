@@ -2,7 +2,7 @@
 
 ## Quick Answer
 
-Size indexing plunger engagement depth from the installed shoulder to the usable bore, then check that the tip clears the moving part at full withdrawal. Count only the cylindrical overlap that reaches the bore, not the tip's lead-in. Your drawing needs both limits: the least engagement at the farthest hole position and the least clearance at the nearest moving position. For a single index, choose spring return unless your operator needs the pin to stay back through a longer move. Specify spring force at named points in the stroke. The pin's allowable working load needs its own verification with the real hole, support and material.
+How far does the pin actually enter the bore once the plunger is installed? Measure from the mounting shoulder to the usable part of the hole. Only the full cylindrical section of the pin counts toward engagement. At full withdrawal, the tip must clear the moving part. The drawing needs to specify both the least engagement at the farthest hole position and the least clearance at the nearest moving position. For a single index, choose spring return unless your operator needs the pin to stay back through a longer move. Specify spring force at named points in the stroke. The pin's allowable working load needs its own verification with the real hole, support and material.
 
 ## How much engagement and withdrawal do you need?
 

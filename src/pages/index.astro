@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import {pageTitles} from '../data/seo';
 import PentaHome from '../components/PentaHome.astro';
 ---
-<Layout pentaSample immersive homeLayout="penta" cta={false}><PentaHome/></Layout>
+<Layout title={pageTitles["/"]} pentaSample immersive homeLayout="penta" cta={false}><PentaHome/></Layout>

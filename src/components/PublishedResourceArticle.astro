@@ -1,4 +1,7 @@
 ---
+import FactoryReply from './FactoryReply.astro';
+import GuidePartLink from './GuidePartLink.astro';
+import GuideWorkshopLinks from './GuideWorkshopLinks.astro';
 import Layout from '../layouts/Layout.astro';
 import EditorialImage from './EditorialImage.astro';
 import ReadingIndex from './ReadingIndex.astro';
@@ -39,11 +42,13 @@ const quoteHref='/quote/?'+new URLSearchParams({part:title,source:publication.hr
     </nav>
    </ReadingIndex>
    <div class="rs-reading-content">
+    <GuidePartLink slug={frontmatter.slug}/>
     <div class="rs-prose-content published-body"><Content/></div>
+    <GuideWorkshopLinks slug={frontmatter.slug}/>
     <section class="rs-next" data-core-section="Part inquiry">
      <div class="rs-next-intro">
       <h2>Discuss your part with LZZ</h2>
-      <a class="rd-button" href={quoteHref}>Request a quote</a>
+      <a class="rd-button" href={quoteHref}>Request a quote</a><FactoryReply/>
      </div>
      <nav class="rs-related" aria-label="More resources"><a href={'/resources/'+category+'/'}>{articleSection}</a></nav>
     </section>

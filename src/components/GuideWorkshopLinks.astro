@@ -1,0 +1,15 @@
+---
+import {ArrowRight} from 'lucide-react';
+import {guidePath} from '../data/guidePaths';
+interface Props { slug:string }
+const {links}=guidePath(Astro.props.slug);
+---
+<nav class="guide-workshop" aria-label="Related parts and factory information">
+ {links.map(link=><a href={link.href}>{link.label}<ArrowRight size={18} aria-hidden="true"/></a>)}
+</nav>
+<style>
+ .guide-workshop {margin:32px 0 24px;border-top:1px solid var(--border)}
+ .guide-workshop a {display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--border);padding:14px 0;font-size:1rem;line-height:1.5;font-weight:600;color:#993e21;text-decoration:none}
+ .guide-workshop a:hover {text-decoration:underline;text-underline-offset:4px}
+ .guide-workshop a :global(svg) {flex:none}
+</style>

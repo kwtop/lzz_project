@@ -1,8 +1,8 @@
 ---
 import {processDisplay} from '../data/processImageDisplays';
 import {imageDescription} from '../lib/imagePresentation';
-interface Props{src?:string;srcset?:string;stem?:string;width?:number;height?:number;alt:string;caption?:string;captionId?:string;origin?:string;background?:'transparent';quality?:'low-resolution';eager?:boolean;sizes?:string;class?:string;nativeWidth?:number;detailWindow?:boolean;sourceHref?:string;sourceLabel?:string;showSourceLink?:boolean}
-const replacement=processDisplay(Astro.props.src);
+interface Props{src?:string;srcset?:string;stem?:string;width?:number;height?:number;alt:string;caption?:string;captionId?:string;origin?:string;background?:'transparent';quality?:'low-resolution';eager?:boolean;sizes?:string;class?:string;nativeWidth?:number;detailWindow?:boolean;sourceHref?:string;sourceLabel?:string;showSourceLink?:boolean;originalOnly?:boolean}
+const replacement=Astro.props.originalOnly?undefined:processDisplay(Astro.props.src);
 const displayProps={...Astro.props,...(replacement?{...replacement,nativeWidth:replacement.width,quality:undefined}:{})};
 const {src,srcset,stem,width=1536,height=1024,alt,captionId,origin,background,quality,eager=false,sizes='(max-width:767px) calc(100vw - 44px), 600px',class:className,nativeWidth,detailWindow=false}=displayProps;
 const image=src||stem+'-1200.webp',sources=srcset||(stem?[480,800,1200,1536].map(w=>`${stem}-${w}.webp ${w}w`).join(', '):undefined);

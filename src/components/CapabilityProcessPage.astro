@@ -1,7 +1,7 @@
 ---
 import type {RevisedCapability} from '../data/capabilityRedesign';
 import {inquiryInputs} from '../data/capabilityRebuild';
-import {orderConditions} from '../data/capabilityRedesign';
+import QuotePanel from './QuotePanel.astro';
 import CapabilityIntro from './CapabilityIntro.astro';
 import CapabilityEvidence from './CapabilityEvidence.astro';
 import CapabilityPartFigure from './CapabilityPartFigure.astro';
@@ -67,5 +67,7 @@ const axisHero={...operation,width:operationFrame.width,height:operationFrame.he
   <table class="rd-table rd-stacked axis-checks" id="capability-scope"><thead><tr><th scope="col">Feature</th><th scope="col">Specify on the drawing</th><th scope="col">Confirm before production</th></tr></thead><tbody>{checks.map(row=><tr><th scope="row">{row.feature}</th><td data-label="Drawing">{row.drawing}</td><td data-label="Before production">{row.inspection}</td></tr>)}</tbody></table>
   <div class="axis-quality-context"><CapabilityApplications slug={page.slug} textOverrides={{'Industrial fans & impellers':'Blade hubs and rotating forms need room for the cutter and fixtures. We match material and inspection to your drawing.'}}/></div>
  </section>
- <section class="axis-section axis-rfq" id="enquiry" data-core-section="quotation"><header><h2>{page.plan.rfqTitle}</h2></header><div class="axis-rfq-grid"><ul>{inquiryInputs[page.slug].map(input=><li>{input}</li>)}</ul><aside><p id="order-conditions">{orderConditions}</p><a class="rd-button" href={quoteHref}>Request a quote</a></aside></div></section>
+ <QuotePanel id="enquiry" title={page.plan.rfqTitle} href={quoteHref} core="quotation">
+  <ul>{inquiryInputs[page.slug].map(input=><li>{input}</li>)}</ul>
+ </QuotePanel>
 </div>

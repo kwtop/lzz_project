@@ -482,3 +482,16 @@ body.redesign-site[data-penta-sample] .ut-policy-image img{border-radius:var(--p
  body.redesign-site[data-penta-sample] .ut-policy-body h2{font-size:32px}
  body.redesign-site[data-penta-sample] .ut-policy-body p{font-size:16px;line-height:1.75}
 }
+/* A figure shares the opening paragraph. Later paragraphs and tables use
+   the full reading column instead of inheriting a second empty column. */
+body.redesign-site main#main .rs-guide-layout .rs-module--with-image:not(.rs-module--table) > .rs-module-body {
+ display:flow-root;
+ > :is(.rs-content-image,.rs-media-note){max-width:100%;margin:0 0 24px}
+ > .rs-prose {max-width:none;display:block;width:100%}
+ .rs-prose-content > :is(p,ol,ul) {max-width:720px}
+ .rs-prose-content > :is(table,dl,figure,h3,.rd-table,.rd-table-wrap) {clear:both}
+ .rs-prose-content :is(table,.rd-table) {width:100%}
+ @media(min-width:1000px){
+  > :is(.rs-content-image,.rs-media-note){float:right;width:42%;margin:0 0 26px 36px}
+ }
+}

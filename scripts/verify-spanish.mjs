@@ -57,6 +57,10 @@ async function verifyPair([en,es]) {
  const a = loadPage(read(en)), b = loadPage(read(es));
  verify(es,b('[data-english-resource-articles]').length===0,'English-only article listing in Spanish');
  a('[data-english-resource-articles]').remove();
+ b('main svg title').each((_, node) => {
+  const label = b(node).text().trim();
+  verify(es,Boolean(label) && label !== b('head > title').text().trim(),'technical diagram lost its own accessible name');
+ });
  stats.pairs++;
  stats.sections += a('main section').length;
  stats.images += a('main img').length;

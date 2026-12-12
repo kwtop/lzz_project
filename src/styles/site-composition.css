@@ -13,6 +13,21 @@ body.redesign-site[data-penta-sample] {
     --text-action: .9375rem;
   }
 }
+/* Use the public reading scale below the home photograph. Keep the
+   masthead and the approved home hero on their original type scale. */
+body.redesign-site[data-penta-sample] main#main > :not(.lp-home),
+body.redesign-site[data-penta-sample] .lp-home > :not(.lp-hero) {
+  --text-body: 1.125rem;
+  --text-reading: 1.1875rem;
+  --text-detail: 1rem;
+  --text-meta: 1rem;
+  --text-action: 1.0625rem;
+  @media (max-width: 767px) {
+    --text-body: 1.0625rem;
+    --text-reading: 1.125rem;
+    --text-action: 1rem;
+  }
+}
 body.redesign-site[data-penta-sample][data-page-template][data-visual-system]{--heading:'Inter Variable',Arial,sans-serif;--pn-radius-object:4px;--pn-radius-photo:3px;--pn-radius-section:4px;--pn-section-space:72px;--pn-paper:#fff;--pn-tint:#EEE9E2;--pn-forest:#AC4829;--ink:#242724;--muted:#656660;background:var(--pn-paper);font-size:var(--text-body);line-height:1.65}
 body.redesign-site[data-penta-sample][data-page-template][data-visual-system] main :is(h1,h2,h3,h4){font-family:var(--heading);font-weight:500;letter-spacing:-.025em;text-wrap:pretty}
 body.redesign-site[data-penta-sample][data-page-template][data-visual-system] main h1{font-size:48px;line-height:1.13;max-width:25ch}

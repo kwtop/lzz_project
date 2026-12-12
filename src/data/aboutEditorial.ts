@@ -5,7 +5,7 @@ import newsPhotos from './companyNewsMedia.json';
 const certificateAssets=catalog.companyAssets.filter(asset=>asset.source.includes('/certificate/'));
 export const recognitionDocuments=[
  {title:'Precision manufacturing teaching base',kind:'Teaching partnership',description:'This plaque marks Lizhizao as a practical teaching base of the Zhejiang Institute of Mechanical & Electrical Engineering.',date:'November 2023',scope:'Education collaboration',width:1127,height:815},
- {title:'High-tech enterprise certificate',kind:'Enterprise recognition',description:'Issued to Hangzhou Lizhizao Precision Machinery Co., Ltd., with seals from the Zhejiang science and technology, finance and tax authorities.',date:'Issued December 8, 2023 · printed validity: three years',scope:'High-tech enterprise recognition',width:650,height:456},
+ {title:'High-tech enterprise certificate (2023 archive)',kind:'Enterprise recognition',description:'Issued to Hangzhou Lizhizao Precision Machinery Co., Ltd., with seals from the Zhejiang science and technology, finance and tax authorities.',date:'Issued December 8, 2023 for three years. This copy is for historical reference. Contact us for current status.',scope:'High-tech enterprise recognition',width:650,height:456},
  {title:'Zhejiang science & technology SME',kind:'Provincial recognition',description:'Zhejiang’s provincial science and technology authority recognizes Lizhizao as a science and technology SME.',date:'No issue date shown on the document',scope:'Provincial enterprise recognition',width:549,height:776},
 ].map((document,i)=>({...document,image:certificateAssets[i].image,source:certificateAssets[i].source}));
 

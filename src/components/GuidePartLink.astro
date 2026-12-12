@@ -1,0 +1,28 @@
+---
+import {ArrowRight} from 'lucide-react';
+import {guidePath} from '../data/guidePaths';
+import {cataloguePreview} from '../data/cataloguePreviews';
+interface Props {slug:string}
+const [part] = guidePath(Astro.props.slug).links;
+const product = part.href.match(/^\/machined-parts\/gallery\/([^/]+)\/$/)?.[1];
+const image = product ? cataloguePreview(product) : null;
+---
+<a class="guide-part-link" href={part.href} aria-label={part.label}>
+ {image && 'src' in image && <img src={image.src} srcset={image.srcset} sizes="76px" width="76" height="58" alt={image.alt} decoding="async" loading="lazy"/>}
+ <span>{part.label}</span>
+ <ArrowRight size={18} aria-hidden="true"/>
+</a>
+<style is:global>
+ body.redesign-site main#main .rs-reading-content > .guide-part-link {
+  display:flex;align-items:center;width:fit-content;gap:14px;min-height:44px;
+  font:600 16px/1.35 var(--body);color:#923a1c;text-decoration:none;
+  margin:0 0 28px;max-width:100%
+ }
+ body.redesign-site main#main .guide-part-link img {width:76px;height:58px;background:#efefed;object-fit:contain;border-radius:7px;flex:none}
+ body.redesign-site main#main .guide-part-link svg {flex:none}
+ body.redesign-site main#main .guide-part-link:hover span {text-decoration:underline;text-underline-offset:4px}
+ @media(max-width:767px) {
+  body.redesign-site main#main .rs-reading-content > .guide-part-link {margin-block:6px 24px;gap:10px}
+  body.redesign-site main#main .guide-part-link img {width:62px;height:50px}
+ }
+</style>

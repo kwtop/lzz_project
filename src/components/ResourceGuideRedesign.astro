@@ -1,4 +1,7 @@
 ---
+import FactoryReply from './FactoryReply.astro';
+import GuidePartLink from './GuidePartLink.astro';
+import GuideWorkshopLinks from './GuideWorkshopLinks.astro';
 import Layout from '../layouts/Layout.astro';
 import ReadingIndex from './ReadingIndex.astro';
 import {siteImage} from '../data/siteImages';
@@ -48,8 +51,10 @@ const coverCaption=articleCoverCaptions[article.slug];
   <div class="rs-reading-layout">
   <ReadingIndex><nav class="rs-reading-nav" aria-label="Guide sections"><p>In this guide</p><ol class="pn-link-index pn-link-index--sections">{orderedModules.map((item,index)=><><li><a href={'#'+item.section.id}>{rfq?rfqNav[item.section.id]:plan.sectionLabels?.[item.section.id]||item.section.title}</a></li>{hasTeachingExample&&index===0&&<li><a href="#teaching-example">Drawing to inspection example</a></li>}</>)}{alloyExample&&<li><a href="#teaching-example">Worked drawing example</a></li>}</ol></nav></ReadingIndex>
   <div class="rs-reading-content">
+    <GuidePartLink slug={article.slug}/>
   <div class="rs-guide-body" id={rfq?'rfq-detail-fields':undefined}>{orderedModules.map((item,index)=><><ResourceApprovedModule item={item} core={plan.polished} slug={article.slug} rfqTools={rfq&&item.kind==='brief'}/>{hasTeachingExample&&index===0&&<TeachingMountExample/>}</>)}{alloyExample&&<section class="rs-module" id="teaching-example" data-resource-module><h2>Put the material choice on the drawing</h2><p>The {teachingExample.id} teaching plate uses {teachingExample.material} as its example material. Its bore, hole spacing and thickness link drawing callouts to an example inspection sheet. It is a teaching example, not a load-checked material choice or a production record.</p><p><a href="/resources/technical-guides/critical-features-cnc-drawing/#teaching-example">See the annotated drawing, feature checks and inspection results</a>, including the thickness reading that puts the part on hold. The SVG drawing and CSV sheet come with the full example.</p></section>}</div>
-  <section class="rs-next" id="article-examples-title" data-core-section={rfq||plan.polished?'Enquiry and next reading':undefined}>{['prototype-vs-small-batch-cnc','custom-cnc-parts-shipping-checklist'].includes(article.slug)&&<span class="rs-anchor" id="section-5"/>}<div class="rs-next-intro" id="prepare-email"><span class="rs-anchor" id="manual-rfq-title"/><h2>{plan.closing}</h2><p>{plan.nextText||'Share the drawing revision and the requirements you would like us to quote.'}</p><a class="rd-button" href={quoteHref}>Request a quote</a></div><nav class="rs-related" aria-label="Related practical guides">{related.map(guide=><a href={guide.href}>{guide.title}</a>)}</nav></section>
+  <GuideWorkshopLinks slug={article.slug}/>
+  <section class="rs-next" id="article-examples-title" data-core-section={rfq||plan.polished?'Enquiry and next reading':undefined}>{['prototype-vs-small-batch-cnc','custom-cnc-parts-shipping-checklist'].includes(article.slug)&&<span class="rs-anchor" id="section-5"/>}<div class="rs-next-intro" id="prepare-email"><span class="rs-anchor" id="manual-rfq-title"/><h2>{plan.closing}</h2>{plan.nextText&&<p>{plan.nextText}</p>}<a class="rd-button" href={quoteHref}>Request a quote</a><FactoryReply/></div><nav class="rs-related" aria-label="Related practical guides">{related.map(guide=><a href={guide.href}>{guide.title}</a>)}</nav></section>
   </div></div>
  </article>
 </Layout>

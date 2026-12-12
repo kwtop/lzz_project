@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import {teachingMountExample,teachingDownloads,featureSample,featureRequirement,featurePasses} from '../data/teachingMountExample';
 import ImmersiveInnerHero from './ImmersiveInnerHero.astro';
 import {photo} from '../data/evidence';
 import {photoFrame} from '../lib/photoFrame';
@@ -9,7 +10,7 @@ import CapabilityEvidence from './CapabilityEvidence.astro';
 import CapabilityConcept from './CapabilityConcept.astro';
 import ReadMore from './ReadMore.astro';
 import {factoryQuote,workshopMachines,inspectionStages,measurementMethods,orderRecords,qualificationFields,qualificationHref,reportHref} from '../data/factoryEditorial';
-import {orderConditions} from '../data/capabilityRedesign';
+import QuotePanel from './QuotePanel.astro';
 import '../styles/capability-redesign.css';
 import '../styles/factory-redesign.css';
 const quoteHref=factoryQuote('overview');
@@ -29,12 +30,12 @@ const inputs=['STEP model and 2D drawing: part number, units, revision and which
   <nav class="fx-local-nav pn-link-index pn-link-index--sections" aria-label="Explore factory and quality"><a href="#equipment">Equipment & capacity</a><a href="#workshop">Workshop photos</a><a href="#quality">Inspection</a><a href="#documents">Reports & ISO</a><a href="#delivery">Delivery</a></nav>
  </section>
  <section class="rd-section fx-equipment" data-core-section="Equipment capacity and workshop records" id="equipment">{anchorAliases('equipment').map(id=><span class="fx-anchor" id={id}/>)}
-  <header><h2>Equipment & machining capacity</h2><p>Capacity for prototypes and small runs, from multi-face milling to turned parts.</p></header>
+  <header><h2>Equipment & machining capacity</h2></header>
   <div class="fx-capacity-layout">
    <table class="fx-capacity-table" aria-label="LZZ facility, equipment and machining capacity"><thead><tr><th scope="col">Facility / capability</th><th scope="col">Capacity & scope</th></tr></thead><tbody>{factoryCapabilityRows.map(row=><tr><th scope="row">{row.label}</th><td><strong>{row.value}</strong><span>{row.detail}</span></td></tr>)}</tbody></table>
-   <aside class="fx-workshop-view"><CapabilityEvidence id="workshop-operators-2025" originalOnly sizes="(max-width:767px) calc(100vw - 40px), 480px"/><h3>Manufacturing in Hangzhou since 2017</h3><p>Our engineering team has more than 15 years of CNC machining experience.</p><p id="production-capacity">We check capacity against your parts, quantities and delivery date.</p></aside>
+   <aside class="fx-workshop-view"><CapabilityEvidence id="workshop-operators-2025" originalOnly sizes="(max-width:767px) calc(100vw - 40px), 480px"/><h3>Manufacturing in Hangzhou since 2017</h3><p>Our engineering team has more than 15 years of CNC machining experience.</p><p id="production-capacity">We review your drawings and quantities against our production schedule before confirming a delivery date.</p></aside>
   </div>
-  <div class="fx-workshop-records" id="workshop">{anchorAliases('workshop').map(id=><span class="fx-anchor" id={id}/>)}<header><h3>Machines, machining and parts</h3></header><div class="fx-proof-grid">{factoryWorkshopRecords.map(record=><article><CapabilityEvidence id={record.photo} originalOnly sizes="(max-width:767px) calc(100vw - 40px), 360px"/><h3>{record.title}</h3><p>{record.text}</p><a class="rd-link" href={record.href}>{record.link}</a></article>)}</div></div>
+  <div class="fx-workshop-records" id="workshop">{anchorAliases('workshop').map(id=><span class="fx-anchor" id={id}/>)}<header><h3>Machines, machining and parts</h3></header><div class="fx-proof-grid">{factoryWorkshopRecords.map(record=><article><CapabilityEvidence id={record.photo} originalOnly sizes="(max-width:767px) calc(100vw - 40px), 360px"/><h3><a href={record.href}>{record.title}</a></h3></article>)}</div></div>
   <details class="fx-route-details"><summary>Machining routes, setup and part fit</summary><div class="fx-route-detail-body"><p id="equipment-fit-intro">We plan cutter access and clamping to keep related features aligned.</p>
   <table class="fx-fit-table" aria-describedby="equipment-fit-intro">
    <thead><tr><th scope="col">Machining route</th><th scope="col">Common parts</th><th scope="col">Geometry and workholding</th><th scope="col">Related examples</th></tr></thead>
@@ -44,16 +45,50 @@ const inputs=['STEP model and 2D drawing: part number, units, revision and which
   <aside class="fx-fit-inputs" id="equipment-review"><h3>Will the part and stock fit?</h3><div><p>Send part and stock sizes, material, weight, clamping limits and protected surfaces so we can check machine travel, load and cutter clearance.</p><a class="rd-button" href={fitQuoteHref}>Ask about equipment fit</a></div></aside>
   </div></details>
  </section>
- <section class="rd-section fx-quality" data-core-section="Inspection stages and methods" id="quality">{anchorAliases('quality').map(id=><span class="fx-anchor" id={id}/>)}<header><h2>Inspection from drawing to finished parts</h2><p>Before machining, we confirm how to measure your critical features and which records you’ll get.</p></header><div class="fx-inspection-review"><div>{anchorAliases('inspection-process').map(id=><span class="fx-anchor" id={id}/>)}<ol class="fx-inspection-stages" id="inspection-process">{inspectionStages.map(stage=><li><div><h3>{stage.title}</h3><p>{stage.text} {stage.agreement}</p></div></li>)}</ol><p class="cx-callout">We check incoming grade, condition, supplied blanks and material records. Your quote lists extra checks.</p><a class="rd-link" href="/resources/technical-guides/critical-features-cnc-drawing/">Mark critical features on the drawing</a>
- </div></div><div class="fx-subsection" id="inspection-equipment">{anchorAliases('inspection-equipment').map(id=><span class="fx-anchor" id={id}/>)}<header><h3>A measurement method for each feature</h3></header><div class="fx-method-layout"><div><ReadMore preview={measurementMethods.map(([feature])=>feature)}><dl class="fx-method-list" id="measurement-methods">{measurementMethods.map(([feature,method,agreement])=><div><dt>{feature}</dt><dd><strong>{method}</strong><p>{agreement}</p></dd></div>)}</dl><p class="cx-callout">Ask us for instrument ranges and current calibration records. Your quote lists any special test methods and records.</p></ReadMore></div><CapabilityEvidence id="cmm-room" showCaption caption="Coordinate measuring machine" class="fx-cmm" sizes="(max-width:767px) calc(100vw - 40px), 340px"/></div></div></section>
- <section class="rd-section" id="documents" data-core-section="Order records and supplier qualification">{anchorAliases('documents').map(id=><span class="fx-anchor" id={id}/>)}<header class="fx-records-heading"><h2>Inspection records and supplier documents</h2><p>Your quote lists the records we provide, each traced to the drawing revision and part or batch.</p></header><div class="fx-document-layout"><div id="inspection-records">{anchorAliases('inspection-records').map(id=><span class="fx-anchor" id={id}/>)}<h3>Records for your parts</h3><ReadMore preview={orderRecords.map(([record])=>record)}><dl class="fx-record-list" id="order-documentation">{orderRecords.map(([record,content,reference])=><div><dt>{record}</dt><dd>{content} {reference}</dd></div>)}</dl></ReadMore><div class="fx-document-actions"><a class="rd-link" href={reportHref}>Ask about a sample inspection report</a><a class="rd-link" href="/downloads/order-acceptance-checklist.txt" download>Download acceptance checklist</a></div></div><aside class="fx-qualification-panel" id="quality-management">{anchorAliases('quality-management').map(id=><span class="fx-anchor" id={id}/>)}<h3>Supplier qualification</h3><p>LZZ is ISO 9001 certified. Request the current certificate and any capacity, equipment or inspection records you need.</p><dl class="fx-qualification-fields">{qualificationFields.map(([title,text])=><div><dt>{title}</dt><dd>{text}</dd></div>)}</dl><a class="rd-link" href={qualificationHref}>Request the ISO certificate</a><div class="fx-document-actions"><a class="rd-link" href="/about/company-profile/#documents">Company recognition documents</a></div></aside></div></section>
+ <section class="rd-section fx-quality" data-core-section="Inspection stages and methods" id="quality">{anchorAliases('quality').map(id=><span class="fx-anchor" id={id}/>)}<header><h2>Inspection from drawing to finished parts</h2></header><div class="fx-inspection-review"><div>{anchorAliases('inspection-process').map(id=><span class="fx-anchor" id={id}/>)}<ol class="fx-inspection-stages" id="inspection-process">{inspectionStages.map(stage=><li><div><h3>{stage.title}</h3><p>{stage.text} {stage.agreement}</p></div></li>)}</ol><p class="cx-callout">We check incoming grade, condition, supplied blanks and material records. Your quote lists extra checks.</p><a class="rd-link" href="/resources/technical-guides/critical-features-cnc-drawing/">Mark critical features on the drawing</a>
+ </div></div><div class="fx-subsection" id="inspection-equipment">{anchorAliases('inspection-equipment').map(id=><span class="fx-anchor" id={id}/>)}<header><h3>A measurement method for each feature</h3></header><div class="fx-method-layout"><div><dl class="fx-method-list" id="measurement-methods">{measurementMethods.map(([feature,method,agreement])=><div><dt>{feature}</dt><dd><strong>{method}</strong><p>{agreement}</p></dd></div>)}</dl><p class="cx-callout">Ask us for instrument ranges and current calibration records. Your quote lists any special test methods and records.</p>
+ <a class="rd-link" href="#documents">View example readings and required records</a></div><CapabilityEvidence originalOnly id="cmm-room" showCaption caption="Coordinate measuring machine" class="fx-cmm" sizes="(max-width:767px) calc(100vw - 40px), 340px"/></div></div></section>
+ <section class="rd-section" id="documents" data-core-section="Order records and supplier qualification">{anchorAliases('documents').map(id=><span class="fx-anchor" id={id}/>)}<header class="fx-records-heading"><h2>Inspection records and supplier documents</h2></header><div class="fx-document-layout"><div id="inspection-records">{anchorAliases('inspection-records').map(id=><span class="fx-anchor" id={id}/>)}<div class="fx-document-list" id="order-documentation" aria-label="Records for your parts">{orderRecords.map(([record,content,reference],i)=><details open={i===0}>
+    <summary>{record}</summary><p>{content} {reference}</p>
+    {i===0&&<div class="fx-inspection-sample">
+     <h4>Sample inspection sheet</h4>
+     <p>Teaching example only. These readings illustrate the format and do not come from a customer order.</p>
+     <table>
+      <caption>{teachingMountExample.id} · {teachingMountExample.material} · mm</caption>
+      <thead><tr><th scope="col">Dimension</th><th scope="col">Drawing</th><th scope="col">Reading</th></tr></thead>
+      <tbody>{teachingMountExample.features.map(row=><tr>
+       <th scope="row">{row.name}</th>
+       <td>{featureRequirement(row).replace(' mm','')}</td>
+       <td>{featureSample(row)}{!featurePasses(row)&&<strong>Outside limits</strong>}</td>
+      </tr>)}</tbody>
+     </table>
+     <div class="fx-inspection-files">
+      <a href="/resources/technical-guides/critical-features-cnc-drawing/#teaching-example">View drawing and limits</a>
+      <a href={teachingDownloads.report} download>Download example CSV (English)</a>
+     </div>
+    </div>}
+   </details>)}</div><div class="fx-document-actions"><a class="rd-link" href={reportHref}>Ask about a sample inspection report</a><a class="rd-link" href="/downloads/order-acceptance-checklist.txt" download>Download acceptance checklist</a></div></div><aside class="fx-qualification-panel" id="quality-management">{anchorAliases('quality-management').map(id=><span class="fx-anchor" id={id}/>)}<h3>ISO 9001 certification</h3><p>The certification body’s verification link lets you check who issued the certificate, its number, validity dates, site and scope.</p><a class="rd-link" href={qualificationHref}>Request the ISO certificate</a><dl class="fx-qualification-fields">{qualificationFields.map(([title,text])=><div><dt>{title}</dt><dd>{text}</dd></div>)}</dl><div class="fx-document-actions"><a class="rd-link" href="/downloads/lzz-supplier-profile.pdf" download>Download supplier profile (PDF)</a><a class="rd-link" href="/about/company-profile/#documents">Company recognition documents</a></div></aside></div></section>
  <section class="rd-section fx-handover" data-core-section="Packing and handover" id="delivery">{anchorAliases('delivery').map(id=><span class="fx-anchor" id={id}/>)}<header><h2>Packing and handover</h2><p>We protect mating faces in transit and label each pack to match the order.</p></header><div class="fx-delivery-layout"><div id="workflow">{anchorAliases('workflow').map(id=><span class="fx-anchor" id={id}/>)}<ReadMore><ul id="order-deliverables"><li>We protect sealing faces, threads, cosmetic surfaces and fragile features.</li><li>Each pack shows part number, drawing revision and quantity.</li><li>Dimensional, material and finishing records as ordered.</li><li>Your quote sets shipping documents, destination and who handles delivery.</li></ul><p class="fx-packing-request">We confirm packing, and any check you want, before shipment.</p></ReadMore><div class="fx-document-actions"><a class="rd-link" href="/resources/ordering/">Drawing, approval and delivery guide</a><a class="rd-link" href="/resources/ordering/custom-cnc-parts-shipping-checklist/">Packing and shipping checklist</a></div></div><aside class="fx-packing-pending"><CapabilityConcept art={{stem:"/media/site-polish-20261016/packing-concept",width:1536,height:1024,alt:"Generic machined forms separated in protective foam inside a carton",caption:"Packing illustration: parts separated in protective foam."}}/></aside></div>
- </section><section class="rd-section cx-inquiry" data-core-section="Drawing inputs and quotation" id="prepare-rfq">{anchorAliases('prepare-rfq').map(id=><span class="fx-anchor" id={id}/>)}<header><h2>Ask about your part</h2><p>Start with your name, destination country and contact details. A drawing or message is optional.</p></header><div class="fx-inquiry-requirements"><h3>Useful details when you have them</h3><ul class="cx-rfq-inputs">{inputs.map(input=><li>{input}</li>)}</ul></div><div class="cx-inquiry-action"><a class="rd-button" href={quoteHref}>Send an inquiry</a><p class="rd-note">First reply within 12 hours. A full quote may need a drawing or process review.</p><a class="rd-link" href="/about/how-we-work/">How we handle your project</a></div><p class="cx-order-note" id="order-conditions">{orderConditions}</p></section>
+ </section>
+ <QuotePanel id="prepare-rfq" title="Ask about your part" href={quoteHref} core="Drawing inputs and quotation">
+  <div slot="links">
+   {anchorAliases('prepare-rfq').map(id=><span class="fx-anchor" id={id}/>)}
+   <a class="quote-panel-link" href="/about/how-we-work/">How we handle your project</a>
+  </div>
+  <p>Start with your name, destination country and contact details. A drawing or message is optional.</p>
+  <ul>{inputs.map(input=><li>{input}</li>)}</ul>
+ </QuotePanel>
 </article>
 </Layout>
 <script>
  const aliases:Record<string,string>={'workshop-title':'workshop','equipment-title':'equipment','quality-title':'quality','documents-title':'documents','delivery-title':'delivery','factory-overview-title':'factory-title','workshop-photographs':'workshop','inspection':'quality','inspection-title':'quality','methods-title':'inspection-equipment','inspection-process-title':'inspection-process','records-title':'inspection-records','qualification-title':'quality-management','workflow-title':'workflow','factory-questions':'delivery','questions-title':'delivery','factory-rfq-title':'prepare-rfq','prepare-email':'prepare-rfq','section-pages-title':'workshop','factory-explore-title':'workshop','factory-review-title':'workshop','factory-package-title':'documents'};
- function revealFactoryAnchor(){const key=location.hash.slice(1);const target=document.getElementById(aliases[key]||key);if(target){for(let parent=target.parentElement;parent;parent=parent.parentElement){if(parent instanceof HTMLDetailsElement)parent.open=true;}requestAnimationFrame(()=>target.scrollIntoView({block:'start'}));}}
+ function revealFactoryAnchor(){const key=location.hash.slice(1);const target=document.getElementById(aliases[key]||key);if(target){for(let parent=target.parentElement;parent;parent=parent.parentElement){if(parent instanceof HTMLDetailsElement)parent.open=true;}requestAnimationFrame(()=>{
+    target.scrollIntoView({block:'start',behavior:'instant'});
+    if(['inspection-equipment','quality-management','documents'].includes(target.id)){
+     const heading=target.querySelector<HTMLElement>('h2,h3');
+     if(heading){heading.tabIndex=-1;heading.focus({preventScroll:true});}
+    }
+   });}}
  window.addEventListener('hashchange',revealFactoryAnchor);if(location.hash)revealFactoryAnchor();
 </script>
 

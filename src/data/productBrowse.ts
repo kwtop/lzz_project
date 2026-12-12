@@ -22,8 +22,11 @@ export function partMaterialStatus(product:Part):{label:string;value:string} {
  return {label:'Material',value};
 }
 // Include explicitly recorded alternatives in discovery. The status travels with the result.
-const materialPatterns:Record<string,RegExp>={
+export const materialPatterns:Record<string,RegExp>={
  'Aluminum-CNC-Parts':/aluminum/i,
+ 'Titanium':/\btitanium\b/i,
+ 'Inconel':/\binconel\b/i,
+ 'Carbon-steel':/\bcarbon steel\b/i,
  'Stainless-Steel-CNC-Parts':/stainless/i,
  'Copper-Brass-CNC-Parts':/copper|brass/i,
  'Plastic-Machined-Parts':/plastic|polymer|composite|PEEK|PTFE|polyimide|nylon|acetal|HDPE|UHMW|acrylic|polycarbonate/i,

@@ -3,7 +3,7 @@
 type Story = {title:string;summary:string;hero?:string;heroAlt?:string;featureHeading:string;question:string;answer:string;diagram?:{stem:string;alt:string;caption:string};processContext:string};
 export const caseStories:Record<string,Story>={
   "turning-then-milling-cylindrical-parts": {
-    "title": "Turning Then Milling: Locating Off-Axis CNC Features",
+    "title": "Locating a cross-hole after CNC turning",
     "summary": "A turned bore and shoulder can locate later milled features. See how flats, slots and cross-holes relate to the axis, axial face and angular reference.",
     "hero": "/media/case-stories-20261014/turn-mill-form",
     "heroAlt": "Circular flange with a stepped central bore, mounting holes and milled perimeter cutouts",
@@ -18,7 +18,7 @@ export const caseStories:Record<string,Story>={
     "processContext": "The original workshop photograph shows a subsequent milling setup. It gives context for tool access and workholding; the sequence above describes what to review for a new drawing."
   },
   "five-axis-machining-multi-face-parts": {
-    "title": "Five-Axis Machining for Multi-Face CNC Parts",
+    "title": "Reaching several faces in one five-axis machining setup",
     "summary": "When do holes and contours on several faces need five-axis access? See how common datums, cutter clearance and workholding influence the route for a new part.",
     "hero": "/media/case-stories-20261014/multi-face-form",
     "heroAlt": "Multi-face machined block with top holes and curved side openings",
@@ -28,7 +28,7 @@ export const caseStories:Record<string,Story>={
     "processContext": "The workshop image shows access around a rotary assembly. It does not establish whether every feature used simultaneous five-axis motion."
   },
   "two-stage-cnc-milling": {
-    "title": "Two CNC Milling Setups: Datum Transfer and Inspection",
+    "title": "How we keep a part aligned between two CNC milling setups",
     "summary": "When a part needs repositioning, the next setup must retain its feature relationships. Explore locating surfaces, clamp access and inspection across two operations.",
     "hero": "/media/case-stories-20261014/two-setup-form",
     "heroAlt": "Compact machined block with a top recess and features on a perpendicular face",
@@ -43,7 +43,7 @@ export const caseStories:Record<string,Story>={
     "processContext": "For a similar part, mark the functional datums, critical relationships and any surfaces that must not be clamped. We review locating surfaces and tool access for the proposed machining sequence."
   },
   "milling-a-pocketed-enclosure-form": {
-    "title": "Milling a Pocketed Enclosure: Depth, Walls and Fit",
+    "title": "Milling a deep enclosure without weakening the walls",
     "summary": "How do pocket depth, corner radii and remaining walls affect enclosure machining? Relate cutter access and support to the lid, bore and mounting interfaces.",
     "hero": "/media/case-stories-20261014/pocket-form",
     "heroAlt": "Square component with a stepped circular pocket, central bore and corner mounting holes",
@@ -53,7 +53,7 @@ export const caseStories:Record<string,Story>={
     "processContext": "The original photograph shows the component under the spindle. Use it to understand the machining context; the wall thickness, pocket depth and exact material come from the new drawing."
   },
   "milling-prismatic-components": {
-    "title": "CNC Milling Prismatic Parts: Faces, Bores and Pockets",
+    "title": "How we locate bores and pockets on a prismatic part",
     "summary": "Choose functional datums for a block-shaped CNC part. Connect bores, pockets and mounting faces across machining setups and final inspection.",
     "hero": "/media/case-stories-20261014/prismatic-form",
     "heroAlt": "Elongated prismatic component with a row of bores and a recessed end pocket",
@@ -63,7 +63,7 @@ export const caseStories:Record<string,Story>={
     "processContext": "The workshop photograph records the part held for milling. The separate batch photograph helps identify the form; sampling and dimensional consistency require order-specific measurement records."
   },
   "29-inch-display-housing-cnc-machining": {
-    "title": "29-Inch Display Housing: CNC Support and Flatness",
+    "title": "How we support a 29-inch display housing for a flatness check",
     "summary": "A display housing’s broad faces need support during cutting and measurement. Explore mounting datums, clamp contact and final flatness requirements.",
     "featureHeading": "Support matters across the whole panel",
     "question": "Does a 29-inch display designation define the enclosure machining size?",

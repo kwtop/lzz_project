@@ -1,4 +1,6 @@
 ---
+import GuideFinder from './GuideFinder.astro';
+import {guidePath} from '../data/guidePaths';
 import Layout from '../layouts/Layout.astro';
 import PentaVisual from './PentaVisual.astro';
 import ImmersiveInnerHero from './ImmersiveInnerHero.astro';
@@ -32,36 +34,64 @@ const schema={'@context':'https://schema.org','@type':'ItemList',name:metadata.t
    {href:'#rfq-guides',label:'RFQ & ordering',primary:true},{href:'#engineering-guides',label:'Technical guides'},{href:'/resources/faq/',label:'FAQ'},
   ]:kind==='ordering'?[
    {href:'#ordering-worksheets',label:'Download worksheets',primary:true},{href:'/resources/',label:'All resources'},
-  ]:[{href:'#technical-guides',label:'Explore the guides',primary:true},{href:'/resources/',label:'All resources'}]}/>
-  {kind==='hub'&&<nav class="rh-topics" aria-label="Resource categories" data-resource-module data-core-section="Three resource categories">{groups.map(group=><section class="rh-topic" id={group.key==='ordering'?'rfq-guides':group.key==='machining'?'engineering-guides':'before-rfq-title'}>{group.key!=='faq'&&<a class="rh-topic-image" href={group.href} aria-label={group.title}><PentaVisual image={categoryCovers[group.key as keyof typeof categoryCovers]} class="rh-topic-cover"/></a>}<div class="rh-topic-body"><h2><a href={group.href}>{group.title}</a></h2>{group.key==='faq'?<p>{group.description}</p>:<ul>{(group.key==='machining'?featuredTechnical:resourceLibrary.filter(guide=>guide.group===group.key)).map(guide=><li><a href={guide.href}>{guide.title}</a></li>)}{group.key==='machining'&&<li><a href={group.href}>Browse all {technical.length} technical guides</a></li>}</ul>}</div></section>)}</nav>}
-  {kind==='hub'&&<section class="rh-start rh-start-tools" data-core-section="Prepare a first inquiry"><div><h2>What to include in a quote request</h2><p>Put the drawing revision, material, finish, quantity and delivery needs in one message.</p><a class="rd-link" href="/resources/ordering/rfq-checklist/">Open the RFQ checklist</a></div><div><h3>Blank purchasing worksheets</h3><nav class="rh-start-downloads" aria-label="Blank purchasing worksheets"><a href="/downloads/cnc-rfq-brief.txt" download>Inquiry brief (.txt)</a><a href="/downloads/order-acceptance-checklist.txt" download>Acceptance worksheet (.txt)</a></nav></div></section>}
+  ]:[{href:'#guide-search',label:'Explore the guides',primary:true},{href:'/resources/',label:'All resources'}]}/>
+  {kind!=='hub'&&<div id="guide-search">
+   <GuideFinder/>
+   <label class="view-detail-toggle"><input type="checkbox"/>Show summaries</label>
+  </div>}
+  {kind==='hub'&&<nav class="rh-topics" aria-label="Resource categories" data-resource-module data-core-section="Three resource categories">{groups.map(group=><section class="rh-topic" id={group.key==='ordering'?'rfq-guides':group.key==='machining'?'engineering-guides':'before-rfq-title'}>{group.key!=='faq'&&<a class="rh-topic-image" href={group.href} aria-label={group.title}><PentaVisual image={categoryCovers[group.key as keyof typeof categoryCovers]} class="rh-topic-cover"/></a>}<div class="rh-topic-body"><h2><a href={group.href}>{group.title}</a></h2>{group.key==='faq'?<p>{group.description}</p>:<ul>{(group.key==='machining'?featuredTechnical:resourceLibrary.filter(guide=>guide.group===group.key)).map(guide=><li><a href={guide.href}>{guide.title}</a></li>)}{group.key==='machining'&&<li><a href={group.href}>Browse all technical guides</a></li>}</ul>}</div></section>)}</nav>}
+  {kind==='hub'&&<section class="rh-start rh-start-tools" data-core-section="Prepare a first inquiry"><div><h2>What to include in a quote request</h2><a class="rd-link" href="/resources/ordering/rfq-checklist/">Open the RFQ checklist</a></div><div><h3>Blank purchasing worksheets</h3><nav class="rh-start-downloads" aria-label="Blank purchasing worksheets"><a href="/downloads/cnc-rfq-brief.txt" download>Inquiry brief (.txt)</a><a href="/downloads/order-acceptance-checklist.txt" download>Acceptance worksheet (.txt)</a></nav></div></section>}
   {kind==='ordering'&&<>
-   <div class="rh-ordering" aria-label="Ordering guides" data-core-section="Cost and ordering decisions">{orderingStages.map(stage=><section class="rh-stage rh-stage--direct" id={stage.id} aria-label={stage.title}><span class="rh-anchor" id={stage.id+'-title'}/><ul class="rh-guide-list">{stage.slugs.map(slug=>{const guide=libraryGuide(slug);return <li class="pi-guide-entry"><a href={guide.href} aria-label={guide.title}><PentaVisual image={resourceCovers[slug]}/></a><div><h2><a href={guide.href}>{guide.title}</a></h2><p>{guide.summary}</p></div></li>;})}</ul></section>)}</div>
+   <div class="rh-ordering" aria-label="Ordering guides" data-core-section="Cost and ordering decisions">{orderingStages.map(stage=><section class="rh-stage rh-stage--direct" id={stage.id} aria-label={stage.title}><span class="rh-anchor" id={stage.id+'-title'}/><ul class="rh-guide-list">{stage.slugs.map(slug=>{const guide=libraryGuide(slug);return <li class="pi-guide-entry" data-guide-topics={guidePath(guide.slug).topics.join(" ")}><a href={guide.href} aria-label={guide.title}><PentaVisual image={resourceCovers[slug]}/></a><div><h2><a href={guide.href}>{guide.title}</a></h2><p>{guide.summary}</p></div></li>;})}</ul></section>)}</div>
    <section class="rh-worksheets" id="ordering-worksheets" aria-labelledby="worksheets-title" data-resource-module data-core-section="Blank purchasing worksheets"><div><h2 id="worksheets-title">Blank ordering worksheets</h2></div><nav aria-label="Download blank ordering worksheets"><a href="/downloads/cnc-rfq-brief.txt" download>Inquiry brief (.txt)</a><a href="/downloads/order-acceptance-checklist.txt" download>Acceptance worksheet (.txt)</a></nav></section>
    <p class="rh-reference-line">Drawing approval, payment, samples and after-sales: see <a href="/about/how-we-work/">How we work</a>.</p>
   </>}
   {kind==='machining'&&<>
-   <section class="rh-technical" id="technical-guides" aria-label="Technical guides" data-resource-module data-core-section="Material, drawing and process decisions"><header><h2>Design foundations</h2></header><ul class="rh-guide-list">{foundations.map(guide=><li class="pi-guide-card"><a href={guide.href} aria-label={guide.title}><PentaVisual image={resourceCovers[guide.slug]}/></a><div><h3><a href={guide.href}>{guide.title}</a></h3><p>{guide.summary}</p></div></li>)}</ul></section>
-   <section class="rh-technical rh-product-guides" id="product-guides" aria-label="Product technical guides" data-resource-module data-core-section="Design and inspection by part form"><header><h2>Guides for your part</h2></header><ul class="rh-guide-list">{partGuides.map(guide=><li class="pi-guide-card"><a href={guide.href} aria-label={guide.title}><PentaVisual image={resourceCovers[guide.slug]}/></a><div><h3><a href={guide.href}>{guide.title}</a></h3><p>{guide.summary}</p></div></li>)}</ul></section>
-   <nav class="rh-reference-line rh-technical-next" aria-label="Apply the technical guidance"><a href="/machined-parts/machining-examples/">See real parts and setups</a><a href={resourceGroups[0].href}>RFQ &amp; ordering guides</a></nav>
+   <section class="rh-technical" id="technical-guides" aria-label="Technical guides" data-resource-module data-core-section="Material, drawing and process decisions"><header><h2>Design foundations</h2></header><ul class="rh-guide-list">{foundations.map(guide=><li class="pi-guide-card" data-guide-topics={guidePath(guide.slug).topics.join(" ")}><a href={guide.href} aria-label={guide.title}><PentaVisual image={resourceCovers[guide.slug]}/></a><div><h3><a href={guide.href}>{guide.title}</a></h3><p>{guide.summary}</p></div></li>)}</ul></section>
+   <section class="rh-technical rh-product-guides" id="product-guides" aria-label="Product technical guides" data-resource-module data-core-section="Design and inspection by part form"><header><h2>Guides for your part</h2></header><ul class="rh-guide-list">{partGuides.map(guide=><li class="pi-guide-card" data-guide-topics={guidePath(guide.slug).topics.join(" ")}><a href={guide.href} aria-label={guide.title}><PentaVisual image={resourceCovers[guide.slug]}/></a><div><h3><a href={guide.href}>{guide.title}</a></h3><p>{guide.summary}</p></div></li>)}</ul></section>
+
   </>}
   {publications.length>0&&<section class="rh-technical published-resource-list" id="published-articles" aria-labelledby="published-articles-title" data-english-resource-articles>
-   <header><h2 id="published-articles-title">{kind==='hub'?'Latest articles':kind==='ordering'?'Ordering articles':'Technical articles'}</h2></header>
-   <ul>
-    {publications.map(({href,frontmatter})=><li>
+   <header>
+    <h2 id="published-articles-title">{kind==='hub'?'Latest articles':kind==='ordering'?'Ordering articles':'Technical articles'}</h2>
+    {kind==='hub'&&<label class="view-detail-toggle"><input type="checkbox" aria-controls="published-list"/>Show summaries</label>}
+   </header>
+   <ul id="published-list">
+    {publications.map(({href,frontmatter})=><li data-guide-topics={guidePath(frontmatter.slug).topics.join(' ')}>
      <h3><a href={href}>{frontmatter.title}</a></h3>
      <p>{frontmatter.description}</p>
     </li>)}
    </ul>
   </section>}
+  {kind==='machining'&&<nav class="rh-reference-line rh-technical-next" aria-label="Apply the technical guidance"><a href="/machined-parts/machining-examples/">See real parts and setups</a><a href={resourceGroups[0].href}>RFQ &amp; ordering guides</a></nav>}
   <section class="rh-closing" id="prepare-email" aria-labelledby="resource-next-title" data-resource-module data-core-section="Start a part inquiry"><div><h2 id="resource-next-title">Have a part to quote?</h2></div><a class="rd-button" href={'/quote/?'+new URLSearchParams({source:Astro.url.pathname}).toString()}>Request a quote</a></section>
  </article>
  <script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g,'\\u003c')}/>
 </Layout>
 <style>
- .published-resource-list ul {list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
- .published-resource-list li {padding:15px 0;border-top:1px solid var(--border)}
- .published-resource-list h3 {margin:0 0 .35rem;font-size:1.3rem}
- .published-resource-list p {margin:0;color:var(--muted);line-height:1.55}
- @media(max-width:767px){.published-resource-list ul{grid-template-columns:1fr}}
+ .published-resource-list header {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px 24px;margin-bottom:26px}
+ .published-resource-list header h2 {margin:0}
+ .published-resource-list ul {list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 48px}
+ .published-resource-list li {padding:22px 0;border-top:1px solid var(--border);margin:0}
+ .published-resource-list li h3 {margin:0;font-size:clamp(1.375rem,1.8vw,1.6875rem);line-height:1.2}
+ .published-resource-list h3 a {display:flex;gap:24px;justify-content:space-between;align-items:baseline;text-wrap:pretty}
+ .published-resource-list h3 a::after {content:'→' / '';flex:none;color:#963e24;font:400 1.375rem/1 var(--body)}
+ .published-resource-list p {margin:12px 0 0;max-width:58ch;color:#454c47;line-height:1.55;text-wrap:pretty}
+ #guide-search {position:relative;scroll-margin-top:120px}
+ #guide-search .view-detail-toggle {position:absolute;bottom:-10px;right:0}
+ #guide-search:has([data-guide-finder][hidden]) .view-detail-toggle {position:static}
+ .rh-page:has(#guide-search .view-detail-toggle input:not(:checked)) li[data-guide-topics] p,
+ .published-resource-list:has(.view-detail-toggle input:not(:checked)) li p {display:none}
+ .rh-page:has(#guide-search .view-detail-toggle input:not(:checked)) li[data-guide-topics] :is(h2,h3) {margin-bottom:0}
+ .rh-page:has(#guide-search .view-detail-toggle input:not(:checked)) .rh-product-guides li {align-items:center}
+ @media(max-width:600px){
+  #guide-search .view-detail-toggle {position:static;display:flex;justify-content:flex-end;margin-top:-10px}
+ }
+
+ @media(max-width:767px){
+  .published-resource-list header {margin-bottom:14px}
+  .published-resource-list ul {grid-template-columns:1fr}
+  .published-resource-list li {padding:18px 0}
+  .published-resource-list h3 a {gap:16px}
+ }
 </style>

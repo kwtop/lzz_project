@@ -106,7 +106,11 @@ function localizeGallery($, plain, href, component, renderGallery) {
   const search = field(card,'search');
   card.search[1] = [field(card,'title'),field(card,'feature'),field(card,'alt'),card.material?.[1]?.value?.[1],plain(search),search].filter(Boolean).join(' ');
  }
- for (const gallery of props.referenceGalleries[1].map(record)) ['title','alt','feature','search'].forEach(key => localizeString(gallery,key));
+ for (const gallery of props.referenceGalleries[1].map(record)) {
+  const keywords=field(gallery,'search');
+  ['title','alt','feature','search'].forEach(key=>localizeString(gallery,key));
+  gallery.search[1]+=' '+keywords;
+ }
  for (const form of props.forms[1].map(record)) localizeString(form,'label');
  for (const facet of props.facets[1].map(record)) {
   localizeString(facet,'label');
@@ -174,7 +178,7 @@ function translatePage(enDoc, esDoc, en, routeMap, translate, options) {
   }));
   if (typesWithDate.has(data['@type'])) data.dateModified = options.date;
   if (data['@type'] === 'WebPage') {
-   data.name = esDoc('title').text().replace(/ \| LZZ Precision$/, '');
+   data.name = esDoc('head > title').text().replace(/ \| LZZ Precision$/, '');
    data.description = esDoc('meta[name=description]').attr('content');
   }
   return data;
@@ -196,6 +200,7 @@ function translatePage(enDoc, esDoc, en, routeMap, translate, options) {
   if (el.closest('[translate="no"],[lang="en"],[data-locale-ready]').length) return;
   for (const attr of translateAttributes) if (el.attr(attr)) el.attr(attr, plain(el.attr(attr)));
   if (el.is('a[href],area[href]')) el.attr('href', href(el.attr('href')));
+  if (el.is('form[action]')) el.attr('action', href(el.attr('action')));
   if (el.is('[data-analytics-target]')) el.attr('data-analytics-target', href(el.attr('data-analytics-target')));
   if (el.is('time[datetime]')) {
    const date = el.attr('datetime');
@@ -294,7 +299,8 @@ function translatePage(enDoc, esDoc, en, routeMap, translate, options) {
   const element = $(node);
   element.text(JSON.stringify(schema(JSON.parse(element.text()))).replaceAll('<','\\u003c'));
  });
- $('title').text(esDoc('title').text());
+ // Inline technical diagrams have their own localized SVG titles.
+ $('head > title').text(esDoc('head > title').text());
  for (const [selector, attr] of [
   ['link[rel=canonical]','href'],['meta[name=description]','content'],
   ['meta[property="og:title"]','content'],['meta[property="og:description"]','content'],['meta[property="og:url"]','content'],

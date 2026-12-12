@@ -1,4 +1,5 @@
 ---
+import FactoryReply from './FactoryReply.astro';
 import PartsCatalogueExplorer from './PartsCatalogueExplorerRedesigned';
 import ProductsFigure from './ProductsFigure.astro';
 import {partVisual,partDisplayTitle,partDisplayFeature} from '../data/productsEditorial';
@@ -14,8 +15,8 @@ import catalog from '../data/catalog.json';
 import additional from '../data/additionalMedia.generated.json';
 import {siteOrigin} from '../data/seo';
 import '../styles/products-20261015.css';
-const labels:Record<string,string>={'CNC-Milling-Service':'CNC milling','CNC-Turning-Service':'CNC turning','5-Axis-CNC-Machining':'5-axis machining','Casting-Machining':'Machining of castings','Aluminum-CNC-Parts':'Aluminum','Stainless-Steel-CNC-Parts':'Stainless steel','Copper-Brass-CNC-Parts':'Copper & brass','Plastic-Machined-Parts':'Engineering plastics','Prototype-Machining':'Prototype','Low-Volume-Production':'Small batch'};
-const facets=[{label:'Process',keys:['CNC-Milling-Service','CNC-Turning-Service','5-Axis-CNC-Machining','Casting-Machining']},{label:'Material',keys:['Aluminum-CNC-Parts','Stainless-Steel-CNC-Parts','Copper-Brass-CNC-Parts','Plastic-Machined-Parts']},{label:'Order type',keys:['Prototype-Machining','Low-Volume-Production']}].map(f=>({label:f.label,options:f.keys.map(key=>({key,label:labels[key]}))}));
+const labels:Record<string,string>={'CNC-Milling-Service':'CNC milling','CNC-Turning-Service':'CNC turning','5-Axis-CNC-Machining':'5-axis machining','Casting-Machining':'Machining of castings','Aluminum-CNC-Parts':'Aluminum','Stainless-Steel-CNC-Parts':'Stainless steel','Copper-Brass-CNC-Parts':'Copper & brass','Plastic-Machined-Parts':'Engineering plastics','Titanium':'Titanium','Inconel':'Inconel','Carbon-steel':'Carbon steel','Prototype-Machining':'Prototype','Low-Volume-Production':'Small batch'};
+const facets=[{label:'Process',keys:['CNC-Milling-Service','CNC-Turning-Service','5-Axis-CNC-Machining','Casting-Machining']},{label:'Material',keys:['Aluminum-CNC-Parts','Stainless-Steel-CNC-Parts','Copper-Brass-CNC-Parts','Plastic-Machined-Parts','Titanium','Inconel','Carbon-steel']},{label:'Order type',keys:['Prototype-Machining','Low-Volume-Production']}].map(f=>({label:f.label,options:f.keys.map(key=>({key,label:labels[key]}))}));
 const browseForms=[...partBrowseGroups,...[{key:'castings',label:'Machined castings',task:'casting'},{key:'assemblies',label:'Components & assemblies',task:'assembly'}].map(g=>({...g,slugs:catalog.products.filter(p=>partTask(sourceMedia[p.slug as keyof typeof sourceMedia].id)===g.task).map(p=>p.slug)}))];
 const cards=catalog.products.map(product=>{
  const summary=productSummary(product);
@@ -28,12 +29,12 @@ const cards=catalog.products.map(product=>{
   ...partVisual(product),...realProductDetails[sourceId],...cataloguePreview(product.slug),...material,
   feature:sourceId==='P08'?'':feature,
   search:[product.name,title,productTitle(product),feature,...productTags(product).map(tag=>tag.replaceAll('-',' ')),...Object.values(summary),...Object.values(productManufacturing(product))].join(' ').toLowerCase().replace(/\s+/g,' '),
-  filters:catalog.categories.filter(category=>matchesBrowseFilter(product,category.key)).map(category=>category.key),
+  filters:facets.flatMap(facet=>facet.options.map(item=>item.key)).filter(key=>matchesBrowseFilter(product,key)),
   forms:browseForms.filter(group=>group.slugs.includes(product.slug)).map(group=>group.key),
  };
 });
 const schema={'@context':'https://schema.org','@type':'ItemList',name:'Machined parts gallery',numberOfItems:cards.length,itemListElement:cards.map((p,i)=>({'@type':'ListItem',position:i+1,name:p.title,url:siteOrigin+'/machined-parts/gallery/'+p.slug+'/'}))};
-const referenceGalleries=[{slug:'covered-part-forms',title:'Covered wheels, rollers & shaped components',href:'#covered-part-forms',...additional.photos['covered-wheels'],feature:'Reference gallery · core, covering, hardness and bonding to define.',search:'covered coated rubber polyurethane wheels rollers shaped components cores covering hardness bonding shafts'},{slug:'gear-forms',title:'Conical & cylindrical gear forms',href:'#gear-forms',...additional.photos['gear-bevel-examples'],feature:'Reference gallery · tooth specification, mating form and inspection to define.',search:'gears gear conical cylindrical bevel tooth teeth bore hub mating components'}].map(p=>({...p,alt:p.title}));
+const referenceGalleries=[{slug:'covered-part-forms',title:'Covered wheels, rollers & shaped components',href:'#covered-part-forms',...additional.photos['covered-wheels'],feature:'Compare wheels and rollers by core, covering and mounting.',search:'covered coated rubber polyurethane wheels rollers shaped components cores covering hardness bonding shafts'},{slug:'gear-forms',title:'Conical & cylindrical gear forms',href:'#gear-forms',...additional.photos['gear-bevel-examples'],feature:'Compare bevel and cylindrical gears, bore fits and mating features.',search:'gears gear conical cylindrical bevel tooth teeth bore hub mating components'}].map(p=>({...p,alt:p.title}));
 const groups=[{id:'covered-part-forms',title:'Covered wheels, rollers & shaped components',description:'Tell us the core and covering materials, hardness, mounting details and exposed contact surfaces. We will confirm the compound, covering thickness and bonding for each part.',ids:['covered-wheels','covered-rollers','covered-shaped-parts']},{id:'gear-forms',title:'Conical & cylindrical gear forms',description:'Send the tooth specification, material, mating gear, and bore and hub dimensions. We will confirm how the teeth and fits are inspected. We cannot read tooth count, module or accuracy from a photo.',ids:['gear-bevel-examples','gear-cylindrical-examples']}];
 ---
 <article class="rd-page pd-page pd-catalogue-page"><div class="rd-wrap"><header class="pd-catalogue-head" data-core-section="Gallery introduction"><h1>Parts gallery</h1></header>
@@ -41,12 +42,12 @@ const groups=[{id:'covered-part-forms',title:'Covered wheels, rollers & shaped c
  <section class="rd-section" id="additional-part-forms" data-core-section="Covered parts and gear source collections">
   <header><h2>Covered parts and gear forms</h2></header>
   {groups.map(group=><article class="pd-archive-group pd-archive-story" id={group.id}>
-   <header class="pd-archive-heading"><h3>{group.title}</h3><p>{group.description}</p></header>
+   <header class="pd-archive-heading"><h3>{group.title}</h3><details class="spec-disclosure"><summary>What to specify</summary><p>{group.description}</p></details></header>
    <div class="pd-archive-media" data-views={group.ids.length}>
     {group.ids.map(id=>{const im=additional.photos[id as keyof typeof additional.photos];return <ProductsFigure {...im} alt={im.caption} origin={im.kind} sizes={group.ids.length===3?'(max-width:767px) calc(100vw - 40px), (max-width:900px) calc(100vw - 80px), (max-width:1220px) calc((100vw - 136px) / 3), 362px':'(max-width:767px) calc(100vw - 40px), (max-width:900px) calc(100vw - 80px), (max-width:1220px) calc((100vw - 108px) / 2), 556px'}/>})}
    </div>
   </article>)}
  </section>
  <nav class="pd-collection-links pn-link-index" aria-label="Material collections"><a href="/machined-parts/machining-examples/custom-plastic-parts-ptfe-pom-pe-acrylic/">Plastic part photos</a><a href="/machined-parts/machining-examples/custom-metal-parts-batch-examples/">Metal part photos</a></nav>
- <section class="rd-section pd-end" data-core-section="Machining review and enquiry"><div><h2>See how parts are set up</h2><a class="rd-link" href="/machined-parts/machining-examples/">Machining examples</a></div><div id="prepare-rfq"><h3>Your drawing is the starting point</h3><a class="rd-button" href={'/quote/?'+new URLSearchParams({part:'Part example drawing review',source:Astro.url.pathname}).toString()}>Request a quote</a></div></section>
+ <section class="rd-section pd-end" data-core-section="Machining review and enquiry"><div><h2>See how parts are set up</h2><a class="rd-link" href="/machined-parts/machining-examples/">Machining examples</a></div><div id="prepare-rfq"><h3>Have a drawing or a sample?</h3><a class="rd-button" href={'/quote/?'+new URLSearchParams({part:'Part example drawing review',source:Astro.url.pathname}).toString()}>Request a quote</a><FactoryReply/></div></section>
  </div></article><script is:inline type="application/ld+json" set:html={JSON.stringify(schema).replace(/</g,'\\u003c')}/>
