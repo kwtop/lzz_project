@@ -119,3 +119,12 @@ The December 2–8 batch uses the complete source manuscripts. The four older gu
 | G21-A1 | order-custom-machined-bushings-and-sleeves | LZZ turning and milling archive showing stepped bores and flanges |
 | G25-A1 | order-custom-billet-intake-manifold-prototypes | Approved P16 intake runner CAD reference from the LZZ gallery |
 | G29-A1 | order-custom-indexing-plungers-for-fixtures | Approved P32 indexing plunger photograph from the LZZ gallery |
+
+## 2026-12-14
+
+| Source | Slug | Cover |
+| --- | --- | --- |
+| G09-A1 | quote-machined-aluminum-and-finished-fits | LZZ P08 finished component gallery reference |
+| G14-A1 | order-custom-peek-machined-parts | Original workshop video frame of finished PEEK parts |
+| G18-A1 | order-custom-cnc-aluminum-enclosures | LZZ P33 aluminum housing gallery reference |
+| G30-A2 | design-machined-plastic-insulators-for-mounting-and-service | LZZ P20 insulating component gallery reference |
