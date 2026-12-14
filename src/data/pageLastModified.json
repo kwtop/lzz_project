@@ -478,14 +478,14 @@
       "reason": "Improved reference matching, relevance ordering and mobile browsing."
     },
     "/es/recursos/guias-tecnicas/": {
-      "lastmod": "2026-12-12",
-      "evidence": "docs/BUYER-PATHS-20261212.md",
-      "reason": "Added topic and text search across all technical guides."
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Linked the new Spanish articles."
     },
     "/es/recursos/pedidos/": {
-      "lastmod": "2026-12-12",
-      "evidence": "docs/BUYER-PATHS-20261212.md",
-      "reason": "Added topic and text search across the purchasing directory."
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Linked the new Spanish articles."
     },
     "/es/piezas/ejemplos-de-mecanizado/torneado-y-fresado-de-pieza-cilindrica/": {
       "lastmod": "2026-12-12",
@@ -881,6 +881,241 @@
       "lastmod": "2026-12-14",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Published the complete illustrated source manuscript."
+    },
+    "/es/recursos/pedidos/pedido-de-piezas-fresadas-segun-plano/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/fresado-de-cavidades-paredes-y-alojamientos/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/pedido-de-piezas-torneadas-con-ajustes/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/torneado-interiores-profundos-hombros-sellos/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/comparar-cotizaciones-de-mecanizado-en-cinco-ejes/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/pedido-y-pruebas-de-un-prototipo-cnc/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/repetibilidad-en-series-cortas-cnc/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/repuesto-mecanizado-a-partir-de-una-muestra/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/reconstruir-plano-desde-pieza-desgastada/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/mecanizado-de-fundiciones-del-cliente/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/cotizar-piezas-de-aluminio-y-ajustes-finales/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/elegir-acero-inoxidable-y-ajustes/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/contactos-de-cobre-y-piezas-de-disipacion/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/aleaciones-de-cobre-y-contactos-recubiertos/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/laton-para-cnc-conductos-y-recubrimientos/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/piezas-de-plastico-sin-molde/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/piezas-de-peek-para-calor-y-agentes-quimicos/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/grados-de-peek-tolerancias-y-acabado/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/series-cortas-de-piezas-de-ptfe/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/ajustes-fluencia-y-sellado-en-ptfe/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/piezas-de-desgaste-de-acetal/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/acetal-ajustes-a-presion-y-superficies-de-trabajo/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/mecanizado-de-nailon-humedad-y-ajustes/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/carcasa-de-aluminio-y-primer-montaje/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/soportes-de-precision-para-maquinaria/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/referencias-y-ajustes-de-soportes/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/ejes-escalonados-de-precision/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/casquillos-y-manguitos-de-repuesto/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/interferencia-y-holgura-de-casquillos/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/racores-roscados-y-conexiones/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/brida-mecanizada-segun-plano/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/prototipos-de-impulsores-en-cinco-ejes/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/prototipos-de-colector-de-admision/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/carcasas-de-cuerpo-de-mariposa-a-medida/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/diseno-de-carcasa-de-mariposa/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/tapas-de-motor-mecanizadas-y-prueba-de-montaje/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/cavidades-juntas-y-acabado-de-tapas-de-motor/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/depositos-laterales-para-intercooler/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/diseno-de-depositos-de-intercooler/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/posicionadores-de-muelle-para-utillajes/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/aislantes-de-plastico-mecanizados/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/diseno-y-montaje-de-aislantes-de-plastico/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/preformas-y-engranajes-segun-plano/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/datos-y-control-del-dentado-de-engranajes/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/pedidos/nucleos-para-rodillos-recubiertos/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/guias-tecnicas/dureza-diametro-y-salto-de-rodillos-recubiertos/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published the full Spanish article."
+    },
+    "/es/recursos/": {
+      "lastmod": "2026-12-14",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Linked the new Spanish articles."
     }
   }
 }

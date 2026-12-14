@@ -13,6 +13,38 @@ const errors = [];
 const verify = (route, condition, problem) => {if (!condition) errors.push(route+' '+problem);};
 const loadPage = html => load(html,{scriptingEnabled:false});
 const translations = JSON.parse(fs.readFileSync('src/data/es/translated-pages.json','utf8'));
+const publications = new Map(JSON.parse(fs.readFileSync('src/data/es/publications.json','utf8')).map(article=>[article.en,article]));
+function verifyManuscript(a,b,en,es,article) {
+ const container='.published-body';
+ const rows='h2,h3,h4,p,li,th,td';
+ const lines = page => page(container).find(rows).toArray();
+ const original=lines(a), translated=lines(b);
+ verify(es,b('.published-guide').attr('data-article-source')===article.sourceId,'incorrect article ID');
+ verify(es,b('main h1').text()===article.title && b('title').text()===article.seoTitle+' | LZZ Precision','incorrect article title');
+ verify(es,b('.published-hero img').attr('alt')===article.alt && b('.published-hero figcaption').text()===article.caption,'incorrect localized cover');
+ verify(es,b('meta[name="description"]').attr('content')===article.lead,'incorrect article summary');
+ const entry=schema(b).filter(x=>x['@type']==='Article');
+ verify(es,entry.length===1 && entry[0].headline===article.title && entry[0].inLanguage==='es' && entry[0].url===site+es,'incorrect article schema');
+ verify(es,original.length>0 && original.length===translated.length,'missing or extra blocks');
+ const numbers = text => (text.match(/\d+(?:[.,]\d+)*/g)||[]).sort().join('|');
+ original.forEach((node,i)=>{
+  const target=translated[i];
+  if(!target) return;
+  const from=a(node).text(),to=b(target).text();
+  verify(es,node.name===target.name && !!to.trim(),'unexpected block '+i);
+  verify(es,numbers(from)===numbers(to),'changed figures in block '+i);
+  verify(es,from.length<90 || from!==to,'untranslated block '+i);
+ });
+ const links = page => page(container+' a[href]').toArray().map(el=>{
+  const url=new URL(page(el).attr('href'),site+en);
+  if(url.origin===site && pairs.has(url.pathname)) url.pathname=pairs.get(url.pathname);
+  return url.href;
+ });
+ verify(es,digest(links(a))===digest(links(b)),'article link targets changed');
+ const headings=b(container+' h2').toArray();
+ const index=b('.rs-reading-nav a').toArray();
+ verify(es,index.length===headings.length && index.every((el,i)=>b(el).attr('href')==='#'+b(headings[i]).attr('id') && b(el).text()===b(headings[i]).text()),'reading index differs from headings');
+}
 const mobileLabels = $ => $('main td[data-label]').map((_,el)=>$(el).attr('data-label')).get();
 const elements = 'main h1, main h2, main h3, main h4, main section, main figure, main table, main tr, main td, main th, main details, main img, main source, main video, main form, main [download]';
 function landmarks($) {
@@ -56,11 +88,15 @@ const cache = new Map();
 async function verifyPair([en,es]) {
  const a = loadPage(read(en)), b = loadPage(read(es));
  verify(es,b('[data-english-resource-articles]').length===0,'English-only article listing in Spanish');
- a('[data-english-resource-articles]').remove();
+ a('[data-english-resource-articles] li').each((_,item)=>{
+  if(!pairs.has(a(item).find('a').attr('href'))) a(item).remove();
+ });
+ if(!a('[data-english-resource-articles] li').length) a('[data-english-resource-articles]').remove();
  b('main svg title').each((_, node) => {
   const label = b(node).text().trim();
   verify(es,Boolean(label) && label !== b('head > title').text().trim(),'technical diagram lost its own accessible name');
  });
+ if(publications.has(en)) verifyManuscript(a,b,en,es,publications.get(en));
  stats.pairs++;
  stats.sections += a('main section').length;
  stats.images += a('main img').length;

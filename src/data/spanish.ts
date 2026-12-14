@@ -4,7 +4,12 @@ import {partPages} from './es/parts';
 import {examplePages,newsPages} from './es/stories';
 import {orderingPages,guidePages} from './es/resources';
 
-export const spanishPages=[...corePages,...servicePages,...partPages,...examplePages,...orderingPages,...guidePages,...newsPages];
+import publications from './es/publications.json';
+import type {SpanishPage} from './es/types';
+
+export const spanishPages:SpanishPage[]=[...corePages,...servicePages,...partPages,...examplePages,...orderingPages,...guidePages,...newsPages,
+ ...publications.map(article=>({...article,kind:'article' as const})),
+];
 export const esHref=(path:string)=>path==='/'?'/es/':'/es'+path;
 const byEnglish=new Map(spanishPages.map(page=>[page.en,page]));
 const bySpanish=new Map(spanishPages.map(page=>[esHref(page.path),page]));

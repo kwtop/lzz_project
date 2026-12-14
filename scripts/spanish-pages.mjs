@@ -10,6 +10,7 @@ import {renderToString} from 'react-dom/server';
 import ts from 'typescript';
 import {annotateAnalytics} from './annotate-analytics.mjs';
 import {gallerySpanish} from '../src/lib/gallerySpanish.ts';
+import publications from '../src/data/es/publications.json' with {type:'json'};
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const origin = 'https://www.lzz-cnc.com';
@@ -137,7 +138,12 @@ function routePairs(dir) {
 
 function translatePage(enDoc, esDoc, en, routeMap, translate, options) {
  const $ = enDoc;
- $('[data-english-resource-articles]').remove();
+ const listing = $('[data-english-resource-articles]');
+ listing.find('li').each((_,item)=>{
+  if (!routeMap.has($(item).find('a').attr('href'))) $(item).remove();
+ });
+ if (!listing.find('li').length) listing.remove();
+ listing.removeAttr('data-english-resource-articles');
  const mapped = new Map([...routeMap].map(([src, dest]) => [src.replace(/\/$/, ''), dest]));
  const plain = value => {
   if (!value) return value;
@@ -161,6 +167,35 @@ function translatePage(enDoc, esDoc, en, routeMap, translate, options) {
   }
   return (value.startsWith('http') ? origin : '') + match + url.search + url.hash;
  }
+ // The Spanish Markdown owns the text. Keep source heading IDs so inbound
+ // fragments, the reading index and bilingual cross-links stay in sync.
+ const body = $('.published-body');
+ const article = options.article;
+ if (body.length) {
+  const manuscript = esDoc('[data-spanish-manuscript]');
+  if (!article || article.sourceId !== $('.published-guide').attr('data-article-source')) throw new Error('Incorrect Spanish article: '+en);
+  if (!options.extract || manuscript.length) {
+   if (manuscript.attr('data-spanish-manuscript')!==article.sourceId) throw new Error('Missing Spanish manuscript: '+en);
+   const headings = body.find('h2,h3,h4').toArray();
+   const localized = manuscript.find('h2,h3,h4');
+   if (headings.length!==localized.length) throw new Error('Different heading count: '+en);
+   const titles = new Map();
+   localized.each((i,node)=>{
+    const id=$(headings[i]).attr('id');
+    if (headings[i].name!==node.name || !id) throw new Error('Different heading structure: '+en);
+    esDoc(node).attr('id',id);
+    titles.set('#'+id,esDoc(node).text());
+   });
+   $('.rs-reading-nav a').each((_,node)=>{
+    const title=titles.get($(node).attr('href'));
+    if (!title) throw new Error('Missing reading index link: '+en);
+    $(node).text(title);
+   });
+   body.html(manuscript.html());
+   body.find('a[href]').each((_,node)=>$(node).attr('href',href($(node).attr('href'))));
+  }
+  body.add('.rs-reading-nav ol').attr('data-locale-ready','');
+ }
  const schemaHref = value => {
   const url = new URL(value, origin + en);
   if (url.origin === origin && url.pathname === '/' && ['#organization', '#website'].includes(url.hash)) return value;
@@ -176,7 +211,15 @@ function translatePage(enDoc, esDoc, en, routeMap, translate, options) {
    if (['@id','url','item','contentUrl'].includes(key)) return [key, institution ? value : schemaHref(value)];
    return [key, textKeys.has(key) && !institution && !keepName ? plain(value) : value];
   }));
-  if (typesWithDate.has(data['@type'])) data.dateModified = options.date;
+  if (typesWithDate.has(data['@type'])) {
+   data.dateModified = options.date;
+   if (article) {
+    data.datePublished=article.published;
+    data.headline=article.title;
+    data.description=article.lead;
+    if (data.citation) data.citation=data.citation.map(schemaHref);
+   }
+  }
   if (data['@type'] === 'WebPage') {
    data.name = esDoc('head > title').text().replace(/ \| LZZ Precision$/, '');
    data.description = esDoc('meta[name=description]').attr('content');
@@ -211,7 +254,7 @@ function translatePage(enDoc, esDoc, en, routeMap, translate, options) {
   }
   const children = element.children || [];
   // Related guide lists reuse the individual guide titles in different combinations.
-  if (el.is('nav.rs-related')) {
+  if (el.is('nav.rs-related') || (article && el.is('.site-breadcrumb,.rs-editorial-meta'))) {
    children.slice().forEach(visit);
    return;
   }
@@ -286,9 +329,10 @@ function translatePage(enDoc, esDoc, en, routeMap, translate, options) {
  }
  $('.header-quote').text('Cotizar').attr('aria-label','Solicitar cotización');
  $('.header-whatsapp').attr('aria-label','WhatsApp +86 138 5810 2479 (se abre en otra pestaña)');
- $('main astro-island[data-locale-ready]').removeAttr('data-locale-ready');
- const spanishDate = new Intl.DateTimeFormat('es',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(new Date(options.date));
- $('.rs-editorial-meta time[datetime]').attr('datetime',options.date).text(spanishDate);
+ $('main [data-locale-ready]').removeAttr('data-locale-ready');
+ const displayDate = article?.published ?? options.date;
+ const spanishDate = new Intl.DateTimeFormat('es',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(new Date(displayDate));
+ $('.rs-editorial-meta time[datetime]').attr('datetime',displayDate).text(spanishDate);
  if (en === '/resources/ordering/rfq-checklist/') {
   $('a[href="/downloads/cnc-rfq-brief.txt"]').attr('href','/downloads/cnc-rfq-brief-es.txt');
   $('a[href="/downloads/order-acceptance-checklist.txt"]').attr('href','/downloads/order-acceptance-checklist-es.txt');
@@ -317,6 +361,18 @@ function translatePage(enDoc, esDoc, en, routeMap, translate, options) {
 
 export function buildSpanish({input = path.join(root, 'dist'), output = input, messages, extract = false, date, pageDates = {}, galleryComponent, interactionsAsset} = {}) {
  const routes = routePairs(input);
+ const articleMap = new Map(publications.map(item=>[item.en,item]));
+ const copy = new Map();
+ for (const article of publications) {
+  if (routes.get(article.en)!=='/es'+article.path) throw new Error('Missing Spanish route: '+article.en);
+  const page=document(input,article.en);
+  const add=(key,value)=>copy.set(escape(clean(key)),escape(value));
+  add(page('h1').text(),article.title);
+  add(page('meta[name=description]').attr('content'),article.lead);
+  add(page('head title').text().replace(/ \| LZZ Precision$/, ''),article.seoTitle);
+  add(page('.published-hero img').attr('alt'),article.alt);
+  add(page('.published-hero figcaption').text(),article.caption);
+ }
  const collected = new Set();
  const missing = new Set();
  const renderGallery = extract ? undefined : galleryRenderer();
@@ -325,6 +381,7 @@ export function buildSpanish({input = path.join(root, 'dist'), output = input, m
    const ui = decode(source);
    if (Object.hasOwn(gallerySpanish,ui)) return escape(gallerySpanish[ui]);
   }
+  if (copy.has(source)) return copy.get(source);
   if (messages && Object.hasOwn(messages, source)) return messages[source];
   if (extract) collected.add(source);
   else missing.add(source);
@@ -333,7 +390,7 @@ export function buildSpanish({input = path.join(root, 'dist'), output = input, m
  const pages = [];
  for (const [en, es] of routes) {
   const lastmod = pageDates[es]?.lastmod ?? date;
-  const html = translatePage(document(input,en),document(input,es),en,routes,translate,{date:lastmod,galleryComponent,interactionsAsset,renderGallery});
+  const html = translatePage(document(input,en),document(input,es),en,routes,translate,{date:lastmod,galleryComponent,interactionsAsset,renderGallery,article:articleMap.get(en),extract});
   pages.push([es,html]);
  }
  if (missing.size) throw new Error('Missing '+missing.size+' Spanish translations: '+[...missing].slice(0,6).join(' | '));

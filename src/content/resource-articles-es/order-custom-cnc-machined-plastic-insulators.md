@@ -1,0 +1,98 @@
+## Respuesta rápida
+
+Para comparar cotizaciones de prototipos de aislantes de plástico mecanizados, pide precio por una pieza fabricada con el grado de material y el plano aprobados. Pruébala con todos los elementos del montaje real. Si solo necesitas averiguar si hay espacio para montarla, puedes pedir una muestra más económica. Identifícala para que nadie la confunda con el material aprobado ni la use como probeta. Representa el conductor, las arandelas y las barreras en un mismo corte e indica qué cotas se exigen después del apriete. Acuerda las condiciones de medición y conserva la identificación del lote de material junto con la pieza. Si el equipo requiere aceptación eléctrica, el ingeniero responsable del producto tendrá que especificar por separado el ensayo de la pieza terminada o del conjunto.
+
+## ¿Quién puede mecanizar el aislante según tu plano?
+
+Si ya has aprobado el diseño del equipo para fabricación, podemos cotizar el separador, el manguito, el bloque de apoyo o la barrera como piezas aislantes de plástico según plano, con los controles dimensionales que acordemos. El ingeniero responsable del equipo establece los requisitos eléctricos de los componentes aislantes mecanizados por CNC y decide cómo se acepta el producto montado. En nuestra [página de mecanizado de componentes no metálicos y aislantes](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-machined-non-metallic-components-insulating-parts/) puedes ver soportes aislantes ranurados y cómo evaluamos los espesores de pared, las cargas de montaje y los apoyos para la medición. Esa información no establece la rigidez dieléctrica de tu conjunto.
+
+Un corte que pase por el conductor, la arandela de apriete y la barrera aislante muestra cómo se posiciona la pieza, dónde apoya la arandela y qué pared debe quedar entre los conductores. Necesitamos ese corte, el grado de material y el formato de suministro acordados. Una barrera obtenida de una placa y un manguito mecanizado a partir de barra o tubo requieren apoyos distintos. Un nervio alto junto a una ranura estrecha puede condicionar tanto el acceso de la herramienta como la medición de la pared. Haz constar el formato aprobado y el estado final en la cotización del mecanizado del aislante. Así evitarás que se ofrezca como equivalente un material en bruto más fácil de trabajar.
+
+Si todavía no has elegido el grado, conviene estudiar la viabilidad antes de autorizar la fabricación. Compara las placas, barras y demás formatos disponibles con lo que exige el plano. Antes de comprar piezas para ensayos eléctricos o de funcionamiento, pide al responsable del diseño que apruebe el grado específico del fabricante y las cargas que incorpora. Un bloque puede encajar en el soporte del banco de pruebas y, aun así, tener un material o unos bordes inadecuados para el equipo final. Por nuestra parte, debemos explicarte qué prevemos mecanizar y medir, y qué piezas o comprobaciones quedan a cargo de tu equipo.
+
+Si el aislante a medida cumple una función de seguridad, como puede ocurrir con un soporte o una barrera, la evaluación de conformidad del producto corresponde al responsable del equipo. La documentación del lote y el informe dimensional le permiten seguir el historial de fabricación. Sigue siendo necesaria la evaluación o el ensayo eléctrico que corresponda. Si nos encargas coordinar los ensayos, especifica el método, la probeta y el proveedor cualificado, y acuerda quién aceptará el resultado. La palabra «aislante» en una línea del pedido no basta para definir ese trabajo.
+
+## ¿Qué debe incluir la solicitud de cotización del prototipo?
+
+Necesitamos el plano y el modelo en la misma revisión y con las mismas unidades. Acota los agujeros, las ranuras, las zonas de contacto y las aberturas de paso desde las caras en las que se asienta la pieza dentro del conjunto. El corte debe mostrar las barreras más delgadas y las superficies que deban mantenerse limpias. Si una arandela concreta comprime una zona de apoyo o un soporte mantiene la pieza en forma, distingue las cotas en estado libre de las que se verifican con ese apoyo. Cuando la prueba tenga que reproducir el ajuste en servicio, añade las condiciones de montaje del aislante de plástico, incluidas la carga de apriete, la temperatura y la humedad.
+
+Una muestra para comprobar el montaje y otra para probar el funcionamiento son dos compras distintas si cambian el material o el acabado. Un material más económico puede servir para comprobar si cabe una herramienta o si se alinean dos piezas rígidas, siempre que el plano y la etiqueta indiquen qué representa la muestra. Para evaluar el ajuste bajo apriete, el comportamiento del material o las prestaciones eléctricas, la muestra debe tener el material, el acabado, el acondicionamiento y los elementos de montaje especificados. La cotización debe indicar quién aporta el útil de prueba y qué partes del montaje real reproduce.
+
+Al comparar cotizaciones de prototipos de aislantes de plástico mecanizados, busca precios separados para el material, la preparación, el mecanizado y el control dimensional. Cuando hagan falta, los insertos, su instalación, la limpieza especial, el embalaje y los ensayos solicitados deben figurar en partidas propias. Sujetar y mecanizar una pieza de paredes delgadas a partir de un bloque grueso puede encarecer el trabajo. Una placa ancha y perforada quizá necesite otros apoyos para la inspección. Los precios unitarios no son comparables si un proveedor cotizó solo el mecanizado y otro incluyó los insertos instalados y un informe.
+
+En la consulta, indica cuántas unidades necesitas para cada uso y en qué fechas debes recibir las piezas mecanizadas y las ya ensayadas. Las unidades destinadas al control dimensional completo, a una prueba de montaje y a un ensayo eléctrico independiente pueden requerir una manipulación distinta. Si el ensayo eléctrico daña la pieza o el responsable del ensayo prohíbe volver a ponerla en servicio, pide una unidad aparte e identifícala para que nadie la destine al montaje. La reserva del material o la aprobación de la muestra pueden condicionar el calendario antes de empezar a cortar el lote.
+
+## Cómo ajustar la pieza de plástico al montaje real
+
+El plano del aislante mecanizado a medida debe mostrar qué cara apoya primero y qué elemento impide que la pieza gire o se deslice. Si las dos caras de un separador se parecen, pero solo una tiene el rebaje para el conductor o la arandela, una marca de orientación autorizada puede evitar que se monte al revés. Sitúala donde se vea al recibir la pieza y sin afectar a la superficie funcional. El corte aprobado del conjunto debe permitir identificar la cara correcta incluso sin las anotaciones que se hicieron al fabricar el prototipo.
+
+En el montaje intervienen el chasis, el soporte y el conductor, además de la cabeza del tornillo, la arandela, el clip o el inserto conductor. Una ranura puede dejar pasar el tornillo y, al mismo tiempo, permitir que la barrera se acerque demasiado a un conductor. Si ese movimiento es inadmisible, añade al plano otra superficie de posicionamiento o limita el desplazamiento permitido. Nuestra [guía de planos técnicos para mecanizado CNC](https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/) explica cómo vincular las superficies funcionales con las referencias de inspección para que el taller y el instalador partan de las mismas caras.
+
+El espesor en estado libre puede cambiar al montar la pieza. Un separador que cumple la cota en el banco puede inclinarse sobre una carcasa irregular o comprimirse al apretarlo. Para decidir qué caras y holguras volver a comprobar bajo carga, el ingeniero de producto necesita conocer los elementos de fijación instalados y las condiciones de apriete. También debe evaluar si la temperatura o la humedad de servicio pueden alterar aún más esas medidas. Si la cotización incluye un útil para comprobar el ajuste, este debe reproducir los apoyos y la carga correspondientes a las comprobaciones que sustituye.
+
+Quien monta la pieza necesita espacio para introducirla desde arriba y para soltar un conector o girar una herramienta al final de su recorrido. La distribución de los taladros por sí sola no revela que un conector quedará contra un borde o que una arandela metálica invadirá la separación requerida. El ingeniero eléctrico debe identificar qué conductores quedan realmente más cerca y comprobar las separaciones prescritas en el conjunto, teniendo en cuenta las distintas posiciones posibles de las fijaciones. Si la prueba revela un inserto mal situado o un desbarbado que acorta la barrera, detén la fabricación de esa versión y corrige el plano antes de mecanizar más piezas.
+
+## Cómo autorizar una serie corta tras aprobar la primera pieza
+
+Si todavía no has validado el conjunto y necesitas pocos aislantes de plástico, encarga una primera pieza y deja el resto del lote en espera mientras la pruebas con los componentes previstos. La muestra debe tener el material y el acabado aprobados siempre que influyan en la decisión. Aclara si debemos entregar unas pocas mediciones de espesores y agujeros o un informe dimensional completo, y quién aceptará en tus instalaciones el ajuste o el resultado eléctrico. La fecha de entrega de la pieza mecanizada no determina cuándo superará las pruebas el equipo.
+
+**Ejemplo:** En un primer pedido de tres unidades, un bloque terminado se destina al control dimensional completo y a la prueba con los soportes previstos. Otro se envía al proveedor cualificado para el ensayo eléctrico aprobado. El tercero se conserva embalado como referencia. La etiqueta de cada pieza indica la misma revisión del plano y el uso concreto de esa unidad. Los resultados se pueden relacionar con el material de partida y el estado de la pieza. Es un ejemplo de distribución de las muestras, no una cantidad obligatoria. Una pieza alterada o dañada durante el ensayo queda fuera del lote de producción.
+
+Especifica en el pedido qué material podemos reservar y qué trabajos podemos iniciar mientras esperas la aprobación. Si la primera pieza revela un problema con una arandela o una barrera, quizá aún puedas aprovechar el material comprado. Es posible que ya no puedas aprovechar un lote entero mecanizado según la revisión anterior. Para repetir el pedido necesitamos el grado aprobado, el tipo de carga, el formato del material, la revisión del plano y la documentación del lote acordada. Hay que evaluar cualquier sustitución que afecte al ajuste o a los criterios eléctricos antes de cortar el material.
+
+La documentación de envío debe identificar las piezas inspeccionadas y su estado, e incluir los documentos de material, proceso y aspecto exigidos en el pedido. Si la exposición durante el almacenamiento o la manipulación puede alterar ese estado, adjunta las instrucciones de embalaje y desembalaje. Cuando el ensayo se vaya a completar en tus instalaciones, la autorización de envío debe distinguir entre la aceptación de la pieza mecanizada y la aceptación eléctrica aún pendiente del conjunto. Si nos envías elementos de montaje o un calibre que reproduzca el acoplamiento, indica su número de referencia y qué debemos devolverte.
+
+## ¿Qué documentos del material y qué ensayos dieléctricos necesitas?
+
+La documentación del aislante de plástico debe permitir relacionar la pieza recibida con el grado del fabricante, la formulación, el formato y el lote solicitados. Una ficha técnica indica una propiedad en las condiciones de ensayo que cita, pero no identifica tu lote. Si el plano restringe los aditivos, exige determinada pureza o remite a una norma de materiales, detalla ese requisito y los documentos que esperas recibir antes de que el taller compre el material.
+
+El [campo de aplicación del ensayo de rigidez dieléctrica IEC 60243-1](https://webstore.iec.ch/en/publication/1101) abarca, en la edición de 2013, los ensayos de corta duración de materiales aislantes sólidos a frecuencias industriales de 48 Hz a 62 Hz. Es un método de ensayo del material y no certifica una bornera mecanizada ni el producto completo. En la pieza terminada, una barrera, un inserto o una arandela pueden cambiar la ubicación del trayecto más corto durante el ensayo. El ingeniero eléctrico o el proveedor del ensayo necesita el útil y los componentes reales. Los requisitos del ensayo dieléctrico del aislante mecanizado deben ajustarse al método y a los criterios de aceptación exigidos para ese producto.
+
+| Qué compras o compruebas | Qué debe identificar la documentación |
+| --- | --- |
+| Datos del material | Grado y formulación exactos, espesor de la probeta, método, medio y condiciones de ensayo |
+| Trazabilidad del lote | Identificación y formato del material recibido y cómo relaciona el taller ese lote con las piezas suministradas |
+| Inspección dimensional del aislante de plástico | Elementos especificados, acondicionamiento, apoyo y método, con los resultados medidos si se solicitaron |
+| Ensayo de probeta de material, si se especifica | Material y espesor de la probeta, electrodos, acondicionamiento, medio, método y resultado |
+| Ensayo de la pieza terminada o del equipo, si se especifica | Identificación de la pieza o del conjunto, componentes reales, útil, condiciones de ensayo aprobadas y resultado de aceptación |
+
+El calor, la humedad, los depósitos o las tensiones de apriete pueden alterar las condiciones en las que trabaja el equipo. Comparar materiales en condiciones de ensayo limpias y secas no permite predecir cómo se comportará la pieza en una carcasa húmeda. Si se exige aceptación eléctrica, el ingeniero responsable define el ensayo según el diseño y el servicio previstos. El informe del laboratorio debe identificar la probeta o la configuración del equipo que se ensayó. Archívalo junto a la documentación dimensional y del material. Cada documento acredita un aspecto distinto.
+
+## ¿En qué condiciones se debe inspeccionar la pieza al recibirla?
+
+Mide en las mismas condiciones en el taller y en recepción. El plano debe fijar la temperatura de la pieza, la exposición a la humedad o el acondicionamiento previo que requiera el grado del aislante y si se mide en estado libre, apoyada o sujeta como en el montaje. Si descansa sobre apoyos, indica los puntos de contacto. En un manguito o una pared flexible, la fuerza del instrumento puede cambiar la lectura. Nuestra [guía sobre las condiciones de inspección de plásticos mecanizados](https://www.lzz-cnc.com/resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/) explica cuándo medir la pieza recién mecanizada y cuándo el ajuste depende de la medida con la pieza instalada.
+
+Además del método, el inspector necesita saber exactamente dónde medir. Una ranura puede estrecharse con la profundidad y una pared puede tener su espesor mínimo en el radio junto a un inserto. Si se mide en el borde exterior por comodidad, ambos detalles pueden pasar inadvertidos. Para un nervio flexible, acuerda un método óptico o de baja fuerza si el contacto deforma la pared. Con un informe que identifique el instrumento, el montaje y las condiciones ambientales registradas, el personal de recepción podrá medir el mismo punto con los mismos apoyos.
+
+Si las piezas llegan más frías o húmedas que cuando las medimos, anótalo antes de declarar el lote fuera de tolerancia. Si el plano exige acondicionamiento tras el desembalaje, sigue el procedimiento, el tiempo o el criterio de estabilización indicado y repite las mediciones especificadas. Si persiste la diferencia, conserva ambas lecturas y revisa el montaje y el material antes de mecanizar o clasificar las piezas. Identifica también dónde se encuentra cualquier raya, partícula o residuo en una barrera o un apoyo para que el responsable del equipo valore si afecta a la aceptación.
+
+Para pedirnos una cotización de prototipos de aislantes de plástico mecanizados, envía el grado y el formato de material aprobados, el plano, el corte del conjunto y el número de unidades para cada comprobación. Indica en qué condiciones se medirá la pieza acabada y qué componentes o útiles aportarás. Si todavía estás definiendo el ensayo eléctrico, anótalo en una partida aparte. Así podemos cotizar las piezas mecanizadas dejando claro qué queda pendiente de aceptación.
+
+## Preguntas frecuentes
+
+### ¿Puede un taller mecanizar un aislante sin diseñar el equipo?
+
+Sí. Podemos evaluar un separador, un bloque, un manguito o una barrera a partir del plano aprobado para fabricación, el material concreto y los controles dimensionales acordados. El ingeniero del equipo sigue siendo quien define la función eléctrica exigida y los criterios de aceptación de la pieza terminada o del equipo. Si hay que comprobar la pieza en un útil, la cotización debe indicar qué componentes necesitamos y qué ensayos incluye, si corresponde.
+
+### ¿Qué debo enviar para cotizar un prototipo de aislante?
+
+Lo esencial es que coincidan las revisiones del plano y del modelo. Adjunta el corte del montaje, el grado y el formato aprobados, el acabado y las cantidades para las pruebas de ajuste o los ensayos. Indica las condiciones de medición, incluidos los apoyos, y quién aporta las tuercas, arandelas y demás componentes. Si necesitas un ensayo eléctrico, detalla el método, la probeta y el responsable de la aprobación en una partida separada de la inspección dimensional de la primera pieza.
+
+### ¿Puedo aprobar un bloque de apoyo en un bastidor de repuesto?
+
+Sí, en cuanto al ajuste, si el bastidor reproduce la geometría de acoplamiento, las fijaciones y los apoyos aprobados. El informe debe identificar el bastidor y la pieza e indicar qué cotas y separaciones se verificaron. Si los elementos conductores, los soportes o las cargas difieren, la prueba no valida esos aspectos de la máquina de producción. Completa en esa máquina las comprobaciones exigidas por el plan de aceptación.
+
+### ¿En qué se diferencian los datos dieléctricos de un informe de ensayo dieléctrico?
+
+La ficha técnica del material indica un resultado o valor típico obtenido con una probeta en condiciones específicas. El informe de ensayo de la pieza acabada o del equipo describe el montaje y los resultados del elemento ensayado, con su identificación y el método empleado. Pide también la trazabilidad del material si necesitas relacionar esos documentos con las piezas de tu pedido.
+
+### ¿Cómo comparo las mediciones del proveedor con las de recepción?
+
+Reproduce el acondicionamiento, los apoyos, el método de medición y los puntos especificados. La temperatura o la humedad durante el transporte pueden modificar una lectura, al igual que una fuerza de contacto inadecuada al medir una pared delgada. Si el plano exige una medida en montaje, usa también la contraparte y las condiciones de apriete aprobadas. Conserva los resultados originales y los de la repetición para investigar cualquier diferencia.
+
+## Fuentes
+
+- [LZZ CNC: Mecanizado CNC de componentes no metálicos y aislantes a medida para fabricantes](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-machined-non-metallic-components-insulating-parts/)
+- [LZZ CNC: Elementos críticos de un plano de mecanizado CNC](https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/)
+- [IEC: IEC 60243-1, ensayos de corta duración de la rigidez dieléctrica de materiales aislantes](https://webstore.iec.ch/en/publication/1101)
+- [LZZ CNC: Por qué hay que definir las condiciones de medición de los plásticos mecanizados](https://www.lzz-cnc.com/resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/)

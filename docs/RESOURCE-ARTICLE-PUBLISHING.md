@@ -7,7 +7,7 @@ The English editorial source is `D:/关键词研究汇总/lzz/文章`. The actua
 - Compare the draft ID and intended URL with the release records and the live sitemap. Review its search intent alongside existing articles on the same topic. For an update, keep the existing canonical URL and review localized equivalents where the revised facts or metadata apply.
 - Add new articles under `src/content/resource-articles/` with unique article IDs and slugs. Use the source H1 as the page title rendered by the template. Keep the full Markdown body from the source draft in its original order and wording, including the lead, headings, tables, examples, FAQ and source links. For a replacement, publish the complete approved manuscript at the existing address. Get approval for any changes to the source prose.
 - Use an approved, relevant image with accurate alt text and a visible caption. Check the asset and each responsive variant. Identify diagrams, CAD and process illustrations as such. Attribute technical claims to the underlying references and label hypothetical calculations.
-- Record publication and meaningful directory changes in `src/data/pageLastModified.json`. The Resources page links the latest five articles. The applicable directory links every published article in its category. The English listing is omitted from Spanish pages until translated articles are available.
+- Record publication and meaningful directory changes in `src/data/pageLastModified.json`. The Resources page links the latest five articles. The applicable directory links every published article in its category. Spanish directories list only articles with an approved Spanish route and manuscript.
 
 ## Verify and release
 
@@ -128,3 +128,11 @@ The December 2–8 batch uses the complete source manuscripts. The four older gu
 | G14-A1 | order-custom-peek-machined-parts | Original workshop video frame of finished PEEK parts |
 | G18-A1 | order-custom-cnc-aluminum-enclosures | LZZ P33 aluminum housing gallery reference |
 | G30-A2 | design-machined-plastic-insulators-for-mounting-and-service | LZZ P20 insulating component gallery reference |
+
+### Spanish editions published on 2026-12-14
+
+The 46 English articles first issued from December 2 through 14 now have Spanish editions. The 27 purchasing guides and 19 technical guides use the same approved photographs, CAD images and source references as their English counterparts. Earlier English publication dates remain unchanged.
+
+Each entry in `src/data/es/publications.json` records the source ID, paired routes, localized headline, title tag, description, alt text and caption. Store the full Spanish Markdown body under `src/content/resource-articles-es/` with the same filename as its English source. Keep the original order of headings, paragraphs, tables and citations. Internal URLs in the source use the English canonical path and the build maps them to the Spanish equivalent. The build keeps fragment identifiers stable across the two languages.
+
+Add the Spanish public path to `src/data/spanishRelease.json` and record the article and changed directories in `src/data/pageLastModified.json`. Run `node scripts/verify-spanish.mjs` after the build to check the two-way language switch, source links, reading index, media and content structure.

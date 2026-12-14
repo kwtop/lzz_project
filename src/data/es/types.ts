@@ -9,6 +9,8 @@ export type SpanishPage = {
  en:string;
  path:string;
  title:string;
+ seoTitle?:string;
+ sourceId?:string;
  lead:string;
  sections?:SpanishSection[];
  cover?:string;

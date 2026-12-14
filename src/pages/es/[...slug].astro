@@ -23,6 +23,9 @@ export function getStaticPaths() {
  }));
 }
 const {page}=Astro.props as {page:SpanishPage};
+const manuscripts = import.meta.glob<import('astro').MarkdownInstance<Record<string, unknown>>>('../../content/resource-articles-es/*.md');
+const loadManuscript=page.sourceId?manuscripts['../../content/resource-articles-es/'+page.en.split('/').at(-2)+'.md']:undefined;
+const Manuscript=loadManuscript?(await loadManuscript()).Content:undefined;
 const home=page.en==='/';
 const service=page.kind==='service';
 const quote=page.kind==='quote';
@@ -73,7 +76,7 @@ if(page.product)query.set('product',page.product);
 else if(service)query.set('capability',page.en.split('/')[2]);
 const quoteHref='/es/cotizacion/?'+query;
 ---
-<Layout title={page.title} description={page.lead} locale="es" englishPath={page.en} localizedTrail={localizedTrail} cta={false} homeLayout={home?'penta':undefined} designPath={quote?'/quote/':undefined}
+<Layout title={page.seoTitle||page.title} description={page.lead} locale="es" englishPath={page.en} localizedTrail={localizedTrail} cta={false} homeLayout={home?'penta':undefined} designPath={quote?'/quote/':undefined}
  article={page.kind==='article'} articleAuthor={page.kind==='article'} articleImage={image?.src}
  articleModified={page.kind==='article'&&spanishRelease.routes.includes(esHref(page.path))?spanishRelease.date:undefined}
  socialAlt={image?.alt||'Taller de mecanizado CNC de LZZ Precision en Hangzhou'} headerQuoteHref={quoteHref}
@@ -86,6 +89,7 @@ const quoteHref='/es/cotizacion/?'+query;
      {date&&<time datetime={page.published}>{date}</time>}
      <h1>{page.title}</h1>
      <p>{page.lead}</p>
+     {Manuscript&&<div data-spanish-manuscript={page.sourceId}><Manuscript/></div>}
      {(home||page.product||service)&&<div class="es-actions">
       <a class="rd-button" href={quoteHref}>Solicitar cotización</a>
       {introLinks.map(link=><a class="es-quiet-link" href={localHref(link)}>{spanishLabel(link)} <span aria-hidden="true">→</span></a>)}
