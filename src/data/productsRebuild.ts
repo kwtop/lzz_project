@@ -32,10 +32,10 @@ export const companyApplicationDescriptions:Record<string,string>={
 export const productApplicationContexts=(slug:string)=>(partUseContexts[slug]||[]).map(c=>({...c,description:companyApplicationDescriptions[slug]}));
 export const taskScope=(task:string,kind:string)=>{
  if(task==='assembly')return "Show on the assembly drawing which parts we machine, which we buy in and which you supply, plus any joining and fasteners. We'll confirm how the assembled unit is checked. Pressure, leak, actuation, flow and cooling tests aren't included unless you send the procedure, limits and who runs them.";
- if(task==='casting')return "Send blank and finished models with machining allowance and datum targets. We'll confirm who supplies the castings, how we check them on arrival, how much they may vary, which cast surfaces stay and who covers a rejected blank. If geometry is missing, we draw it first for your approval.";
+ if(task==='casting')return "Send models of the casting and finished part showing the machining allowance and datum targets. We agree who supplies the castings and how we inspect them on receipt. We also document how much variation is acceptable, which surfaces remain as cast and who covers any rejected blank. If geometry is missing, we draw it for your approval before machining.";
  if(task==='batch')return "For each part number, send the approved revision, material, finish, quantity and date you need. Mark the features shared with other parts and who can approve changes. We'll confirm first-article checks, batch sampling, traceability and what happens if a part is out of spec. Forecasts help us plan, but we schedule only firm quantities.";
  if(kind==='pin')return 'List the engagement pin, mounting thread, adjustment hardware and handle in the assembly spec, with any spring, travel and force requirements. Actuation and cycle tests are quoted only if you send criteria.';
- if(task==='forms')return 'Pick the part you need quoted and send its current drawing, material and specs.';
+ if(task==='forms')return 'For a quote, send the current drawing for your part and include its material and specifications.';
  return '';
 };
 

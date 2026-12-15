@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/machined-parts/gallery/precision-stainless-st
 
 ## Quick Answer
 
-For comparable custom indexing plunger fixture quotes, price only the pin or threaded body if the rest of your fixture is sound and will stay in service. Price the complete assembly if the spring, handle or rest mechanism also needs to change. Either way, you need to send us the installed section from the seating shoulder to the mating hole. Check usable pin engagement when extended and clearance to the moving part when retracted. Approve one sample in the fixture before releasing a new batch. If cycle life or load capacity is part of your acceptance, your fixture engineer needs to set those tests; a dimensional report won't cover them.
+If the rest of the fixture is sound and will stay in service, ask each shop to quote just the pin or threaded body of the custom indexing plunger. Get a quote for the complete assembly if you also need to replace the spring, handle or mechanism that holds the pin retracted. Either way, you need to send us the installed section from the seating shoulder to the mating hole. Check usable pin engagement when extended and clearance to the moving part when retracted. Approve one sample in the fixture before releasing a new batch. If cycle life or load capacity is part of your acceptance, your fixture engineer needs to set those tests; a dimensional report won't cover them.
 
 ## Should you buy a replacement pin or the whole plunger?
 

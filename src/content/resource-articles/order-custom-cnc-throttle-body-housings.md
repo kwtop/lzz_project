@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/machined-parts/gallery/custom-cnc-machined-el
 
 ## Quick Answer
 
-For comparable CNC throttle housing prototype quotes, start with the bare housing and price any hardware, fit trial and calibration separately. Give the shop the finished manufacturing model, a drawing that locates both shaft supports from the working datums, and the exact shaft, plate, bearings and actuator interfaces. An idealized airflow model is not the file to cut from. Before you release a small batch, review a first article in its specified finish and check the shaft and plate in the intended assembly. A mechanical trial does not replace the controls and safety tests for a powered throttle body.
+Ask each shop to quote the bare CNC-machined throttle body housing first. Get separate prices for the hardware, trial fitting and calibration so you can compare the prototype quotes on the same basis. Give the shop the finished manufacturing model, a drawing that locates both shaft supports from the working datums, and the exact shaft, plate, bearings and actuator interfaces. An idealized airflow model is not the file to cut from. Before you release a small batch, review a first article in its specified finish and check the shaft and plate in the intended assembly. A mechanical trial does not replace the controls and safety tests for a powered throttle body.
 
 ## Who should machine the bare throttle housing?
 

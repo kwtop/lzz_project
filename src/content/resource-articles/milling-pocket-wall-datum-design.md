@@ -12,7 +12,7 @@ sources: ["https://help.autodesk.com/cloudhelp/2025/ENU/FCAM/files/GUID-ABFCCC70
 
 ## Quick Answer
 
-Set the CNC milling internal corner radius first, because it caps the cutter diameter: a 3 mm vertical corner allows at most a 6 mm end mill, and that tool then has to reach the full pocket depth with its holder clear of the walls. Where the mating part allows it, open the radius so a stiffer cutter fits. Support thin walls during cutting and inspect them in an agreed state after the clamps come off. Pick datums from the faces and holes that locate the part in your equipment before setting tolerances. Roughness, visible tool marks and fitted sizes after coating each need their own acceptance check.
+Start with the inside corner radius when designing a pocket for CNC milling. A 3 mm radius in a vertical corner limits the end mill to 6 mm in diameter. The cutter still needs to reach the full pocket depth with the holder clear of the walls. Where the mating part allows it, open the radius so a stiffer cutter fits. Support thin walls during cutting and inspect them in an agreed state after the clamps come off. Pick datums from the faces and holes that locate the part in your equipment before setting tolerances. Roughness, visible tool marks and fitted sizes after coating each need their own acceptance check.
 
 ## 3 axis vs 4 axis CNC milling, or turning?
 

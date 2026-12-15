@@ -12,7 +12,7 @@ sources: ["https://www.garrettmotion.com/racing-and-performance/choosing-a-turbo
 
 ## Quick Answer
 
-Set intercooler end tank port orientation from the actual core and the installed charge pipes, with the clamp or release tool in the layout. Where you can reach the chamber and hold its walls, price a billet tank first for a prototype. If a return or undercut hides a critical surface, compare a fabricated tank that leaves it open for cutting and inspection before closure. Specify the alloy and condition for each part; the tank grade does not identify the core or establish a joining method. Once the cooler is joined, recheck the ports and mounts from the core references before treating the assembly as ready for fit or functional testing.
+Use the actual intercooler core and the installed charge pipes to orient the end tank ports. Show where the clamp or release tool goes in the assembly layout. Where you can reach the chamber and hold its walls, price a billet tank first for a prototype. If a return or undercut hides a critical surface, compare a fabricated tank that leaves it open for cutting and inspection before closure. Specify the alloy and condition for each part; the tank grade does not identify the core or establish a joining method. Once the cooler is joined, recheck the ports and mounts from the core references before treating the assembly as ready for fit or functional testing.
 
 ## Which inlet and outlet connections fit the plumbing?
 

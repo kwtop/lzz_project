@@ -12,7 +12,7 @@ sources: ["https://www.bosch-mobility.com/en/solutions/air-management/electronic
 
 ## Quick Answer
 
-Set the throttle bore diameter tolerance from the clearance your actual plate and shaft need through travel, not from the nominal plate size alone. The drawing should locate both shaft supports, the actuator and the flange from the features that position the installed housing. Fit limits apply after finishing, including anodizing or masking. A one-plane calculation works for concentric circles, not for an angled plate sweeping through a tapered bore. Billet is the default for prototypes if the tool and probe reach the features. A casting is worth comparing at the same finished revision once you have a viable blank and quantity.
+Set the throttle bore diameter tolerance around the clearance the actual plate and shaft need throughout their travel. The nominal plate size alone cannot tell you that. The drawing should locate both shaft supports, the actuator and the flange from the features that position the installed housing. Fit limits apply after finishing, including anodizing or masking. For concentric circles, you can calculate the clearance in one section. For an angled plate rotating inside a tapered bore, check the clearance throughout its sweep. Billet is the default for prototypes if the tool and probe reach the features. A casting is worth comparing at the same finished revision once you have a viable blank and quantity.
 
 ## How much clearance does the plate need through travel?
 

@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/capabilities/plastic-machined-parts/", "https
 
 ## Quick Answer
 
-For a short run, machine the parts from rod, tube or plate rather than pay for an injection mold. Compare low-volume CNC plastic machining quotes on the same grade, stock form, setup charge, quantity and inspection work. If your first part needs to prove a fit, include the mating geometry and say whether the shop should measure the piece free, supported or installed, and at what temperature and conditioning. A material certificate identifies the stock and lot; it doesn't verify the finished bore. If the part sees a process fluid or cleaner, check the exact compound at the service concentration, temperature, exposure time and load before ordering a batch.
+For a short run of CNC plastic parts, machining from rod, tube or plate lets you avoid the cost of an injection mold. Compare low-volume CNC plastic machining quotes on the same grade, stock form, setup charge, quantity and inspection work. If your first part needs to prove a fit, include the mating geometry and say whether the shop should measure the piece free, supported or installed, and at what temperature and conditioning. A material certificate identifies the stock and lot; it doesn't verify the finished bore. If the part sees a process fluid or cleaner, check the exact compound at the service concentration, temperature, exposure time and load before ordering a batch.
 
 ## Who can machine an engineering plastic to your drawing?
 

@@ -12,7 +12,7 @@ sources: ["https://www.asme.org/codes-standards/find-codes-standards/b1201-pipe-
 
 ## Quick Answer
 
-For comparable custom threaded fitting quotes, send a section through both mating connections, not just a drawing of the loose adapter. At each end we need the thread designation, the surface that stops the part, the seal and room for a wrench. If you are replacing an old fitting, identify the actual ports before you release the drawing. Use a first article to check fit and clocking before the batch runs. A passing thread gauge does not establish a pressure rating or leak limit. The design authority sets those requirements for the specified assembly; the quote needs to say who will run any required tests.
+What connects to each end of the custom fitting? To get comparable prices, send a section through both mating connections along with the drawing of the adapter itself. At each end we need the thread designation, the surface that stops the part, the seal and room for a wrench. If you are replacing an old fitting, identify the actual ports before you release the drawing. Use a first article to check fit and clocking before the batch runs. A passing thread gauge does not establish a pressure rating or leak limit. The design authority sets those requirements for the specified assembly; the quote needs to say who will run any required tests.
 
 ## How do you order a fitting that mates at both ends?
 

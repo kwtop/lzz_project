@@ -1,6 +1,6 @@
 ## Respuesta rápida
 
-Para comparar cotizaciones de racores roscados a medida, envía junto al plano del adaptador suelto una sección que muestre las dos conexiones acopladas. De cada extremo necesitamos la designación de la rosca, la superficie de tope, el sistema de sellado y el espacio para la llave. Si vas a sustituir un racor antiguo, identifica las bocas de conexión reales antes de aprobar el plano. Comprueba el ajuste y la orientación angular con una primera pieza antes de fabricar el lote. Que la rosca pase el control con calibre no establece una presión nominal ni un límite de fugas. El responsable del diseño fija esos requisitos para el conjunto especificado. La cotización debe indicar quién realizará las pruebas exigidas.
+¿Qué rosca y qué asiento tiene cada extremo? Para cotizar un racor roscado a medida, envía un plano del adaptador y una vista en sección de ambas conexiones acopladas. De cada extremo necesitamos la designación de la rosca, la superficie de tope, el sistema de sellado y el espacio para la llave. Si vas a sustituir un racor antiguo, identifica las bocas de conexión reales antes de aprobar el plano. Comprueba el ajuste y la orientación angular con una primera pieza antes de fabricar el lote. Que la rosca pase el control con calibre no establece una presión nominal ni un límite de fugas. El responsable del diseño fija esos requisitos para el conjunto especificado. La cotización debe indicar quién realizará las pruebas exigidas.
 
 ## ¿Cómo pedir un racor que encaje en ambos extremos?
 
@@ -76,7 +76,7 @@ Como mínimo, los detalles completos de las dos conexiones. El plano aprobado de
 
 ### ¿Puedo pedir unos pocos racores antes de cerrar el diseño?
 
-Sí. Pide un lote piloto según una revisión identificada del plano y deja el resto pendiente hasta conocer los resultados. Para probar el ajuste necesitas las piezas de acoplamiento reales y un acabado que represente bien lo que quieres comprobar. Una prueba con otra aleación o acabado no valida la pieza de producción. Vincula en el informe las piezas medidas o ensayadas con la revisión y las condiciones para saber qué controles afecta un cambio posterior de diseño.
+Sí. Pide un lote piloto según una revisión identificada del plano y deja el resto pendiente hasta conocer los resultados. Para probar el ajuste necesitas las piezas de acoplamiento reales y un acabado que represente bien lo que quieres comprobar. Una prueba con otra aleación o acabado no valida la pieza de producción. Indica en el informe qué revisión del plano y qué condiciones corresponden a cada pieza medida o ensayada. Así sabrás qué controles se verán afectados si cambia el diseño.
 
 ### ¿Puede el taller copiar un adaptador antiguo que parece encajar en la boca?
 

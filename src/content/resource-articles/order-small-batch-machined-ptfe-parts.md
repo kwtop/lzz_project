@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/capabilities/plastic-machined-parts/", "https
 
 ## Quick Answer
 
-Compare small-batch machined PTFE quotes on the exact stock formulation and on the section that seals or slides, not on overall diameter. Virgin and filled PTFE are different materials: glass, carbon, bronze or polyimide fillers change wear, creep and chemical behavior. A ring is usually turned from rod or tube and milled for slots or cross holes when a fixture can support its thin areas. Send the temperature, chemicals and load the part will see. For a close fit, the drawing needs a measurement condition both sides can repeat. An ASTM D4894 callout covers unfilled granular resin, not a filled blank or a finished part.
+When you compare quotes for a small batch of machined PTFE parts, match the exact stock formulation and the geometry of the section that seals or slides. The overall diameter alone tells you too little. Virgin and filled PTFE are different materials: glass, carbon, bronze or polyimide fillers change wear, creep and chemical behavior. A ring is usually turned from rod or tube and milled for slots or cross holes when a fixture can support its thin areas. Send the temperature, chemicals and load the part will see. For a close fit, the drawing needs a measurement condition both sides can repeat. An ASTM D4894 callout covers unfilled granular resin, not a filled blank or a finished part.
 
 ## How should a turned PTFE ring appear on the RFQ?
 

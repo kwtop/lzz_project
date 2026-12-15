@@ -12,7 +12,7 @@ sources: ["https://www.asme.org/getmedia/f22128e5-acad-429d-bc75-0ac4bdffdf44/b4
 
 ## Quick Answer
 
-For comparable billet engine cover prototype quotes, give each shop the actual engine variant, the mounting face and bolt pattern, and the hardware the cover must clear. Price one finished cover first if a fit or appearance decision could change the batch. The shop needs both the visible shape and the pockets underneath; a simple outer contour can hide a second setup. Trial-fit the finished piece with the specified gasket, fasteners and sensors. Approve the appearance separately. If you are replacing a worn cover, use it to reconstruct the drawing, not as permission to copy a bent rim or elongated hole.
+Which components must the billet engine cover clear when installed? Give each shop the exact engine variant and show the mounting face, bolt pattern and hardware that surround the cover when you request a prototype quote. Price one finished cover first if a fit or appearance decision could change the batch. The shop needs both the visible shape and the pockets underneath; a simple outer contour can hide a second setup. Trial-fit the finished piece with the specified gasket, fasteners and sensors. Approve the appearance separately. If you are replacing a worn cover, use it to reconstruct the drawing, not as permission to copy a bent rim or elongated hole.
 
 ## Who should machine your billet engine cover?
 

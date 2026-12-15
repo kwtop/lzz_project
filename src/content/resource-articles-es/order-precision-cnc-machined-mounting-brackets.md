@@ -34,7 +34,7 @@ Si se modifica una lámina de ajuste o se introduce un nuevo pasador de posicion
 
 ## Incluye las posiciones críticas de los agujeros en el informe de primera pieza
 
-El informe dimensional de primera pieza del soporte debe incluir lecturas reales relacionadas con las cotas numeradas del plano. Un sello de aceptación por sí solo es insuficiente. El tamaño final de un agujero de posicionamiento y su ajuste de inserción se comprueban por separado de la posición del agujero del soporte mecanizado respecto a las referencias del plano. Un perno que atraviesa un agujero de paso también necesita una trayectoria libre hasta el elemento de unión. El diámetro no muestra si los elementos de caras distintas están alineados. En una ranura cuentan tanto el ancho útil como la geometría de los extremos. Que el vástago llegue al final no demuestra que la arandela y la herramienta puedan acompañarlo.
+El informe dimensional de primera pieza del soporte debe incluir lecturas reales relacionadas con las cotas numeradas del plano. Un sello de aceptación por sí solo es insuficiente. El tamaño final de un agujero de posicionamiento y su ajuste de inserción se comprueban por separado de la posición del agujero del soporte mecanizado respecto a las referencias del plano. Un perno que atraviesa un agujero de paso también necesita una trayectoria libre hasta el elemento de unión. El diámetro no muestra si los elementos de caras distintas están alineados. En una ranura cuentan tanto el ancho útil como la geometría de los extremos. Aunque el vástago llegue al extremo de la ranura, comprueba que allí haya espacio para la arandela y para maniobrar con la herramienta.
 
 | Elemento | Qué medir o identificar en la primera pieza terminada |
 | --- | --- |

@@ -65,7 +65,7 @@ Cambiar el sentido de perforación desplaza la rebaba de salida. En un racor don
 
 Si una viruta suelta puede obstruir o dañar el equipo, la limpieza de los conductos internos de latón pasa a ser un requisito. Indica al proveedor qué conducto debe revisar, cuándo hacerlo y qué criterio de aceptación aplicar. Un boroscopio es una opción si la sonda llega a la intersección y el proveedor ofrece esa inspección. Si el conjunto terminado necesita una prueba de presión o caudal, especifícala por separado. Nuestra [guía de roscas y sellado de racores](https://www.lzz-cnc.com/resources/technical-guides/choosing-thread-and-seal-requirements-for-machined-fittings/) explica cómo especificar tanto los conductos como sus conexiones.
 
-El recubrimiento puede echar a perder el desbarbado. Es posible que el especialista deba confirmar que el tratamiento no cerró un conducto pequeño ni arrastró residuos de nuevo al interior. Si necesitas recibir la pieza lista para montar, añade un embalaje de protección e indica si la inspección final se hace después del recubrimiento y qué pieza o lote abarca. Una foto del exterior solo muestra el exterior.
+El recubrimiento puede echar a perder el desbarbado. Es posible que el especialista deba confirmar que el tratamiento no cerró un conducto pequeño ni arrastró residuos de nuevo al interior. Si necesitas recibir la pieza lista para montar, añade un embalaje de protección e indica si la inspección final se hace después del recubrimiento y qué pieza o lote abarca. Una foto del exterior no permite comprobar si quedan residuos dentro del conducto.
 
 ## ¿Cómo se rastrea una pieza de latón hasta la norma de su aleación?
 

@@ -12,7 +12,7 @@ sources: ["https://www.carpentertechnology.com/blog/ideas-for-machining-austenit
 
 ## Quick Answer
 
-For a dry-service turned part, 303 is the easiest of 303, 304 and 316L stainless steel to machine, because its added sulfur breaks the chips; the same sulfur costs it corrosion resistance and weldability. For a wetted part, choose between 304 and molybdenum-bearing 316L on the actual fluid, temperature, crevices and cleaning. If the drawing calls for 17-4 PH, name the aging condition, such as H900 or H1150, and the hardness or dimensional checks after treatment. The alloy is only one line on the drawing. Threads need usable engagement, sealing bands need a texture and edge condition, and bearing seats need a size plus a runout check from the working axis.
+For a turned part used in dry conditions, 303 is the easiest of 303, 304 and 316L stainless steel to machine. The added sulfur helps the chips break but reduces corrosion resistance and weldability. For a wetted part, choose between 304 and molybdenum-bearing 316L on the actual fluid, temperature, crevices and cleaning. If the drawing calls for 17-4 PH, name the aging condition, such as H900 or H1150, and the hardness or dimensional checks after treatment. The alloy is only one line on the drawing. Threads need usable engagement, sealing bands need a texture and edge condition, and bearing seats need a size plus a runout check from the working axis.
 
 ## Which features favor 303, 304 or 316L?
 

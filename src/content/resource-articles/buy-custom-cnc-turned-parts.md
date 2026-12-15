@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/capabilities/cnc-turning-service/", "https://
 
 ## Quick Answer
 
-Compare CNC turning quotes for custom parts only when each one names the seats, threads and milled features it includes and how each one will be accepted. Quantity, stock and setup move the price even when the drawing stays the same, so compare totals for the quantity you will really order. If a bearing seat must run true, the quote needs a runout check from its working axis. If a threaded end seals, thread gauging and seal acceptance need separate results. Our turning page gives a 7–14 business-day production and finishing reference after the drawing and order are confirmed. Freight has its own dates.
+Which seats, threads and milled features does each shop include in its CNC turning quote? When you compare prices for custom parts, check how the shop plans to verify each of those features. Quantity, stock and setup move the price even when the drawing stays the same, so compare totals for the quantity you will really order. If a bearing seat must run true, the quote needs a runout check from its working axis. If a threaded end seals, thread gauging and seal acceptance need separate results. Our turning page gives a 7–14 business-day production and finishing reference after the drawing and order are confirmed. Freight has its own dates.
 
 ## Who should make your turned parts?
 

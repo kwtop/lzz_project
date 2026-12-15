@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/capabilities/plastic-machined-parts/", "https
 
 ## Quick Answer
 
-Quote a machined acetal wear part against three things: the exact grade on the drawing, the surface it slides on and the clearance it still needs at the end of the stroke. When you compare machined acetal wear part quotes, expect blank, setup and inspection cost even on a simple guide, so give every shop the same quantities. A small batch should arrive with a stock lot record tied to the parts. Turned bores and guides are accepted in a stated condition: free, supported or installed. The exception to watch is "equivalent" POM from another producer, which is a material change and needs your written approval first.
+To quote a machined acetal wear part, the shop needs three details from you. State the exact grade on the drawing, identify the surface the part slides on and give the clearance it still needs at the end of the stroke. When you compare machined acetal wear part quotes, expect blank, setup and inspection cost even on a simple guide, so give every shop the same quantities. A small batch should arrive with a stock lot record tied to the parts. Turned bores and guides are accepted in a stated condition: free, supported or installed. The exception to watch is "equivalent" POM from another producer, which is a material change and needs your written approval first.
 
 ## How to source an acetal part made to your drawing
 
@@ -26,7 +26,7 @@ Unclear drawings get resolved one way or another, and you want to know which way
 
 When an order starts from a worn sample, rebuild the geometry from the mating part and the original dimensions, not from the worn contact face. The sample still shows orientation, key shapes and where damage repeats. Copy the worn face and the new part looks right on the bench, restores the old clearance error and wears out the same way.
 
-If you need custom Delrin machined parts, plenty of shops offer acetal CNC machining services and can cut the shape from approved stock. The quotes worth comparing come from shops that asked about the counterface and the operating load, because those two decide what the first trial has to prove.
+If your drawing calls for a custom machined Delrin part, many CNC shops can cut the shape from approved acetal stock. The quotes worth comparing come from shops that asked about the counterface and the operating load, because those two decide what the first trial has to prove.
 
 ## What changes the price of a Delrin prototype?
 

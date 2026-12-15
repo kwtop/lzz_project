@@ -1,10 +1,10 @@
 ## Respuesta rápida
 
-Compara cotizaciones de torneado CNC a medida solo cuando cada una especifique qué asientos, roscas y elementos fresados incluye y cómo se aceptará cada uno. La cantidad, el material de partida y el montaje afectan al precio aunque el plano no cambie. Compara los totales para la cantidad que realmente vas a pedir. Si un asiento de rodamiento debe girar sin desviaciones, la cotización debe incluir el control de oscilación respecto a su eje funcional. Si un extremo roscado debe sellar, el control de la rosca con calibre y la aceptación del sellado necesitan resultados separados. Nuestra página de torneado indica un plazo orientativo de 7–14 días hábiles para producción y acabado tras confirmar el plano y el pedido. El transporte tiene sus propios plazos.
+Compara cotizaciones de torneado CNC a medida solo cuando cada una especifique qué asientos, roscas y elementos fresados incluye y cómo se aceptará cada uno. La cantidad, el material de partida y el montaje afectan al precio aunque el plano no cambie. Compara los totales para la cantidad que realmente vas a pedir. Si un asiento de rodamiento debe girar sin desviaciones, la cotización debe incluir el control de descentramiento respecto a su eje funcional. Si un extremo roscado debe sellar, el control de la rosca con calibre y la aceptación del sellado necesitan resultados separados. Nuestra página de torneado indica un plazo orientativo de 7–14 días hábiles para producción y acabado tras confirmar el plano y el pedido. El transporte tiene sus propios plazos.
 
 ## ¿A quién conviene encargar tus piezas torneadas?
 
-Elige un taller cuya cotización identifique los asientos de rodamiento terminados, las roscas y los resultados de inspección de los que depende tu ensamble. Las mejores ofertas van un paso más allá e identifican el hombro, el ancho de contacto y el muñón que determinan la posición de cada pieza. Envíanos la referencia del rodamiento que se va a montar y revisaremos esas cotas al preparar la cotización.
+Elige un taller cuya cotización identifique los asientos de rodamiento terminados, las roscas y los resultados de inspección que necesitas para el montaje. Una oferta detallada también debería identificar el hombro, el ancho de contacto y el muñón que determinan la posición de cada pieza. Envíanos la referencia del rodamiento que se va a montar y revisaremos esas cotas al preparar la cotización.
 
 Es fácil averiguar si el taller puede tornear ese tamaño y material. Lo difícil es saber si puede mantener la medida en toda la longitud funcional, dejar un hombro en su posición y comprobar ambos requisitos después del tratamiento. Si el proveedor no puede explicar cómo establecerá el eje del conjunto, solo está cotizando una forma redonda y tú asumes el resto del riesgo.
 
@@ -29,7 +29,7 @@ Toda cotización de torneado tiene dos componentes, la preparación que se reali
 | ¿Qué preparación es fija? | Programa, dispositivo o mordazas, compra de herramientas y alcance del informe de primera pieza |
 | ¿Qué se repite por pieza? | Material, torneado, operaciones secundarias, acabado y cada control exigido |
 | ¿Se puede reutilizar la preparación? | Revisión, disponibilidad de la máquina o del dispositivo, almacenamiento y cantidad prevista |
-| ¿Qué estado final se cotizó? | Tratamiento superficial, referencia para controlar la oscilación, resultados con calibres y embalaje |
+| ¿Qué estado final se cotizó? | Tratamiento superficial, referencia para controlar el descentramiento, resultados con calibres y embalaje |
 | ¿Hasta dónde llega la entrega? | Lugar especificado, fecha de despacho o llegada y responsable del transporte y de los documentos aduaneros |
 
 Las barras, los tubos, las piezas forjadas y las piezas en bruto suministradas por el cliente tienen distintas condiciones de compra y mecanizado. Para abrir un agujero grande en una barra maciza hay que retirar más material y cuesta más evacuar las virutas. El tubo ahorra esa retirada, pero el operario debe comprobar el espesor de pared y la concentricidad antes de comprometerse a lograr el mismo espesor final. La disponibilidad del grado exacto puede afectar más al plazo que al precio. Nuestra [guía de costos de mecanizado CNC](https://www.lzz-cnc.com/resources/ordering/cnc-machining-cost-factors/) relaciona la elección del material con las operaciones y los trabajos de aceptación posteriores.
@@ -38,7 +38,7 @@ Separa en cada cotización los equipos específicos de la preparación habitual.
 
 ## ¿Acepta el taller tornear una sola pieza o un lote pequeño?
 
-Sí. Cotizamos desde 1 pieza. Con el diseño definido, encargar el torneado CNC de una sola pieza te permite resolver pronto una duda de ajuste o acceso. Si hay que comprar material, programar o preparar un montaje especial, todo ese costo recae en la única pieza. Adapta la inspección a lo que debe demostrar la primera pieza. Una prueba de montaje por sí sola deja sin resolver la profundidad de una rosca o la oscilación de la pieza instalada.
+Sí. Cotizamos desde 1 pieza. Con el diseño definido, encargar el torneado CNC de una sola pieza te permite resolver pronto una duda de ajuste o acceso. Si hay que comprar material, programar o preparar un montaje especial, todo ese costo recae en la única pieza. Adapta la inspección a lo que debe demostrar la primera pieza. Una prueba de montaje por sí sola deja sin resolver la profundidad de una rosca o el descentramiento de la pieza instalada.
 
 En el torneado CNC de lotes pequeños, todas las piezas parten del mismo material, plano y acabado, salvo que decidas otra cosa. Si la primera pieza es una muestra para revisión, identifica cuáles deben esperar la aprobación, marca la muestra para distinguirla del lote aún sin aprobar e incluye la revisión en su informe. Nuestra [comparación entre prototipos y lotes pequeños](https://www.lzz-cnc.com/resources/ordering/prototype-vs-small-batch-cnc/) detalla qué se conserva desde la primera aprobación hasta un pedido que se pueda repetir.
 
@@ -60,19 +60,19 @@ Encarga a un solo proveedor la responsabilidad de esas operaciones, aunque utili
 
 Tu equipo de recepción también puede necesitar una marca de identificación en una superficie permitida. Una marca cerca de una junta o sobre una rosca expuesta altera el estado de entrega. Si varias versiones se parecen, señala en el plano dónde va la marca y vincula la etiqueta al material y al lote. Cotizamos el marcado y su verificación junto con el resto del mecanizado.
 
-## ¿Cómo se comprueba la oscilación de las piezas recibidas?
+## ¿Cómo se comprueba el descentramiento de las piezas recibidas?
 
-Gira el eje de la pieza alrededor del eje de referencia indicado en el plano y lee el comparador sobre la superficie funcional. La lectura de oscilación solo tiene sentido vinculada a ese eje. En el plano de una pieza torneada por CNC, la tolerancia de oscilación puede ser circular, si se aplica sección por sección, o total, si abarca toda la superficie controlada. Una lectura de diámetro no demuestra el cumplimiento de ninguna de las dos.
+Gira el eje de la pieza alrededor del eje de referencia indicado en el plano y lee el comparador sobre la superficie funcional. La lectura de descentramiento solo tiene sentido vinculada a ese eje. En el plano de una pieza torneada por CNC, la tolerancia de descentramiento puede ser circular, si se aplica sección por sección, o total, si abarca toda la superficie controlada. Una lectura de diámetro no demuestra el cumplimiento de ninguna de las dos.
 
-Un eje puede parecer redondo y aun así presentar un asiento que se mueve bajo el comparador porque está descentrado respecto al eje funcional. Sujetar la pieza por un diámetro exterior cómodo puede ocultar parte de ese movimiento o producir uno aparente. Indica en el plano la referencia funcional, por ejemplo dos asientos de rodamiento. Nuestra [guía de ajustes y oscilación](https://www.lzz-cnc.com/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/) muestra la relación entre el eje funcional y el montaje de medición.
+Un eje puede parecer redondo y aun así presentar un asiento que se mueve bajo el comparador porque está descentrado respecto al eje funcional. Sujetar la pieza por un diámetro exterior cómodo puede ocultar parte de ese movimiento o producir uno aparente. Indica en el plano la referencia funcional, por ejemplo dos asientos de rodamiento. Nuestra [guía de ajustes y descentramiento](https://www.lzz-cnc.com/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/) muestra la relación entre el eje funcional y el montaje de medición.
 
 El método debe poder reproducirse después del envío. Una lectura en el husillo de la máquina aprovecha la sujeción de producción. En recepción, el montaje entre puntos, un dispositivo funcional u otro sistema acordado deben reproducir lo exigido por el plano. Si el inspector registra los apoyos, los puntos de contacto, el estado de la pieza y el instrumento, una discrepancia entre nuestras lecturas y las tuyas se puede investigar en una hora y evitar una semana de discusiones.
 
-Un informe de inspección de torneado CNC debe identificar el elemento, las unidades, el límite, la lectura obtenida y la muestra o el número de serie. «Oscilación conforme» solo basta si el contrato no exige más. Para ejes que mantienen una holgura a lo largo de varios componentes montados en línea, te conviene disponer de lecturas fechadas y comparadas con el límite. Antes de firmar el pedido, acuerda cómo correlacionar nuestro método con el tuyo.
+Un informe de inspección de torneado CNC debe identificar el elemento, las unidades, el límite, la lectura obtenida y la muestra o el número de serie. «Descentramiento conforme» solo basta si el contrato no exige más. Para ejes que mantienen una holgura a lo largo de varios componentes montados en línea, te conviene disponer de lecturas fechadas y comparadas con el límite. Antes de firmar el pedido, acuerda cómo correlacionar nuestro método con el tuyo.
 
 Si en recepción detectas un incumplimiento, conserva la pieza junto a su lote y compara la revisión del plano, los apoyos y las condiciones de medición de ambas partes. Repetir el control con el método acordado te permitirá decidir cómo proceder. En nuestro [proceso de pedido](https://www.lzz-cnc.com/about/how-we-work/) definimos contigo los informes, la revisión y la gestión de piezas no conformes.
 
-## ¿Se pueden enviar las piezas roscadas con los resultados de los calibres?
+## ¿Se pueden enviar las piezas junto con los resultados de la verificación de las roscas con calibre?
 
 Sí, si la cotización incluye ese control. Para inspeccionar la rosca de una pieza torneada por CNC, indica la serie, la medida, el paso, la clase o designación de tolerancia y la longitud de acoplamiento o de rosca completa que corresponda. Como indica nuestra página de torneado, las roscas NPT, BSPT y métricas tienen especificaciones y calibres propios. La [norma de calibres B1.2](https://www.asme.org/codes-standards/find-codes-standards/b1-2-gages-gaging-unified-inch-screw-threads) de ASME cubre el control de roscas unificadas en pulgadas. Otras formas de rosca requieren su propia norma de aceptación. El calibre, la revisión del plano y la muestra o el lote quedan así vinculados al elemento aceptado.
 
@@ -96,9 +96,9 @@ No, salvo que el proveedor lo cotice para esa cantidad, montaje e inspección. E
 
 Sí, si su sistema de sujeción conserva la referencia requerida entre operaciones. Un proveedor que realiza tanto torneado como fresado puede cotizar la pieza completa. El plano sitúa las caras planas, los agujeros transversales y las intersecciones respecto a los elementos que importan en el montaje. Averigua cómo recupera el taller el eje y la posición angular y cómo verifica esa relación en la pieza terminada. Los trabajos externos se incluyen en el mismo pedido.
 
-### ¿Debo medir la oscilación de cualquier eje sobre un bloque en V?
+### ¿Debo medir el descentramiento de cualquier eje sobre un bloque en V?
 
-No. Para medir la oscilación se gira la pieza alrededor del eje de referencia especificado y se registra la variación del comparador sobre la superficie funcional. Un bloque en V sirve para ciertas configuraciones de referencias. Otras requieren un montaje entre puntos, un dispositivo funcional u otros equipos. El informe identifica la referencia, el montaje, el punto de palpado y el resultado. Medir sobre un apoyo desgastado o una superficie descentrada respecto al eje funcional da una idea equivocada de la pieza montada.
+No. Para medir el descentramiento se gira la pieza alrededor del eje de referencia especificado y se registra la variación del comparador sobre la superficie funcional. Un bloque en V sirve para ciertas configuraciones de referencias. Otras requieren un montaje entre puntos, un dispositivo funcional u otros equipos. El informe identifica la referencia, el montaje, el punto de palpado y el resultado. Medir sobre un apoyo desgastado o una superficie descentrada respecto al eje funcional da una idea equivocada de la pieza montada.
 
 ### ¿Se puede enviar el informe de control de roscas con calibre antes de despachar las piezas?
 
@@ -112,7 +112,7 @@ Sí, si el pedido aceptado incluye el control y el informe. Indica la rosca y el
 - [LZZ Precision, prototipo frente a lote pequeño de mecanizado CNC](https://www.lzz-cnc.com/resources/ordering/prototype-vs-small-batch-cnc/)
 - [LZZ Precision, cómo empezar a partir de una muestra](https://www.lzz-cnc.com/capabilities/starting-with-a-sample/)
 - [LZZ Precision, selección del proceso CNC](https://www.lzz-cnc.com/resources/technical-guides/cnc-process-selection/)
-- [LZZ Precision, cómo especificar ajustes y oscilación en piezas torneadas](https://www.lzz-cnc.com/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/)
+- [LZZ Precision, cómo especificar ajustes y descentramiento en piezas torneadas](https://www.lzz-cnc.com/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/)
 - [LZZ Precision, cómo trabajamos](https://www.lzz-cnc.com/about/how-we-work/)
 - [ASME, B1.2, calibres y control de roscas unificadas en pulgadas](https://www.asme.org/codes-standards/find-codes-standards/b1-2-gages-gaging-unified-inch-screw-threads)
 - [LZZ Precision, solicitar una cotización](https://www.lzz-cnc.com/quote/)

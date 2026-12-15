@@ -1,6 +1,6 @@
 ## Respuesta rápida
 
-Para comparar cotizaciones de prototipos de aislantes de plástico mecanizados, pide precio por una pieza fabricada con el grado de material y el plano aprobados. Pruébala con todos los elementos del montaje real. Si solo necesitas averiguar si hay espacio para montarla, puedes pedir una muestra más económica. Identifícala para que nadie la confunda con el material aprobado ni la use como probeta. Representa el conductor, las arandelas y las barreras en un mismo corte e indica qué cotas se exigen después del apriete. Acuerda las condiciones de medición y conserva la identificación del lote de material junto con la pieza. Si el equipo requiere aceptación eléctrica, el ingeniero responsable del producto tendrá que especificar por separado el ensayo de la pieza terminada o del conjunto.
+Pide a cada taller un precio por un solo prototipo de aislante de plástico mecanizado, hecho con el grado y el plano aprobados. Usa esa pieza para comprobar el ajuste con todos los elementos del montaje real. Si solo necesitas averiguar si hay espacio para montarla, puedes pedir una muestra más económica. Identifícala para que nadie la confunda con el material aprobado ni la use como probeta. Representa el conductor, las arandelas y las barreras en un mismo corte e indica qué cotas se exigen después del apriete. Acuerda las condiciones de medición y conserva la identificación del lote de material junto con la pieza. Si el equipo requiere aceptación eléctrica, el ingeniero responsable del producto tendrá que especificar por separado el ensayo de la pieza terminada o del conjunto.
 
 ## ¿Quién puede mecanizar el aislante según tu plano?
 
@@ -88,7 +88,7 @@ La ficha técnica del material indica un resultado o valor típico obtenido con 
 
 ### ¿Cómo comparo las mediciones del proveedor con las de recepción?
 
-Reproduce el acondicionamiento, los apoyos, el método de medición y los puntos especificados. La temperatura o la humedad durante el transporte pueden modificar una lectura, al igual que una fuerza de contacto inadecuada al medir una pared delgada. Si el plano exige una medida en montaje, usa también la contraparte y las condiciones de apriete aprobadas. Conserva los resultados originales y los de la repetición para investigar cualquier diferencia.
+Reproduce el acondicionamiento, los apoyos, el método de medición y los puntos especificados. La temperatura o la humedad durante el transporte pueden modificar una lectura, al igual que una fuerza de contacto inadecuada al medir una pared delgada. Si el plano exige medir el aislante una vez montado, utiliza la pieza de acoplamiento aprobada y respeta las condiciones de apriete especificadas. Conserva los resultados originales y los de la repetición para investigar cualquier diferencia.
 
 ## Fuentes
 

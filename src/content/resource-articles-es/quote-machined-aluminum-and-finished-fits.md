@@ -74,7 +74,7 @@ El informe de acabado cubre otra etapa. Vincula el acabado especificado y su lot
 
 ## ¿Qué dimensiones necesitan un control después del acabado?
 
-Toda cota que determine el ajuste o montaje de la pieza entregada se comprueba en el estado final. Esas dimensiones del aluminio mecanizado después del acabado deben figurar en el informe de liberación. Los controles previos al acabado ayudan al operario a confirmar cuánto material se ha retirado, el tamaño y la forma antes de la siguiente operación. El anodizado u otro acabado modifica después la superficie o el estado en que se mide. El pedido indica qué informe cierra la aceptación y qué resultados sirven solo para controlar el proceso.
+Toda cota que determine el ajuste o montaje de la pieza entregada se comprueba en el estado final. El informe de liberación debe incluir los valores de esas cotas, medidos en las piezas de aluminio después del acabado. Los controles previos al acabado ayudan al operario a confirmar cuánto material se ha retirado, el tamaño y la forma antes de la siguiente operación. El anodizado u otro acabado modifica después la superficie o el estado en que se mide. El pedido indica qué informe cierra la aceptación y qué resultados sirven solo para controlar el proceso.
 
 Al inspeccionar la planitud de una pieza de aluminio mecanizada por CNC, se puede comprobar un panel sobre sus apoyos funcionales o en un estado libre definido. Un agujero de una carcasa puede medirse sobre el recubrimiento, en la zona enmascarada o después de una última operación. Si el panel se mueve al soltarlo o después de otro proceso, anota el apoyo y el estado junto al resultado. Sin esa nota, un inspector de recepción que use otro dispositivo puede obtener una cifra distinta y rechazar una pieza conforme.
 

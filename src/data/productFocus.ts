@@ -118,7 +118,7 @@ const focusBySource: Record<string, PartFocus> = {
  P07: {
   metaDescription: 'Custom turned fittings, connectors, sleeves and flanges. Define the mating thread, bore fit, locating face and any separately specified seal interface.',
   summary: 'Fittings, sleeves, shafts and flanges with mating threads, shoulders and sealing faces.',
-  lead: 'A locating shoulder can set how far a turned fitting seats, independently of the face or groove that seals it.',
+  lead: 'A locating shoulder can set the depth at which a turned fitting seats. The face or groove that forms the seal can have its own requirements.',
   featureHeading: 'Thread fit and seal geometry',
   featureIntro: 'The thread standard and engagement tell us how the fitting screws together. To see where it seals, we also need the seal profile, the mating bore or shaft and the face that stops the fitting.',
   processHeading: 'Internal tool reach and external wrench access',
@@ -147,7 +147,7 @@ const focusBySource: Record<string, PartFocus> = {
  P09: {
   metaDescription: 'CNC machining for structural and visible components. Coordinate mounting bores, bolt patterns, outer contours and material-compatible finishes.',
   summary: 'Mounting components that combine functional bores and bolt holes with visible contours and finished surfaces.',
-  lead: 'With the mounting bores locating the part, we can finish the visible contour to the cosmetic standard you set.',
+  lead: 'We locate the part by its mounting bores, then machine the visible contour to meet your stated appearance requirements.',
   featureHeading: 'Mounting geometry and visible contours',
   featureIntro: 'An edge that carries a load can lose its shape during polishing or engraving. The drawing should identify the bearing surfaces and how much material may be removed at each edge.',
   processHeading: 'Fixture marks on visible faces',
@@ -161,7 +161,7 @@ const focusBySource: Record<string, PartFocus> = {
  P10: {
   metaDescription: 'Small turned shafts and sleeves with internal and external features. Review bore access, thread ends, cross-holes and measurement of recessed interfaces.',
   summary: 'Small shafts and sleeves with internal and external features that need coordinated tool and gauge access.',
-  lead: 'A clear approach from each end gives cutters and gauges room to reach recessed steps in small shafts and sleeves.',
+  lead: 'Leave enough access from both ends of a small shaft or sleeve. The cutting tools and gauges need room to reach the recessed steps.',
   featureHeading: 'Entry diameter and recessed features',
   featureIntro: 'The entry diameter tells us little about the far end of a bore. A longitudinal section reveals the full depth, grooves and undercuts, including where cross-holes break through.',
   processHeading: 'Chip clearance and repeat setups',
@@ -189,7 +189,7 @@ const focusBySource: Record<string, PartFocus> = {
  P12: {
   metaDescription: 'CNC machining for aluminum intercooler prototype components. Define the core, end sections, machined connections and joining and test responsibilities.',
   summary: 'Machined end sections and connections for finned intercooler assemblies. Tell us who supplies the core and does the joining.',
-  lead: 'Machined end sections give a finned intercooler core the ports and mounting faces it needs to fit the vehicle.',
+  lead: 'On a finned intercooler core, the machined end sections position the ports and mounting faces to fit the vehicle.',
   featureHeading: 'Who supplies what in the assembly',
   featureIntro: "The joint between the core and end tanks determines how we inspect the assembly. Before quoting, we agree which parts we machine, which we buy and which you supply, right down to the fasteners.",
   processHeading: 'Which faces to machine after joining',
@@ -246,7 +246,7 @@ const focusBySource: Record<string, PartFocus> = {
  P16: {
   metaDescription: 'CNC machining for billet aluminum intake-manifold components. Coordinate curved runners, injector seats, fuel-rail interfaces and mounting flanges.',
   summary: 'Curved intake runners, injector locations and fuel-rail mounts defined in one assembly model.',
-  lead: 'The fuel rail should bolt into place without pushing the injectors sideways. We machine the injector seats and rail mounts from the same assembly model.',
+  lead: 'We machine the injector seats and fuel rail mounts from the same assembly model. This keeps the mounting points aligned so the rail can bolt into place without pushing the injectors sideways.',
   featureHeading: 'Runners and injector seats in one model',
   featureIntro: 'The assembly datums locate the runner ends and flange bolt patterns. If the manifold carries injectors or a fuel rail, their seats, axes and installation clearances need dimensions in the same model.',
   processHeading: 'When a curved runner must be split',
@@ -288,7 +288,7 @@ const focusBySource: Record<string, PartFocus> = {
  P19: {
   metaDescription: 'CNC turning and milling for flanged component assemblies. Define central bores, flange faces, mounting holes and the supplied component list.',
   summary: 'Flanged turned components with handles, fasteners and shared bore and face datums.',
-  lead: 'The bodies, handles and fasteners need to line up when the assembly comes together. We machine the parts from common references on the bore and flange.',
+  lead: 'We use common bore and flange datums to machine the mating features so the bodies, handles and fasteners line up during assembly.',
   featureHeading: 'Fits on the drawings, hardware in the parts list',
   featureIntro: 'The parts list covers bodies, flanges, handles and fasteners. We use the drawings to identify mating fits, the orientation of each component and any working features hidden once the unit is assembled.',
   processHeading: 'Live tooling and checks after assembly',
@@ -344,7 +344,7 @@ const focusBySource: Record<string, PartFocus> = {
  P23: {
   metaDescription: 'CNC machining for cast housings with projecting connections. Define connection axes, hidden bores, blank allowance and sample-to-drawing requirements.',
   summary: 'Circular cast housings with projecting connections and machined internal and external mating faces.',
-  lead: 'Each projecting connection sits at a different point on the housing. Clamping the main body leaves room to approach each one at the angle on the drawing.',
+  lead: 'The projecting connections are at different points on the housing. With the main body clamped, the cutter has room to reach each connection at the angle specified on the drawing.',
   featureHeading: 'Threads and seal faces at each connection',
   featureIntro: 'The housing datums locate each connection axis and end face. For a hidden bore or passage, a section view lets us see the thread, the mating fit and where the joint seals.',
   processHeading: 'From a sample to an approved setup',

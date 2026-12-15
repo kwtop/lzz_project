@@ -44,7 +44,7 @@ La configuración que apruebes será la referencia para el siguiente lote peque�
 
 ## ¿Quién talla los dientes y qué deben mostrar los informes?
 
-Si encargas el engranaje terminado, sigue primero el recorrido del agujero y la cara de apoyo por las etapas de tallado, tratamiento e inspección. El taller debe explicar cómo asegura la posición final del dentado respecto al eje del agujero, incluso cuando distintas empresas terminan el agujero y los dientes. Si propone un proceso nuevo, pide ver un informe de un engranaje de geometría y precisión comparables antes de confiarle la pieza.
+Si encargas el engranaje terminado, comprueba primero cómo se tratan el agujero y la cara de apoyo en cada etapa del tallado, el tratamiento y la inspección. El taller debe explicar cómo asegura la posición final del dentado respecto al eje del agujero, incluso cuando distintas empresas terminan el agujero y los dientes. Si propone un proceso nuevo, pide ver un informe de un engranaje de geometría y precisión comparables antes de confiarle la pieza.
 
 La documentación del material debe corresponder al material que realmente se utilizó. Un certificado de fábrica con el grado correcto no identifica el engranaje entregado si no hay forma de vincularlo a la colada o al lote de tu pedido. Conviene resolverlo antes de iniciar una serie corta, sobre todo si se utiliza material de un distribuidor o un sobrante autorizado. El informe del proceso debe identificar la pieza o el lote tratado y recoger la dureza, la profundidad de capa y los demás controles exigidos en el plano.
 

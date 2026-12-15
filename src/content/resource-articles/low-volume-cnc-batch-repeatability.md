@@ -12,7 +12,7 @@ sources: ["https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc21.htm"]
 
 ## Quick Answer
 
-You keep CNC batch dimensional repeatability across releases with a stable fixture, gauge, stock specification and released drawing. When a bore moves late in a repeat run, you find the cause quickly only if earlier readings were taken from the same datum and in the same finish state. Record the part and lot at the agreed points, including what changed after a tool or material-lot change. A repeat order with a new drawing, finish shop or form of stock usually needs a fresh check. Tie the packaging to the lot and protect the working features, so the accepted parts arrive in the condition the report describes.
+To keep dimensions consistent from one CNC batch to the next, use the same fixture, gauge, stock specification and released drawing. When a bore moves late in a repeat run, you find the cause quickly only if earlier readings were taken from the same datum and in the same finish state. Record the part and lot at the agreed points, including what changed after a tool or material-lot change. A repeat order with a new drawing, finish shop or form of stock usually needs a fresh check. Tie the packaging to the lot and protect the working features, so the accepted parts arrive in the condition the report describes.
 
 ## When the repeat order should stay machined
 

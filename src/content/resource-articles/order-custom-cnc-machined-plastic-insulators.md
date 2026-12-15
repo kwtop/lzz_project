@@ -12,7 +12,7 @@ sources: ["https://webstore.iec.ch/en/publication/1101"]
 
 ## Quick Answer
 
-For comparable machined plastic insulator prototype quotes, price one piece from the approved grade and drawing for a fit check in the actual mounting stack. If all you need is a trial for assembly access, you can price a cheaper fit sample, but label it so it isn't used as the approved material or test specimen. Show the conductor, washers and barriers on the same section and state which dimensions apply after fastening. Agree on the measurement condition and keep the stock lot with the part. If your equipment needs electrical acceptance, your product engineer must specify the test for the finished part or assembly separately.
+What will the first machined plastic insulator need to fit? For a comparable prototype quote, ask for one piece in the approved grade, made to the approved drawing for a trial with the actual mounting stack. If all you need is a trial for assembly access, you can price a cheaper fit sample, but label it so it isn't used as the approved material or test specimen. Show the conductor, washers and barriers on the same section and state which dimensions apply after fastening. Agree on the measurement condition and keep the stock lot with the part. If your equipment needs electrical acceptance, your product engineer must specify the test for the finished part or assembly separately.
 
 ## Who can machine the insulator from your drawing?
 

@@ -12,7 +12,7 @@ sources: ["https://www.sandvik.coromant.com/en-us/knowledge/general-turning/inte
 
 ## Quick Answer
 
-CNC turning of deep bores is limited by how far the boring bar sticks out past its support and by what fits through the narrowest entrance. Each extra bar diameter of reach costs stiffness, so open the entry wherever the design allows a thicker bar. A bar that reaches the seat still needs room to cut, withdraw and carry chips out. Give the working diameter, shoulder, seal track and locating axis separate requirements so each is measured on its own. For a thin sleeve, agree the support and temperature for inspection, because a bore that fits in the chuck can move on release, after finishing or when pressed into its housing.
+CNC turning of deep bores is limited by how far the boring bar sticks out past its support and by what fits through the narrowest entrance. The boring bar loses stiffness each time the overhang increases by another bar diameter. Enlarge the entry where the design permits a thicker bar. A bar that reaches the seat still needs room to cut, withdraw and carry chips out. Give the working diameter, shoulder, seal track and locating axis separate requirements so each is measured on its own. For a thin sleeve, agree the support and temperature for inspection, because a bore that fits in the chuck can move on release, after finishing or when pressed into its housing.
 
 ## When should the lathe mill the extra feature?
 

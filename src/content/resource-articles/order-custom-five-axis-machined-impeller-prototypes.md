@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/capabilities/5-axis-cnc-machining/", "https:/
 
 ## Quick Answer
 
-For comparable five-axis impeller prototype quotes, send a controlled STEP model and a drawing that calls out the stock, hub fits, blade surfaces, and inspection after finishing. Start with one part for dimensional inspection and fit. If a shroud blocks access to the blade roots, settle how the shop will cut and inspect those surfaces before you order. Ask for hub measurements and blade thickness at named sections in the model. If you need balancing or a running test, price each separately against the specified rotor build and acceptance criteria. A fit approval releases only what you checked on that part.
+Give each shop the same revision-controlled STEP model when you request a quote for a five-axis machined impeller prototype. Use the drawing to specify the stock, hub fits, blade surfaces and inspection after finishing. Start with one part for dimensional inspection and fit. If a shroud blocks access to the blade roots, settle how the shop will cut and inspect those surfaces before you order. Ask for hub measurements and blade thickness at named sections in the model. If you need balancing or a running test, price each separately against the specified rotor build and acceptance criteria. A fit approval releases only what you checked on that part.
 
 ## Where can you order a five-axis machined impeller?
 
@@ -80,7 +80,7 @@ Whoever does the balance work needs the mounting method, required build and fini
 
 For a functional test, the equipment designer supplies the casing, fluid, and setup requirements or approves an equivalent rig. They also set the outcomes and limits, such as head and flow at stated conditions, and assign a qualified test owner. A balance report gives residual unbalance for the reported build; it doesn't measure operating vibration, rotor response, or pump performance in the assembly. When you compare five-axis impeller prototype quotes, look for a separate price and a named provider for each test you want included.
 
-Send us the model, drawing, material condition, and quantities, with the first-piece hold and reports you need. Tell us where the prototype goes next, including any work you'll send to another provider. We'll review the machining route and quote the work we can take on. Before shipping, agree how the bore, edges, and finish will be protected and which dimensional or test paperwork goes with each part.
+Send us the model, drawing, material condition and quantities. List the reports you need and say if we should wait for your approval of the first piece before machining the rest. Tell us where the prototype goes next, including any work you'll send to another provider. We'll review the machining route and quote the work we can take on. Before shipping, agree how the bore, edges, and finish will be protected and which dimensional or test paperwork goes with each part.
 
 ## Frequently Asked Questions
 

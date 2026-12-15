@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/capabilities/cnc-milling-service/", "https://
 
 ## Quick Answer
 
-Compare custom CNC milling quotes only when each one names the stock, the number of setups, the finishing and the inspection of the features your assembly depends on. A hole pattern is cheap to cut and expensive to place from a mounting face on the far side of the part, so the setup count often explains most of the gap between two prices. Send the drawing, matching CAD, quantity and finished condition. Order a first part to check the bore, threads and mounting pattern before you release a batch. We quote from one piece, and the quotation fixes the work and inspection for the drawing revision you order.
+When you compare quotes for custom CNC milling, make sure each shop quotes the same starting stock, number of setups and finishing operations. Each quote should also explain how the shop will inspect the features your assembly depends on. A hole pattern is cheap to cut and expensive to place from a mounting face on the far side of the part, so the setup count often explains most of the gap between two prices. Send the drawing, matching CAD, quantity and finished condition. Order a first part to check the bore, threads and mounting pattern before you release a batch. We quote from one piece, and the quotation fixes the work and inspection for the drawing revision you order.
 
 ## Who can make a milled part to your drawing?
 
@@ -22,13 +22,13 @@ Show the shop more than the outline of a block: the face the part sits on, the l
 
 We make custom parts in Hangzhou and review drawings for pockets, flat faces, bores, hole patterns and features on several sides. Our [CNC milling service](https://www.lzz-cnc.com/capabilities/cnc-milling-service/) gives a reference of ±0.01 mm for selected features, with a minimum order of 1 piece. That reference depends on the part, setup and measurement method. The quotation lists which limits we accept on your drawing, including any feature we will measure after finishing.
 
-One comparable part teaches you more than a list of machine brands. Our [prismatic component study](https://www.lzz-cnc.com/machined-parts/machining-examples/milling-prismatic-components/) shows faces, recesses and bores on blocks whose working features need more than one outside measurement. Use it to ask a shop how it supports the blank and keeps related features in place. A photo explains access; the accepted drawing and the inspection decide whether your part fits.
+One comparable part teaches you more than a list of machine brands. Our [prismatic component study](https://www.lzz-cnc.com/machined-parts/machining-examples/milling-prismatic-components/) shows faces, recesses and bores on blocks whose working features need more than one outside measurement. Use it to ask a shop how it supports the blank and keeps related features in place. A photo can show which faces the cutter can reach. Use the accepted drawing and inspection results to decide whether the part will fit.
 
 Your inquiry should name the stock grade and condition, quantity, mating part and any required report or finish. It should also say which changes you allow. A larger corner radius deep in a pocket is often harmless, while moving a locating bore by the same distance ruins the installation. Once the design owner marks what is fixed, we price an agreed change as a separate option.
 
 If you have a released drawing and a separate assembly sketch, send both and label what each is for. The shop makes and checks the part from the drawing. The sketch shows where a fastener, lid or sensor has to pass, which is easy to miss otherwise. Our [RFQ checklist](https://www.lzz-cnc.com/resources/ordering/rfq-checklist/) lists the files, quantity and delivered condition we need to review the work.
 
-Our CNC milling services cover both the cutting and the inspection. If you're buying CNC milling with inspection report included, name on the purchase order the fitted bore or hole pattern that must appear in the final report, or you may receive parts that were cut well and never measured where it counts.
+Our CNC milling services cover both the cutting and the inspection. If your CNC milling order includes an inspection report, identify the fitted bore or hole pattern on the purchase order. A shop can machine the part well and still leave those features off the report if the order does not specify them.
 
 ## What sets the price of a CNC milled part?
 

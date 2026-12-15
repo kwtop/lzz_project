@@ -18,7 +18,7 @@ export const capabilityDecisions:Record<string,CapabilityDecisionGuide>={
   description:'CNC milling for housings, brackets and pocketed parts. Understand tool access, internal radii and multiple setups, with material and inspection requirements.',
   heading:'How your part shape guides milling',
   intro:"Mating surfaces tell us where to locate the part and which faces need to stay accessible.",
-  featureIntro:"We plan cutter access and support around deep pockets, small corner radii and thin walls.",
+  featureIntro:"Deep pockets and small corner radii affect the tools we can use. With thin walls, we also plan where to support the workpiece during CNC milling.",
   materialsIntro:"Aluminum suits a lighter housing. We match grade and finish to the service conditions and the fit after treatment.",
   decisions:[
    {feature:'Pockets, slots and internal corners',consider:'Tool access and a usable corner radius',reason:'If your design allows a larger internal radius, we can use a sturdier cutter. Deep, narrow pockets may still need a slender tool.'},
@@ -60,8 +60,8 @@ export const capabilityDecisions:Record<string,CapabilityDecisionGuide>={
   description:`5-axis CNC machining at LZZ in Hangzhou: ${manufacturingCapacity.fiveAxisMachines} machines, workshop and finished-part records, and ${manufacturingCapacity.criticalFeatureTolerance} on reviewed critical features, subject to part evaluation.`,
   heading:'When changing the tool direction helps',
   intro:"Setups differ in tool reach, clearance and how well they carry datums from face to face.",
-  featureIntro:'We choose indexed or simultaneous motion by how the cutter needs to approach each surface.',
-  materialsIntro:"We plan stock removal around the alloy, hardness, treatment and final surface requirements.",
+  featureIntro:'In five-axis machining, we choose between indexed positioning and simultaneous motion based on how the cutter must approach each surface.',
+  materialsIntro:"When we plan how to remove the stock, we take into account the alloy, its hardness, any treatment and the required condition of the finished surfaces.",
   decisions:[
    {feature:'A few accessible faces in different directions',consider:'Several setups or indexed positioning',reason:'Fixed angles may suffice if each face stays accessible and the datums can be transferred.'},
    {feature:'Several angled faces or difficult side access',consider:'A multi-axis positioning review',reason:'Rotating the part can open side access, within fixture, tool and spindle clearance.'},
@@ -88,7 +88,7 @@ export const capabilityDecisions:Record<string,CapabilityDecisionGuide>={
   description:'Stainless steel CNC machining for shafts, fittings and locking parts. Review grade selection, service environment, machining sequence and final treatment.',
   heading:'Match the stainless grade to its use',
   intro:'The service environment and mating faces decide the grade. Condition and treatment follow from there.',
-  featureIntro:"Shafts, flanges and locking pins rely on fitted diameters and surfaces suited to wear, corrosion and assembly.",
+  featureIntro:"For stainless steel shafts, flanges and locking pins, specify the diameters that control the fit and the surfaces that must stand up to wear or corrosion in service.",
   materialsIntro:'304 suits general use, while 316 or 316L handles harsher exposure. Check the actual medium, temperature and surface treatment.',
   decisions:[
    {feature:'A fitting exposed to moisture or chemicals',consider:'Exposure and surface condition',reason:'Corrosion resistance depends on chemical concentration and surface condition as well as grade.'},
@@ -102,7 +102,7 @@ export const capabilityDecisions:Record<string,CapabilityDecisionGuide>={
   description:'Copper and brass CNC machining for contacts, connectors and fittings. Compare functional needs, alloy selection, burr control and dimensions after plating.',
   heading:'Let the functional surface guide the alloy',
   intro:'Copper and brass behave differently. What the part does decides which grade, surfaces and treatment we review most closely.',
-  featureIntro:"Contact area matters for electrical and thermal parts. For a fluid connection, threads and seal faces decide the fit.",
+  featureIntro:"Identify the contact surfaces where a copper or brass part carries current or transfers heat. For a fluid connection, show the threads and the faces that form the seal.",
   materialsIntro:"Compare conductivity, machinability, corrosion exposure and material restrictions before choosing the alloy and finish.",
   decisions:[
    {feature:'An electrical contact or current-carrying part',consider:'A high-conductivity copper grade, such as C11000',reason:'Alloy, condition, contact area and plating affect conduction. Tell us the current and test conditions.'},
@@ -117,7 +117,7 @@ export const capabilityDecisions:Record<string,CapabilityDecisionGuide>={
   heading:'Choose the polymer for the working conditions',
   intro:'Several polymers may machine to the same shape but behave differently in the assembly. Start with the job the part must do.',
   featureIntro:"We review mating surfaces and fits for the loads and environment the plastic part will see in service.",
-  materialsIntro:"We match polymer grade and fillers to wear, chemical exposure and insulation needs. Allow for size changes with temperature or moisture.",
+  materialsIntro:"We review the polymer grade and fillers against your wear, chemical exposure and insulation requirements. Allow for any dimensional changes caused by temperature or moisture.",
   decisions:[
    {feature:'A guide, bushing or sliding interface',consider:'POM or nylon grades, checked against the load and fit',reason:'Contact pressure, motion and temperature affect wear and deformation, so check the fit under real load.'},
    {feature:'An insulator or chemically exposed component',consider:'The specific medium and material requirements',reason:'Insulation, chemical resistance and temperature limits vary by grade and filler.'},

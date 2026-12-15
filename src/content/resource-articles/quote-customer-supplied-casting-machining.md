@@ -12,7 +12,7 @@ sources: ["https://store.astm.org/e0155-20r26.html"]
 
 ## Quick Answer
 
-A casting finish machining quote needs two drawings: the foundry's as-cast drawing and your finished-part drawing. The blank shows where the part can be supported and where stock is available; the finished drawing sets the working datums, bores, flanges and any integrity checks. When you compare offers for customer-supplied casting finish machining, look at who inspects incoming castings, what happens when a blank runs short of stock and which report releases the finished part. A pump body and a transmission housing follow similar machining steps, but wall, seal condition and leak limits come from your design. Write those limits and any agreed test into the order.
+To quote finish machining for a casting, we need two drawings. The foundry’s drawing shows the part as cast. Your finished-part drawing shows what we have to deliver. The blank shows where the part can be supported and where stock is available; the finished drawing sets the working datums, bores, flanges and any integrity checks. When you compare offers for customer-supplied casting finish machining, look at who inspects incoming castings, what happens when a blank runs short of stock and which report releases the finished part. A pump body and a transmission housing follow similar machining steps, but wall, seal condition and leak limits come from your design. Write those limits and any agreed test into the order.
 
 ## Which shop should finish your foundry's castings?
 

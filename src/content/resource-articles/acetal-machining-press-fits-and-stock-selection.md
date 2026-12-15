@@ -12,7 +12,7 @@ sources: ["https://www.ensingerplastics.com/en-us/shapes/acetal-tecaform-ah-natu
 
 ## Quick Answer
 
-Acetal machining tolerances start with the exact POM stock and the assembly that will receive the part, so your drawing names the grade, the reference temperature (20 °C under ISO 1) and whether each fitted diameter is measured free or installed. Work out a press fit from the limits of both the sleeve and the housing, then measure the bore after pressing if it controls motion. A thread in a slim boss needs real engagement and wall for the production screw and load. If machining opens the blank's centerline, check that stock and surface for porosity: low-porosity claims apply to named products, not to acetal in general.
+Start with the exact POM stock and the assembly that will receive the part. Specify the grade and reference temperature on the drawing (20 °C under ISO 1). For each fitted diameter, say whether to measure the part in its free state or after installation. Work out a press fit from the limits of both the sleeve and the housing, then measure the bore after pressing if it controls motion. A thread in a slim boss needs real engagement and wall for the production screw and load. If machining opens the blank's centerline, check that stock and surface for porosity: low-porosity claims apply to named products, not to acetal in general.
 
 ## POM-C, POM-H or Delrin: what goes on the drawing?
 

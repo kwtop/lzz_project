@@ -77,7 +77,7 @@ Changing the drilling direction moves the exit burr. On a fitting where a bore m
 
 If a loose chip could foul your equipment, brass internal passage cleanliness becomes a requirement: tell the supplier which passage needs a cleanliness check, when to inspect it and what can pass. A borescope is one option if the probe can reach the intersection and the supplier can offer that inspection. A pressure or flow test is still a separate requirement if the finished assembly needs one. Our [fitting thread and sealing guide](https://www.lzz-cnc.com/resources/technical-guides/choosing-thread-and-seal-requirements-for-machined-fittings/) explains how to specify both the passages and their connections.
 
-Plating can undo deburring work. A finisher may need to confirm the treatment didn't bridge a small passage or wash debris back in. If your part must arrive ready for assembly, add protective packing, and say whether the final inspection happens after plating and which part or lot it covers. A photo of the outside only shows the outside.
+Plating can undo deburring work. A finisher may need to confirm the treatment didn't bridge a small passage or wash debris back in. If your part must arrive ready for assembly, add protective packing, and say whether the final inspection happens after plating and which part or lot it covers. A photo of the outside cannot tell you if the passage is clear or if it still contains debris.
 
 ## How do you trace a brass part to its alloy standard?
 

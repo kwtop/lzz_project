@@ -12,7 +12,7 @@ sources: ["https://ims.evidentscientific.com/en/insights/considerations-using-xr
 
 ## Quick Answer
 
-Probe the fits, scan the shape, and keep what you measured apart from what you approve. A CMM measures reachable fitted features from an agreed alignment; an optical scan captures the outside form where surfaces are visible and suit the instrument. Most worn parts need CMM and 3D scanning for reverse engineering, plus a third source for any hidden bore or passage. A mesh records the surface as it is today. The released drawing sets the approved nominal sizes and tolerances after wear, material and the mating assembly are reviewed. If you want editable CAD, agree the native format and revision before ordering.
+Use a probe on the mating features, scan the overall shape and keep the measured dimensions separate from those approved for the replacement. A CMM measures reachable fitted features from an agreed alignment; an optical scan captures the outside form where surfaces are visible and suit the instrument. For reverse engineering a worn part, use CMM probing and 3D scanning where their measurements answer different questions. Agree on a separate method for a hidden bore or passage, or use reliable records to verify its geometry. A mesh records the surface as it is today. The released drawing sets the approved nominal sizes and tolerances after wear, material and the mating assembly are reviewed. If you want editable CAD, agree the native format and revision before ordering.
 
 ## When a probe is better than a scan
 

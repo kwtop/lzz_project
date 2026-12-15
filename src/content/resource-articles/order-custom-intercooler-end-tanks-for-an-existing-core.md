@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/machined-parts/gallery/custom-automotive-perf
 
 ## Quick Answer
 
-For comparable intercooler end tank machining quotes, give each shop the actual core or approved measurements of its joining edge, not just its catalog width. If you're fitting a new tank to a core you own, price the machined tank by itself first. Add joining and finished inspection if you need an assembled cooler. On the first piece, measure the same port and mounting tab from the same core references before and after joining. If the joint or piping is still undecided, stop at a fit sample. A cooler that fits still needs its own leak, pressure, or performance checks if the application calls for them.
+The catalog width alone will not tell a shop how to machine an intercooler end tank that fits your core. Give each bidder the actual core or approved measurements of the edge where you will join the two. If you're fitting a new tank to a core you own, price the machined tank by itself first. Add joining and finished inspection if you need an assembled cooler. On the first piece, measure the same port and mounting tab from the same core references before and after joining. If the joint or piping is still undecided, stop at a fit sample. A cooler that fits still needs its own leak, pressure, or performance checks if the application calls for them.
 
 ## Who should quote the billet end tanks?
 

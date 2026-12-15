@@ -74,7 +74,7 @@ An early reading helps the cutter set up; the release reading needs to follow th
 
 Backlash starts with the specified assembly: the actual gear and mate, the measured gear mating center distance or mounting distance, and how the shafts and bearings are seated. On a bevel adjustment, the shim setting and axial position need to travel with the reading. If the shafts have end float, note where they were held, not just what the nominal drawing says. The inspector needs the agreed load or unloaded state, temperature, and measurement method before comparing a result to the drawing.
 
-A backlash value without a position doesn't help much if the pair tightens at another point in the turn. The report should identify the readings at the specified angular positions and whether the procedure measured travel or clearance. A reading that rises and falls over a turn gives you a reason to look at runout or pitch as well as seating before moving the nominal setting.
+Record the angular position for each backlash measurement. If the gap between the teeth narrows elsewhere in the turn, a reading without a position tells you very little. The report should identify the readings at the specified angular positions and whether the procedure measured travel or clearance. A reading that rises and falls over a turn gives you a reason to look at runout or pitch as well as seating before moving the nominal setting.
 
 If a gear meets the gear tooth accuracy requirements and the assembled reading still falls outside the limit, check the bearing seating, spacer stack, and actual shaft position before changing the teeth. Your designer sets the gear backlash requirements with the expected loads, heat, lubrication, and direction of operation in mind.
 

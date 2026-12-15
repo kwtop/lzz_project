@@ -12,7 +12,7 @@ sources: ["https://www.igus.com/company/plain-bearings-install-and-quality-test-
 
 ## Quick Answer
 
-Set bushing press fit tolerance from the finished sleeve's free OD and the housing bore before assembly. Your running clearance comes from the installed sleeve bore and the shaft OD at the specified condition. A press fit that holds the sleeve might close the bore enough to bind the shaft, especially with a thin wall. A plain sleeve is enough if the housing already provides location and retention; a flange or step gives you a positive seat if you need one. Your drawing should identify the working faces, datum and measuring support. The finished fit needs to work with the specified materials, temperatures and loads, not just at room temperature before pressing.
+To set the press-fit tolerance, use the finished bushing’s outside diameter in its free state and the housing bore before assembly. Your running clearance comes from the installed sleeve bore and the shaft OD at the specified condition. A press fit that holds the sleeve might close the bore enough to bind the shaft, especially with a thin wall. A plain sleeve is enough if the housing already provides location and retention; a flange or step gives you a positive seat if you need one. Your drawing should identify the working faces, datum and measuring support. The finished fit needs to work with the specified materials, temperatures and loads, not just at room temperature before pressing.
 
 ## Give a plain, flanged or stepped sleeve a specific job
 

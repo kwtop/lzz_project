@@ -12,7 +12,7 @@ sources: ["https://www.asme.org/codes-standards/find-codes-standards/y14-5-dimen
 
 ## Quick Answer
 
-For precision stepped shaft quotes, send the released drawing and an assembly section that shows where the bearings seat, the seal runs and the coupling stops. Price a finished first shaft and its inspection before you release the balance. Match the quoted operations to the final part condition, including hardening, grinding or coating where specified. The first-article report should show actual journal sizes and runout about the drawing datum axis, not the axis that happens to be easy to set up on the bench. If fit is part of approval, use the specified mates and agree who signs off on the trial and the report.
+A section through the assembly shows where the bearings seat, the seal runs and the coupling stops. Send it with the approved shaft drawing when you request a quote. Price a finished first shaft and its inspection before you release the balance. Match the quoted operations to the final part condition, including hardening, grinding or coating where specified. The first-article report should show actual journal sizes and runout about the drawing datum axis, not the axis that happens to be easy to set up on the bench. If fit is part of approval, use the specified mates and agree who signs off on the trial and the report.
 
 ## Source a stepped shaft from the working interfaces
 

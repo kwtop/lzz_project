@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/machined-parts/gallery/custom-billet-aluminum
 
 ## Quick Answer
 
-For comparable billet intake manifold prototype quotes, give each shop the installed engine model, the exact mating part numbers and a list of what you want delivered. Price the machined parts on their own unless you need a joined assembly with hardware or tests. The first piece should prove fit against your head, injectors, rail and closed hood, including the space the engine needs to move. A good fit does not prove airflow, fuel-system integrity or emissions compliance. Release the short run only after you have approved the first article against the CAD and drawings you intend to reorder from.
+Which engine will the billet intake manifold prototype fit? Give each shop the installed engine model, the exact mating part numbers and a list of what the quote should include. Price the machined parts on their own unless you need a joined assembly with hardware or tests. The first piece should prove fit against your head, injectors, rail and closed hood, including the space the engine needs to move. A good fit does not prove airflow, fuel-system integrity or emissions compliance. Release the short run only after you have approved the first article against the CAD and drawings you intend to reorder from.
 
 ## Which shop should machine your billet intake?
 

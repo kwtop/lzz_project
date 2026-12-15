@@ -24,7 +24,7 @@ export const newsPlans:Record<string,NewsPlan>={
   {title:'Around the barbecue and table',text:'Food was prepared at the barbecue and colleagues shared a meal beneath the canopy.',photos:['team-november-2025-03','team-november-2025-05'],layout:'pair'},
  ],extra:['team-november-2025-04']},
  'china-africa-west-lake-summit-2025':{category:'Workshop & events',cover:'china-africa-summit-01',hero:'wide',intro:"On November 19, 2025, LZZ representatives attended the China-Africa West Lake Summit in Hangzhou. Our display introduced our custom machining services with examples of machined components.",sections:[
-  {title:'Introducing custom machining',text:"The LZZ display introduced our company and the machining work we do. Representatives joined the display for photographs.",photos:['china-africa-summit-02','china-africa-summit-03'],layout:'pair'},
+  {title:'Introducing custom machining',text:"We used the LZZ display to introduce our custom machining work. Our representatives posed for photographs beside the display.",photos:['china-africa-summit-02','china-africa-summit-03'],layout:'pair'},
   {title:'Inside the conference hall',text:'The source collection also includes the conference hall and an event-backdrop photograph.',photos:['china-africa-summit-04','china-africa-summit-05'],layout:'essay'},
  ]},
  'may-2025-lzz-team-outing':{category:'Team life',cover:'team-may-2025-01',hero:'wide',intro:"We shared an outdoor meal under a canopy during the May 2025 team outing, then took photographs together along lantern-lit streets in the evening.",sections:[

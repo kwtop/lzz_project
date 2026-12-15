@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/capabilities/plastic-machined-parts/", "https
 
 ## Quick Answer
 
-Compare custom PEEK part machining quotes only after each one names the stock grade, shape and lot paperwork it is priced on. On a small order the blank can be the largest single cost, especially if your drawing calls for a specific formulation, a filled grade or a particular stock direction. Send the released drawing and tell the shop where the part sees heat, fluid and sustained load, so the stock choice and the measurement state of critical dimensions are settled before cutting. A certificate may cover the resin, the semi-finished stock or both; check which. Get the date the stock is confirmed separately from the production schedule.
+Check what each shop is quoting before you compare prices for custom machined PEEK parts. The exact grade and stock shape matter, along with the documentation the shop will supply for the stock lot. On a small order the blank can be the largest single cost, especially if your drawing calls for a specific formulation, a filled grade or a particular stock direction. Send the released drawing and tell the shop where the part sees heat, fluid and sustained load, so the stock choice and the measurement state of critical dimensions are settled before cutting. A certificate may cover the resin, the semi-finished stock or both; check which. Get the date the stock is confirmed separately from the production schedule.
 
 ## Who can machine PEEK parts to a specified grade?
 

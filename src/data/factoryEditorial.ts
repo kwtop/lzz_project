@@ -23,8 +23,8 @@ export const workshopQuestions=[
 export const inspectionStages=[
  {title:'Drawing review',text:'We mark critical features and datums on your drawing revision.',agreement:'We then plan measuring methods and reports.'},
  {title:'First article',text:'We check the first part before the run.',agreement:'Production waits for your approval if the order requires it.'},
- {title:'In-process checks',text:'We check specified features during machining.',agreement:'We plan check points, sampling and how to handle deviations.'},
- {title:'Final inspection',text:'We check finished parts against the drawing and order.',agreement:'We plan checks before and after finishing, and the records you receive.'},
+ {title:'In-process checks',text:'During machining, we measure the features specified for in-process inspection.',agreement:'We plan check points, sampling and how to handle deviations.'},
+ {title:'Final inspection',text:'At final inspection, we compare the finished parts with the drawing and order requirements.',agreement:'We plan checks before and after finishing, and the records you receive.'},
 ];
 export const measurementMethods=[
  ['Positions & geometric features','Coordinate measuring machine (CMM)','Drawing datums, feature limits, support and measurement strategy.'],

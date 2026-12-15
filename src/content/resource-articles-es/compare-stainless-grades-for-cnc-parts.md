@@ -1,6 +1,6 @@
 ## Respuesta rápida
 
-Para una pieza torneada que trabaja en seco, el 303 es el más fácil de mecanizar de los aceros inoxidables 303, 304 y 316L. El azufre añadido facilita la rotura de la viruta, aunque reduce la resistencia a la corrosión y la soldabilidad. Para una pieza en contacto con líquidos, elige entre el 304 y el 316L con molibdeno según el fluido real, la temperatura, los intersticios y la limpieza. Si el plano exige 17-4 PH, indica el estado de envejecimiento, como H900 o H1150, y los controles de dureza o dimensiones posteriores al tratamiento. La aleación solo ocupa una línea del plano. Las roscas necesitan una longitud útil de acoplamiento, las bandas de sellado una textura y un estado de aristas definidos, y los asientos de rodamiento una medida y un control de oscilación respecto al eje funcional.
+Para una pieza torneada que trabaja en seco, el 303 es el más fácil de mecanizar de los aceros inoxidables 303, 304 y 316L. El azufre añadido facilita la rotura de la viruta, aunque reduce la resistencia a la corrosión y la soldabilidad. Para una pieza en contacto con líquidos, elige entre el 304 y el 316L con molibdeno según el fluido real, la temperatura, los intersticios y la limpieza. Si el plano exige 17-4 PH, indica el estado de envejecimiento, como H900 o H1150, y los controles de dureza o dimensiones posteriores al tratamiento. La aleación solo ocupa una línea del plano. Las roscas necesitan una longitud útil de acoplamiento, las bandas de sellado una textura y un estado de aristas definidos, y los asientos de rodamiento una medida y un control de descentramiento respecto al eje funcional.
 
 ## ¿Qué elementos favorecen el uso de 303, 304 o 316L?
 
@@ -21,7 +21,7 @@ Un tope roscado en un conjunto seco y un acoplamiento en una línea de limpieza 
 | 316L | Opción con molibdeno y bajo contenido de carbono (316L/4404) | Condiciones exactas de servicio, especificación real del grado y acabado necesario |
 | 17-4 PH | Grado endurecible por precipitación con distintos estados de envejecimiento | Resistencia, tenacidad y condiciones de servicio requeridas después del tratamiento |
 
-Una sustitución cambia el material acordado y puede afectar tanto al precio como a la limpieza, la unión, el desgaste y las dimensiones finales. Si un proveedor propone 303 en lugar de 304, pide por escrito el grado y el estado exactos del sustituto, sus límites y el motivo. El responsable del diseño firma el cambio como aprobación formal de la sustitución del acero inoxidable y se incorpora a los registros de material e inspección final. Si omites ese paso, recepción verificará un grado que las piezas ya no llevan.
+Una sustitución cambia el material acordado y puede afectar tanto al precio como a la limpieza, la unión, el desgaste y las dimensiones finales. Si un proveedor propone 303 en lugar de 304, pide por escrito el grado y el estado exactos del sustituto, sus límites y el motivo. El responsable del diseño debe aprobar por escrito la sustitución del material de acero inoxidable. La autorización firmada se adjunta a los registros del material y se conserva con los resultados de la inspección final. Si omites ese paso, recepción verificará un grado que las piezas ya no llevan.
 
 ## Elige el estado final del 17-4 PH
 
@@ -63,7 +63,7 @@ Las aristas importan tanto como la banda. Un chaflán de montaje protege la junt
 
 ## Qué especificar para roscas y superficies de deslizamiento
 
-La indicación de rosca da al operario el perfil, la medida, el paso y la clase de ajuste o tolerancia. En un agujero ciego, la longitud útil importa tanto como esos datos. Una especificación completa de rosca mecanizada en acero inoxidable también indica si es interior o exterior, a derechas o a izquierdas cuando corresponda y qué longitud de rosca completa debe acoplar. Si la omites, el tornillo puede tocar fondo antes de apretar. Una cara de asiento, una junta o una rosca de sellado también determinan cómo trabaja la contraparte. El resultado con calibre y la medición del acoplamiento final son requisitos distintos.
+La indicación de rosca da al operario el perfil, la medida, el paso y la clase de ajuste o tolerancia. En un agujero ciego, la longitud útil importa tanto como esos datos. Una especificación completa de rosca mecanizada en acero inoxidable también indica si es interior o exterior, a derechas o a izquierdas cuando corresponda y qué longitud de rosca completa debe acoplar. Si la omites, el tornillo puede tocar fondo antes de apretar. Una cara de asiento, una junta o una rosca de sellado también determinan cómo asienta la pieza de acoplamiento. El resultado con calibre y la medición del acoplamiento final son requisitos distintos.
 
 Para mecanizar un ajuste deslizante en acero inoxidable, define ambas piezas con las dimensiones a lo largo de la longitud funcional y los requisitos de alineación, superficie o movimiento. El pedido indica si se comprueban en seco o con lubricación y qué combinación de materiales y acabados se utiliza. Incluso con un diámetro correcto, el ajuste puede atascarse si la superficie de deslizamiento tiene una arista dañada o un cambio de textura.
 
@@ -71,17 +71,17 @@ El gripado es un daño por adhesión entre roscas de inoxidable o contactos desl
 
 Si una rosca forma parte de una conexión estanca, separa el resultado del calibre de la aceptación del sellado. A menudo la rosca solo posiciona o acerca la pieza mientras un asiento o una junta realizan el sellado. Nuestra [guía de roscas y sellado](https://www.lzz-cnc.com/resources/technical-guides/choosing-thread-and-seal-requirements-for-machined-fittings/) muestra cómo marcar esa disposición en el plano, con verificaciones independientes donde tu equipo dependa de ellas.
 
-Para un acoplamiento deslizante largo, el plano muestra el tramo funcional y la zona que solo guía la entrada. Un lubricante o acabado aprobado modifica el comportamiento medido durante la inserción y el estado que deben conservar las piezas durante el transporte. Si se acepta el movimiento mediante una prueba de ajuste, registra la contraparte real, cómo se apoyó y el límite o la observación que determina la conformidad.
+Para un acoplamiento deslizante largo, el plano muestra el tramo funcional y la zona que solo guía la entrada. Un lubricante o acabado aprobado modifica el comportamiento medido durante la inserción y el estado que deben conservar las piezas durante el transporte. Si se acepta el movimiento mediante una prueba de ajuste, identifica la pieza de acoplamiento empleada, cómo se apoyó y el límite o la observación que determina la conformidad.
 
-## ¿Qué eje debe usarse para comprobar la oscilación?
+## ¿Qué eje debe usarse para comprobar el descentramiento?
 
 Usa el eje de referencia sobre el que gira realmente la pieza o desde el que se mide según el plano. Un eje suele girar sobre dos asientos de rodamiento. Un racor de inoxidable puede necesitar un agujero centrado respecto a un asiento mecanizado o un centrador. Medida desde una superficie de barra sin uso o una prolongación de sujeción, la misma pieza da un valor de alineación que responde a otra pregunta. Indica en el plano cómo definen las referencias funcionales el eje de referencia de la pieza mecanizada en inoxidable.
 
-**Ejemplo.** En una sección especificada de un eje, el comparador marca un máximo de 0.014 mm y un mínimo de −0.010 mm respecto a su cero arbitrario. Durante esa vuelta, el resultado en ese montaje es de 0.014 − (−0.010) = 0.024 mm de pico a pico. El inspector compara los 0.024 mm con el límite de oscilación circular del plano exclusivamente para esa sección. Un requisito de oscilación total en toda la superficie necesita su propio control.
+**Ejemplo.** En una sección especificada de un eje, el comparador marca un máximo de 0.014 mm y un mínimo de −0.010 mm respecto a su cero arbitrario. Durante esa vuelta, el resultado en ese montaje es de 0.014 − (−0.010) = 0.024 mm de pico a pico. El inspector compara los 0.024 mm con el límite de descentramiento circular del plano exclusivamente para esa sección. Un requisito de descentramiento total en toda la superficie necesita su propio control.
 
-Sujeta la pieza mecanizada en inoxidable para comprobar la oscilación según el método aceptado. El eje puede cumplir las medidas en ambos asientos de rodamiento y aun así mostrar movimiento en otro diámetro al girar. El informe indica los elementos de referencia, la posición y el apoyo usados para la superficie comprobada. También especifica si el resultado se aplica después del tratamiento y si corresponde al estado libre, apoyado o montado.
+Sujeta la pieza mecanizada en inoxidable para comprobar el descentramiento según el método aceptado. El eje puede cumplir las medidas en ambos asientos de rodamiento y aun así mostrar movimiento en otro diámetro al girar. El informe indica los elementos de referencia, la posición y el apoyo usados para la superficie comprobada. También especifica si el resultado se aplica después del tratamiento y si corresponde al estado libre, apoyado o montado.
 
-Nuestra [guía de ajustes y oscilación en piezas torneadas](https://www.lzz-cnc.com/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/) vincula esa medición con el ajuste real. Cuando envíes un plano de inoxidable mediante nuestro [formulario de consulta de planos](https://www.lzz-cnc.com/quote/), incluye el grado y el estado previstos, la superficie de sellado o deslizamiento y el eje funcional. Si aún estás eligiendo entre acero inoxidable 303, 304 y 316L, indícalo y cotizaremos la pasada final, el tratamiento y los controles de cada grado sobre el mismo plano.
+Nuestra [guía de ajustes y descentramiento en piezas torneadas](https://www.lzz-cnc.com/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/) vincula esa medición con el ajuste real. Cuando envíes un plano de inoxidable mediante nuestro [formulario de consulta de planos](https://www.lzz-cnc.com/quote/), incluye el grado y el estado previstos, la superficie de sellado o deslizamiento y el eje funcional. Si aún estás eligiendo entre acero inoxidable 303, 304 y 316L, indícalo y cotizaremos la pasada final, el tratamiento y los controles de cada grado sobre el mismo plano.
 
 ## Preguntas frecuentes
 
@@ -101,9 +101,9 @@ No. Un agujero transversal, una rosca ciega o un conducto interior pequeño pued
 
 Estudia la combinación de materiales. El gripado depende de ambos materiales, del acabado, del ajuste, de la carga y de la lubricación. La solución suele ser un lubricante permitido, un recubrimiento u otro material de acoplamiento, y rara vez consiste en estrechar la tolerancia del diámetro. La especificación indica el estado final y cómo se prueba el movimiento. Un control de diámetro por sí solo no demuestra que una pareja concreta vaya a deslizar libremente bajo carga.
 
-### ¿El diámetro de un asiento de rodamiento de inoxidable demuestra que cumple la oscilación?
+### ¿El diámetro de un asiento de rodamiento de inoxidable demuestra que cumple el descentramiento?
 
-No. El diámetro mide el tamaño. La oscilación mide cómo se mueve una superficie respecto al eje de referencia del plano al girar la pieza. Un asiento puede tener la medida exacta y aun así quedar descentrado respecto a ese eje. El plan de inspección indica dónde y cómo se mide la oscilación y el resultado queda vinculado al estado final y a la pieza. Si la pieza recibe tratamiento después del mecanizado, puede necesitarse un informe independiente posterior al tratamiento.
+No. El diámetro mide el tamaño. El descentramiento mide cómo se mueve una superficie respecto al eje de referencia del plano al girar la pieza. Un asiento puede tener la medida exacta y aun así quedar descentrado respecto a ese eje. El plan de inspección indica dónde y cómo se mide el descentramiento y el resultado queda vinculado al estado final y a la pieza. Si la pieza recibe tratamiento después del mecanizado, puede necesitarse un informe independiente posterior al tratamiento.
 
 ## Fuentes
 
@@ -117,5 +117,5 @@ No. El diámetro mide el tamaño. La oscilación mide cómo se mueve una superfi
 - [LZZ Precision, elementos críticos en un plano de mecanizado CNC](https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/)
 - [ASSDA, pregunta técnica frecuente 5 – El gripado y su control](https://www.assda.asn.au/images/Resources/FAQs/Technical%20FAQ%205%20-%20Galling%20and%20its%20Control.pdf#page=1)
 - [LZZ Precision, elección de los requisitos de rosca y sellado para racores mecanizados](https://www.lzz-cnc.com/resources/technical-guides/choosing-thread-and-seal-requirements-for-machined-fittings/)
-- [LZZ Precision, cómo especificar ajustes y oscilación en piezas torneadas](https://www.lzz-cnc.com/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/)
+- [LZZ Precision, cómo especificar ajustes y descentramiento en piezas torneadas](https://www.lzz-cnc.com/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/)
 - [LZZ Precision, solicitar una cotización](https://www.lzz-cnc.com/quote/)

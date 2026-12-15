@@ -84,7 +84,7 @@ Usa la temperatura sostenida y los picos que experimenta la pieza, en lugar de l
 
 ### ¿Se miden igual la línea de fuga y la distancia en el aire?
 
-No. La línea de fuga sigue el recorrido más corto sobre la superficie aislante entre las partes conductoras. La distancia en el aire sigue el recorrido más corto por el aire. El aislamiento sólido entre ambas partes tiene requisitos propios. Evalúa la pared aislante, los conductores instalados y los bordes reales de las fijaciones en las posiciones y condiciones permitidas en servicio. Los requisitos del equipo determinan qué mediciones y ensayos debe superar.
+No. La línea de fuga sigue el recorrido más corto sobre la superficie aislante entre las partes conductoras. La distancia en el aire es la separación más corta entre dos partes conductoras a través del aire. El aislamiento sólido entre ambas partes tiene requisitos propios. Evalúa la pared aislante, los conductores instalados y los bordes reales de las fijaciones en las posiciones y condiciones permitidas en servicio. Los requisitos del equipo determinan qué mediciones y ensayos debe superar.
 
 ### ¿Qué debo comprobar si las fijaciones comprimen el plástico?
 

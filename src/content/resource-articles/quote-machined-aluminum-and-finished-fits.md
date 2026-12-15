@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/capabilities/aluminum-cnc-parts/", "https://w
 
 ## Quick Answer
 
-When you compare aluminum CNC machining quotes, check that each one names the alloy, temper, stock form and the condition in which the part is accepted; a quote missing any of those cannot be compared. Between two blanks that both make the shape, the smaller one usually costs less to cut, as long as it still leaves material for clamping and cleanup. For a thin wall or a broad enclosure floor, agree how it is supported and measured after release. Anodizing changes bore and thread fits, so mark which surfaces are masked and which sizes are checked after finishing. Ask for the stock certificate and finished measurements as separate documents.
+Before comparing aluminum CNC machining prices, make sure each supplier has quoted the same alloy, temper, stock form and condition in which you will inspect and accept the part. Between two blanks that both make the shape, the smaller one usually costs less to cut, as long as it still leaves material for clamping and cleanup. For a thin wall or a broad enclosure floor, agree how it is supported and measured after release. Anodizing changes bore and thread fits, so mark which surfaces are masked and which sizes are checked after finishing. Ask for the stock certificate and finished measurements as separate documents.
 
 ## Which shop can source the aluminum on your drawing?
 
@@ -86,7 +86,7 @@ A finish report covers a different stage. Link the specified finish and its batc
 
 ## Which dimensions need a postfinish check?
 
-Every dimension that controls your delivered fit or assembly gets checked in the final state, and those aluminum machining post finish dimensions belong in the release report. Checks before finishing help the machinist confirm removal, size and shape before the next operation; anodizing or another finish then changes the surface, or the condition it is measured in. The order states which report closes acceptance and which results are only process checks.
+Measure every dimension that controls fit or assembly after the aluminum part has been finished. Put those measurements in the release report so it records the condition in which the parts will arrive. Checks before finishing help the machinist confirm removal, size and shape before the next operation; anodizing or another finish then changes the surface, or the condition it is measured in. The order states which report closes acceptance and which results are only process checks.
 
 For an aluminum CNC part flatness inspection, a panel may be checked on its working supports or in a defined free state. An enclosure bore may be read on the coating, in the masked region or after a final operation. If a panel moves after unclamping or another process, the support and condition go next to the result. Without that note, a receiving inspector on a different fixture gets a different number and rejects a good part.
 

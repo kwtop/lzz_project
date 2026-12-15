@@ -12,7 +12,7 @@ sources: ["https://store.astm.org/e1004-23.html"]
 
 ## Quick Answer
 
-For CNC copper contact machining, send a drawing that marks the working face and says how to inspect it after finishing. A terminal needs a defined electrical contact area; a heat spreader needs a defined mounting face. Both drawings need the alloy, temper and any plating. The base quote should cover the finished part and its dimensional checks. If you also need joint resistance or thermal performance checked, specify the mating hardware, loads and measurement points so the lab can repeat the test. A stock certificate is not a substitute for either test.
+For a quote on a CNC-machined copper contact, send a drawing that marks the working face and specifies how the shop should inspect it after finishing. A terminal needs a defined electrical contact area; a heat spreader needs a defined mounting face. Both drawings need the alloy, temper and any plating. The base quote should cover the finished part and its dimensional checks. If you also need joint resistance or thermal performance checked, specify the mating hardware, loads and measurement points so the lab can repeat the test. A stock certificate is not a substitute for either test.
 
 ## Where to order a copper part from your drawing
 

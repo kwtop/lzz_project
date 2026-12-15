@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/capabilities/cnc-turning-service/", "https://
 
 ## Quick Answer
 
-For replacement bushing machining quotes, send the shaft and housing dimensions at the working sections, not just the worn sleeve. The old part shows where the load and oil holes were, but its diameters aren't new-part limits. Give the shop the approved fit, stock grade and finished condition, and say how deep the sleeve seats. For a small batch, quote one finished sample before the balance if the fit still needs proving. On a pressed sleeve, inspect the free outside diameter for retention and the installed bore for shaft clearance. The first-article report should identify the drawing datums, measuring positions and the housing or fixture used.
+A worn sleeve can help identify a replacement bushing, but its dimensions are only part of the picture. Send the shaft and housing dimensions at their working sections so the shop can price a bushing to suit. The old part shows where the load and oil holes were, but its diameters aren't new-part limits. Give the shop the approved fit, stock grade and finished condition, and say how deep the sleeve seats. For a small batch, quote one finished sample before the balance if the fit still needs proving. On a pressed sleeve, inspect the free outside diameter for retention and the installed bore for shaft clearance. The first-article report should identify the drawing datums, measuring positions and the housing or fixture used.
 
 ## Order a custom bushing from the shaft and housing
 

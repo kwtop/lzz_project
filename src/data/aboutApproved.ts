@@ -8,7 +8,7 @@ export const approvedNewsPlans:Record<string,NewsPlan>={
     "category": "Team life",
     "cover": "team-november-2025-01",
     "hero": "wide",
-    "intro": "A barbecue, a shared meal and time beside the water brought the LZZ team together on November 30, 2025. The photographs include the meal beneath a canopy and group portraits by the water and company activity banner.",
+    "intro": "On November 30, 2025, the LZZ team got together for a barbecue and shared a meal under a canopy. In the photographs from that day, the team gathers for a group portrait by the water and another beside the company banner.",
     "sections": [
       {
         "title": "A day beside the water",
@@ -38,7 +38,7 @@ export const approvedNewsPlans:Record<string,NewsPlan>={
     "sections": [
       {
         "title": "Introducing custom machining",
-        "text": "The LZZ display introduced our company and the machining work we do. Representatives joined the display for photographs.",
+        "text": "We used the LZZ display to introduce our custom machining work. Our representatives posed for photographs beside the display.",
         "photos": [
           "china-africa-summit-02",
           "china-africa-summit-03"
@@ -60,7 +60,7 @@ export const approvedNewsPlans:Record<string,NewsPlan>={
     "category": "Team life",
     "cover": "team-may-2025-01",
     "hero": "wide",
-    "intro": "The May 2025 team outing began with an outdoor meal beneath a canopy. Later photographs follow the group into lantern-lit streets, with a portrait together and a stop for food.",
+    "intro": "We started our May 2025 team outing with a meal outdoors under a canopy. Later, the group walked through lantern-lit streets, posed for a photo together and stopped for food.",
     "sections": [
       {
         "title": "An outdoor meal together",
@@ -111,7 +111,7 @@ export const approvedNewsPlans:Record<string,NewsPlan>={
     "category": "Team life",
     "cover": "team-2024-01",
     "hero": "wide",
-    "intro": "Umbrellas feature in the photographs from our 2024 team outing. The team traveled by coach, shared a meal and gathered beside the water for a portrait beneath the company banner.",
+    "intro": "For our 2024 team outing, we traveled by coach, shared a meal and gathered under the company banner for a group portrait by the water. The umbrellas in the photographs recall the rain that day.",
     "sections": [
       {
         "title": "The journey and a shared meal",

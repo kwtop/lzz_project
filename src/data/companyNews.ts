@@ -18,7 +18,7 @@ export const companyNews:Resource[]=[
   eventDate:'2025-11-30',eventDateLabel:'November 30, 2025',
   description:"Photographs from the LZZ team outing on 30 November 2025: a barbecue, a shared meal and group portraits beside the water.",
   source:'https://www.lzz-cnc.com/article/November-2025:-Hangzhou-Lizhizao-Group-Activity',
-  html:`<p>A barbecue, a shared meal and time beside the water brought the LZZ team together on November 30, 2025. The photographs include the meal beneath a canopy and group portraits by the water and company activity banner.</p>
+  html:`<p>On November 30, 2025, the LZZ team got together for a barbecue and shared a meal under a canopy. In the photographs from that day, the team gathers for a group portrait by the water and another beside the company banner.</p>
   <h2>A shared meal outdoors</h2><p>The day included food prepared at the barbecue and a meal beneath a canopy.</p>
   <h2>Photographs from the team day</h2>${gallery('team-november-2025')}
   <p>Learn more about the company on our <a href="/about/">About LZZ</a> page, or see the <a href="/factory/">workshop where the team works</a>.</p>`,
@@ -38,7 +38,7 @@ export const companyNews:Resource[]=[
   title:"LZZ Team Outing in May 2025",category:'Company news',
   eventDate:'2025-05',eventDateLabel:'May 2025',
   description:"An outdoor meal and an evening along lantern-lit streets: photographs from the LZZ team outing in May 2025.",
-  html:`<p>The May 2025 team outing began with an outdoor meal beneath a canopy. Later photographs follow the group into lantern-lit streets, with a portrait together and a stop for food.</p>
+  html:`<p>We started our May 2025 team outing with a meal outdoors under a canopy. Later, the group walked through lantern-lit streets, posed for a photo together and stopped for food.</p>
   <h2>A meal and evening photographs</h2><p>The photographs include food stops and evening group portraits, with the team beside a stone railing and outside a building.</p>
   <h2>Photographs from the outing</h2>${gallery('team-may-2025')}
   <p>For more about the team’s working environment, visit <a href="/factory/">the LZZ workshop</a>.</p>`,
@@ -58,7 +58,7 @@ export const companyNews:Resource[]=[
   title:"LZZ Team Outing in 2024: A Rainy Day Together",category:'Company news',
   eventDate:'2024',eventDateLabel:'2024',
   description:"The LZZ team travelled by coach for an outing in 2024, sharing a meal and gathering with umbrellas for photographs beside the water.",
-  html:`<p>Umbrellas feature in the photographs from our 2024 team outing. The team traveled by coach, shared a meal and gathered beside the water for a portrait beneath the company banner.</p>
+  html:`<p>For our 2024 team outing, we traveled by coach, shared a meal and gathered under the company banner for a group portrait by the water. The umbrellas in the photographs recall the rain that day.</p>
   <h2>A day away from the machines</h2><p>The gallery follows the coach trip and meal, with a group portrait on a bridge. Later photographs show the team walking through the visitor area and stopping at the bumper cars.</p>
   <h2>Photographs from the outing</h2>${gallery('team-2024')}
   <p>Learn more <a href="/about/">about LZZ</a>, including the company’s history and workshop.</p>`,

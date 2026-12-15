@@ -82,7 +82,7 @@ Publish the reviewed commit to GitHub `main` and the matching production package
 
 ## Original manuscripts restored on 2026-12-08
 
-The December 2–8 batch uses the complete source manuscripts. The four older guides linked to Spanish editions use Markdown in `src/content/resource-guide-manuscripts/`. The build renders their English manuscripts after generating the established Spanish editions. Their existing URLs, diagram assets and section anchors still resolve. The published sources and per-page verification are recorded in the project release ledger.
+The December 2–8 batch uses the complete source manuscripts. The four older guides use complete English and Spanish manuscripts in `src/content/resource-guide-manuscripts/` and `src/content/resource-guide-manuscripts-es/`. Use matching filenames. The build renders both manuscripts into the existing guide layouts and uses the original English heading IDs in both languages so existing section links still work. Keep the original examples, tables, illustration assets and citations in each language. The published sources and per-page verification are recorded in the project release ledger.
 
 ## 2026-12-09
 

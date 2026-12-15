@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/capabilities/cnc-milling-service/", "https://
 
 ## Quick Answer
 
-For CNC mounting bracket quotes, send a drawing and a model of the bracket bolted to the machine, with the instrument, locating hardware and room for the wrench shown. For a small batch, price one finished first article with measured results before releasing the balance. A hole pattern that passes on the bench won't save a sensor if the mounting face points it off target under load. Use the drawing's datums, finish and support conditions for acceptance. If the shop needs your instrument or mating part for the fit trial, name the person who will ship it and agree on a return date.
+Show the bracket bolted to the machine, with the instrument and locating hardware in place. Include the drawing and model with your quote request so the shop can see how much room the wrench has. For a small batch, price one finished first article with measured results before releasing the balance. A hole pattern that passes on the bench won't save a sensor if the mounting face points it off target under load. Use the drawing's datums, finish and support conditions for acceptance. If the shop needs your instrument or mating part for the fit trial, name the person who will ship it and agree on a return date.
 
 ## Who can machine your precision mounting bracket?
 

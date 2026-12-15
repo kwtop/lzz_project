@@ -12,7 +12,7 @@ sources: ["https://store.astm.org/standards/d429","https://store.astm.org/standa
 
 ## Quick Answer
 
-Price covered roller core machining from the working bore or bearing journals and the faces that locate the roller. When you order custom covered rollers for existing equipment, have the old core inspected before deciding to reuse it. The journals, exposed bonding surface, and straightness need to meet the limits for the new cover. We review the core and mounting features; the finished-roller quote should name who supplies the specified compound, finishes the profile, and checks the bond. If approval depends on a trial with the actual opposing roll or guide, put the test conditions and the batch hold on the order.
+To quote machining for a covered roller core, the shop needs the bore or bearing journals that locate the roller in use, along with the faces that set its position. When you order custom covered rollers for existing equipment, have the old core inspected before deciding to reuse it. The journals, exposed bonding surface, and straightness need to meet the limits for the new cover. We review the core and mounting features; the finished-roller quote should name who supplies the specified compound, finishes the profile, and checks the bond. If approval depends on a trial with the actual opposing roll or guide, put the test conditions and the batch hold on the order.
 
 ## Who can supply the machined core and finished cover?
 

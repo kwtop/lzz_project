@@ -24,13 +24,13 @@ Para cotizar hacen falta los datos de las dos piezas, aunque solo encargues una.
 
 ## ¿Cómo deben ajustarse al eje el agujero y el cubo?
 
-El agujero centra el engranaje en el eje y la cara de apoyo o el separador fija la posición axial del dentado. Para acotar el agujero y el cubo, indica el diámetro funcional del agujero o del estriado, su tolerancia y la longitud de acoplamiento, junto con los límites de la zona correspondiente del eje. Añade el espesor del cubo, la distancia desde la cara de referencia hasta los dientes y cómo intervienen la chaveta, el anillo de retención, la tuerca o el tornillo en la fijación de la pieza o la transmisión del par. Nuestra [guía de ajustes y salto en piezas torneadas](https://www.lzz-cnc.com/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/) explica cómo identificar los diámetros y hombros funcionales.
+El agujero centra el engranaje en el eje y la cara de apoyo o el separador fija la posición axial del dentado. Para acotar el agujero y el cubo, indica el diámetro funcional del agujero o del estriado, su tolerancia y la longitud de acoplamiento, junto con los límites de la zona correspondiente del eje. Añade el espesor del cubo, la distancia desde la cara de referencia hasta los dientes y cómo intervienen la chaveta, el anillo de retención, la tuerca o el tornillo en la fijación de la pieza o la transmisión del par. Nuestra [guía de ajustes y descentramiento en piezas torneadas](https://www.lzz-cnc.com/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/) explica cómo identificar los diámetros y hombros funcionales.
 
 Un engranaje puede tener el agujero de la medida correcta y aun así no llegar al hombro. Si una arista del cubo tropieza con el radio de acuerdo del eje o la chaveta hace tope antes de que asiente la cara, la posición axial cambia. Distingue los rebajes de alivio y las holguras de montaje de la cara que realmente hace de tope. Indica el ajuste del chavetero, la longitud útil y la orientación cuando corresponda. Si la carcasa limita el acceso, el montador también debe saber cómo llegar al elemento de sujeción y extraer el engranaje más adelante.
 
-El taller que talla los dientes necesita un eje de referencia y una cara de apoyo axial representativos del montaje real. Si nos encargamos del cubo o del agujero y otro taller termina el dentado, necesitamos saber qué superficies usará para posicionar el engranaje y cuáles quedan por acabar. Un diámetro de centrado utilizado antes del tratamiento térmico no siempre define el eje final. Las mediciones finales deben relacionar la geometría del dentado y el salto con el agujero u otra superficie de referencia indicada en el plano.
+El taller que talla los dientes necesita un eje de referencia y una cara de apoyo axial representativos del montaje real. Si nos encargamos del cubo o del agujero y otro taller termina el dentado, necesitamos saber qué superficies usará para posicionar el engranaje y cuáles quedan por acabar. Un diámetro de centrado utilizado antes del tratamiento térmico no siempre define el eje final. Las mediciones finales deben relacionar la geometría del dentado y el descentramiento con el agujero u otra superficie de referencia indicada en el plano.
 
-Para montar el engranaje con interferencia, el diseñador comprueba los límites reales del eje y del agujero, el material, las temperaturas y el método de montaje. Si el ajuste o la carga alteran la geometría o la holgura en servicio, mide los elementos especificados tanto en el engranaje suelto como en el conjunto montado. Presta especial atención a un alma delgada o una cara funcional alejada de su apoyo que se desplace bajo carga. Para repetir el control en la pieza siguiente, el informe debe indicar en qué estado y sobre qué superficies se midieron la posición de la cara, el salto o la holgura axial.
+Para montar el engranaje con interferencia, el diseñador comprueba los límites reales del eje y del agujero, el material, las temperaturas y el método de montaje. Si el ajuste o la carga alteran la geometría o la holgura en servicio, mide los elementos especificados tanto en el engranaje suelto como en el conjunto montado. Presta especial atención a un alma delgada o una cara funcional alejada de su apoyo que se desplace bajo carga. Para repetir el control en la pieza siguiente, el informe debe indicar en qué estado y sobre qué superficies se midieron la posición de la cara, el descentramiento o la holgura axial.
 
 ## ¿Qué material y tratamiento térmico convienen a la pareja de engranajes?
 
@@ -51,7 +51,7 @@ El inspector necesita la identificación de la pieza, el plan de muestreo, las z
 | En el pedido | En el informe |
 | --- | --- |
 | Precisión del dentado | Norma, edición y clase, características, zonas verificadas, métodos y lecturas reales o gráficos requeridos |
-| Agujero y cubo terminados | Referencias funcionales, cotas, controles de salto o posición y elementos de ajuste |
+| Agujero y cubo terminados | Referencias funcionales, cotas, controles de descentramiento o posición y elementos de ajuste |
 | Material y tratamiento | Grado y lote de material o de proceso vinculado a la pieza, dureza especificada u otros resultados de ensayo |
 | Control de forma o contacto de los dientes | Identificación del engranaje, zonas verificadas, método e indicación de si se midió una pieza o una pareja montada |
 | Ajuste del conjunto | Identificación del engranaje compañero, distancia entre centros o de montaje, posición axial, condiciones y lecturas |
@@ -62,7 +62,7 @@ Una medición inicial ayuda a ajustar la talladora. Para autorizar la entrega ha
 
 Para comprobar el juego entre dientes, parte del montaje especificado. Identifica ambos engranajes, mide la distancia entre centros o la distancia de montaje y verifica cómo asientan los ejes y los rodamientos. En el reglaje de una pareja cónica, anota con la lectura el ajuste de los calces y la posición axial. Si los ejes tienen juego axial, registra en qué posición se sujetaron, además de la cota nominal del plano. Antes de comparar el resultado con el plano, el inspector necesita conocer el estado de carga o de descarga acordado, la temperatura y el método de medición.
 
-Un valor de juego sin la posición de medida sirve de poco si la pareja se aprieta en otro punto del giro. El informe debe recoger las lecturas en las posiciones angulares especificadas e indicar si el procedimiento midió un desplazamiento o una separación. Si la lectura sube y baja a lo largo de una vuelta, revisa el salto, el paso y el asiento antes de cambiar el reglaje nominal.
+Si el juego entre dientes disminuye en otro punto del giro, de poco sirve anotar un valor sin indicar en qué posición angular se midió. El informe debe recoger las lecturas en las posiciones angulares especificadas e indicar si el procedimiento midió un desplazamiento o una separación. Si la lectura sube y baja a lo largo de una vuelta, revisa el descentramiento, el paso y el asiento antes de cambiar el reglaje nominal.
 
 Si el engranaje cumple los requisitos de precisión del dentado pero la lectura en montaje queda fuera de límites, revisa el asiento de los rodamientos, el conjunto de separadores y la posición real de los ejes antes de modificar los dientes. El diseñador establece el juego necesario teniendo en cuenta las cargas previstas, el calor, la lubricación y el sentido de funcionamiento.
 
@@ -98,6 +98,6 @@ Registra cada lectura del juego en su posición angular e identifica la pareja, 
 
 - [ISO: ISO 21771-1, engranajes cilíndricos de evolvente y parejas de engranajes](https://www.iso.org/standard/84949.html)
 - [ISO: ISO 17485, engranajes cónicos y sistema ISO de precisión](https://www.iso.org/standard/33094.html)
-- [LZZ CNC: Cómo especificar ajustes y salto en piezas torneadas](https://www.lzz-cnc.com/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/)
+- [LZZ CNC: Cómo especificar ajustes y descentramiento en piezas torneadas](https://www.lzz-cnc.com/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/)
 - [LZZ CNC: Lista de comprobación de materiales y acabados](https://www.lzz-cnc.com/resources/technical-guides/material-and-finish-checklist/)
 - [ISO: ISO 1328-1, engranajes cilíndricos y sistema ISO de clasificación de las tolerancias de los flancos](https://www.iso.org/standard/45309.html)

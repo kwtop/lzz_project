@@ -7,6 +7,9 @@ import lastModified from '../src/data/pageLastModified.json' with {type:'json'};
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const source = path.join(root, 'src/content/resource-guide-manuscripts');
+const spanishSource = path.join(root, 'src/content/resource-guide-manuscripts-es');
+const dist = path.join(root, 'dist');
+const site = 'https://www.lzz-cnc.com';
 const sectionPositions = {
   'designing-aluminum-enclosures-for-cnc-machining': {
     'working-surfaces': 3, 'pockets-and-walls': 1, 'cutting-access': 2,
@@ -28,25 +31,73 @@ const sectionPositions = {
 
 const renderer = await createSatteriMarkdownProcessor({syntaxHighlight:false});
 const files = (await fs.readdir(source)).filter(name => name.endsWith('.md')).sort();
-if (files.length !== Object.keys(sectionPositions).length) {
+const spanishFiles = (await fs.readdir(spanishSource)).filter(name => name.endsWith('.md')).sort();
+if (files.length !== Object.keys(sectionPositions).length || files.join('\n') !== spanishFiles.join('\n')) {
   throw new Error('Guide manuscripts and their section mappings must match');
+}
+
+const outputFor = route => path.join(dist, route.slice(1), 'index.html');
+const translations = new Map();
+async function spanishRoute(route) {
+  if (!translations.has(route)) {
+    const target = await fs.readFile(outputFor(route), 'utf8').catch(error => {
+      if (error.code !== 'ENOENT') throw error;
+      return '';
+    });
+    const href = target && load(target)('link[hreflang=es]').attr('href');
+    translations.set(route, href ? new URL(href,site).pathname : undefined);
+  }
+  return translations.get(route);
+}
+
+async function localizeLinks(fragment, route) {
+  for (const node of fragment('a[href]').toArray()) {
+    const link = fragment(node);
+    const href = link.attr('href');
+    if (href.startsWith('#')) continue;
+    const url = new URL(href, site+route);
+    if (url.origin !== site || !url.pathname.endsWith('/')) continue;
+    const localized = await spanishRoute(url.pathname);
+    if (localized) link.attr('href', (href.startsWith('https://') ? site : '')+localized+url.search+url.hash);
+  }
+}
+
+async function readManuscript(file) {
+  const text = await fs.readFile(file, 'utf8');
+  const head = /^# ([^\n]+)\n\n/.exec(text);
+  if (!head) throw new Error('Guide manuscript needs a H1: '+file);
+  const {code} = await renderer.render(text.slice(head[0].length));
+  return {title: head[1], fragment: load(code, null, false)};
 }
 
 for (const file of files) {
   const slug = file.slice(0, -3);
   const positions = sectionPositions[slug];
   if (!positions) throw new Error('Guide manuscript has no section mapping: '+slug);
-  const manuscript = await fs.readFile(path.join(source, file), 'utf8');
-  const head = /^# ([^\n]+)\n\n/.exec(manuscript);
-  if (!head) throw new Error('Guide manuscript needs its original H1: '+slug);
-  const {code, metadata} = await renderer.render(manuscript.slice(head[0].length));
-  const fragment = load(code, null, false);
   const route = '/resources/technical-guides/'+slug+'/';
-  const output = path.join(root, 'dist', route.slice(1), 'index.html');
+  const english = await readManuscript(path.join(source,file));
+  const spanish = await readManuscript(path.join(spanishSource,file));
+  const spanishPath = await spanishRoute(route);
+  if (!spanishPath) throw new Error('Guide manuscript needs a paired route: '+slug);
+  const headingSelector = 'h2,h3,h4,h5,h6';
+  const originalHeadings = english.fragment(headingSelector).toArray();
+  const translatedHeadings = spanish.fragment(headingSelector).toArray();
+  if (originalHeadings.length !== translatedHeadings.length) throw new Error('Different heading count: '+slug);
+  translatedHeadings.forEach((el,index)=>{
+    if (el.name !== originalHeadings[index].name) throw new Error('Different heading level: '+slug);
+    spanish.fragment(el).attr('id',english.fragment(originalHeadings[index]).attr('id'));
+  });
+  await localizeLinks(spanish.fragment, route);
+  await renderGuide(english,route,positions,'en');
+  await renderGuide(spanish,spanishPath,positions,'es');
+}
+
+async function renderGuide({title,fragment}, route, positions, lang) {
+  const output = outputFor(route);
   const $ = load(await fs.readFile(output, 'utf8'));
   const body = $('.rs-guide-body');
-  if (body.length !== 1 || metadata.headings.filter(heading => heading.depth === 2).length === 0) {
-    throw new Error('Guide manuscript section structure is missing: '+slug);
+  if (body.length !== 1 || !fragment('h2').length) {
+    throw new Error('Guide manuscript section structure is missing: '+route);
   }
 
   const sections = [];
@@ -64,14 +115,27 @@ for (const file of files) {
       };
       sections.push(chapter);
     } else {
-      if (!chapter) throw new Error('Expected a first H2 before guide prose: '+slug);
+      if (!chapter) throw new Error('Expected a first H2 before guide prose: '+route);
       chapter.content.push(markup);
     }
   }
 
   const ids = new Set(fragment('[id]').map((_, el) => fragment(el).attr('id')).get());
   const oldSections = body.children('section').toArray();
-  if (oldSections.length !== Object.keys(positions).length) throw new Error('Legacy guide sections changed: '+slug);
+  if (oldSections.length !== Object.keys(positions).length) throw new Error('Legacy guide sections changed: '+route);
+  const existingLinks = new Set(fragment('a[href]').toArray().map(el=>new URL(fragment(el).attr('href'),site+route).href));
+  const otherReferences = [];
+  if (lang === 'es') {
+    for (const node of body.find('a[href]').toArray()) {
+      const link = $(node);
+      const href = link.attr('href');
+      if (href.startsWith('#') || !link.text().trim()) continue;
+      const url = new URL(href,site+route).href;
+      if (existingLinks.has(url)) continue;
+      existingLinks.add(url);
+      otherReferences.push({href,text:link.text().trim()});
+    }
+  }
   for (const element of oldSections) {
     const section = $(element);
     const target = sections[positions[section.attr('id')]];
@@ -104,11 +168,17 @@ for (const file of files) {
     body.append(entry);
     toc.append($('<li><a></a></li>').find('a').attr('href','#'+section.id).text(section.title).parent());
   }
+  if (otherReferences.length) {
+    const related = $('<nav class="rs-related" aria-label="Otras referencias de la guía"><h2>Otras referencias de la guía</h2><ul></ul></nav>');
+    for (const {href,text} of otherReferences) {
+      related.find('ul').append($('<li><a></a></li>').find('a').attr('href',href).text(text).parent());
+    }
+    body.append(related);
+  }
 
   const updated = lastModified.pages[route]?.lastmod;
-  if (!updated) throw new Error('Missing manuscript update date: '+slug);
-  const title = head[1];
-  const dateLabel = new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',timeZone:'UTC',year:'numeric'})
+  if (!updated) throw new Error('Missing manuscript update date: '+route);
+  const dateLabel = new Intl.DateTimeFormat(lang==='es'?'es':'en-US',{month:'long',day:'numeric',timeZone:'UTC',year:'numeric'})
     .format(new Date(updated+'T00:00:00Z'));
   $('.rs-head-copy h1').text(title);
   $('.rs-editorial-meta time').attr('datetime',updated).text(dateLabel);
@@ -123,4 +193,4 @@ for (const file of files) {
   });
   await fs.writeFile(output, $.html());
 }
-console.log(JSON.stringify({restoredGuideManuscripts:files.length}));
+console.log(JSON.stringify({restoredGuideManuscripts:files.length,spanishGuideManuscripts:spanishFiles.length}));

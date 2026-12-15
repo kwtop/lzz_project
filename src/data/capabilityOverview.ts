@@ -42,7 +42,7 @@ export const capabilityOverview:Record<string,CapabilityOverview> = {
   geometry:"Housings and automotive prototypes with thin walls, deep pockets and multiple interfaces.",
   workholding:"Thin sections need a review of stock dimensions, fixture support and stress relief.",
   materialFinish:"6061/6061-T6 and 7075 billet; 3003 for intercoolers. Blasting, brushing, polishing, anodizing, conversion coating and powder coating, where suitable.",
-  inspection:'Flatness and bore positions decide assembly fit. For thin sections and treated surfaces, we also confirm the measuring setup, finish criteria and what we record.'
+  inspection:'Flatness and bore position affect how an aluminum part fits at assembly. For thin sections or treated surfaces, we also agree on the measuring setup, finish criteria and what the inspection report will record.'
  },
  'stainless-steel-cnc-parts':{
   heading:'Stainless steel shafts, fittings and hardware',

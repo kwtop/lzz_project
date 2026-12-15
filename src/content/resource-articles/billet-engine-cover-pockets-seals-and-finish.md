@@ -12,7 +12,7 @@ sources: ["https://www.lzz-cnc.com/machined-parts/machining-examples/29-inch-dis
 
 ## Quick Answer
 
-Cut an engine cover underside pocket only as deep as you need to clear the installed hardware, then check the wall left to the finished outside. The section should also show the gasket seat and nearby bolt bosses. Start with 6061 if its temper meets your load and exposure requirements; compare 7075 if a tight section needs more strength. A broad face that flexes usually needs a shorter span or more material. Your socket and connectors need room to move with the cover installed. Fixed tool angles are enough unless the cutter has to change orientation during the cut.
+Make the pocket under the cover just deep enough to clear the installed hardware. Then check the wall thickness between the pocket and the finished outer surface. The section should also show the gasket seat and nearby bolt bosses. Start with 6061 if its temper meets your load and exposure requirements; compare 7075 if a tight section needs more strength. A broad face that flexes usually needs a shorter span or more material. Your socket and connectors need room to move with the cover installed. Fixed tool angles are enough unless the cutter has to change orientation during the cut.
 
 ## Where should an engine cover underside pocket stop?
 

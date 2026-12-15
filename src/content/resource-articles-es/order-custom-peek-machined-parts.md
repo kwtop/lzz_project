@@ -50,7 +50,7 @@ En componentes de PEEK que deban resistir agentes químicos, describe la exposic
 
 Conviene pensar cómo podría fallar la pieza si cambia durante el uso. Un separador puede dilatarse y consumir la holgura axial. Un retenedor sometido a esfuerzo puede perder la precarga por fluencia. Una pieza deslizante puede desgastar la pieza metálica más blanda con la que roza y seguir dentro de sus propias tolerancias. Cada caso se puede traducir en una observación en el útil que reproduce las condiciones de servicio, como el esfuerzo de giro tras un tiempo de inmersión o la separación en puntos definidos del ciclo. Asigna a cada medición un valor admisible y un momento concreto.
 
-Si el ensayo de exposición pone en duda el grado, inmoviliza el lote original y las muestras y registra qué elementos fallaron. Somete después el siguiente grado a las mismas cotas de acoplamiento y secuencia de ensayos. Un sustituto que supere la prueba química aún puede fallar en la retención de la rosca o en la conductividad. Indica en el pedido quién se encarga de repetir la homologación y qué supuestos sobre el material y el acabado cambian con ella.
+Si el ensayo de exposición pone en duda el grado, inmoviliza el lote original y las muestras y registra qué elementos fallaron. Para evaluar el siguiente grado, mantén las mismas cotas de acoplamiento y repite los ensayos en el mismo orden. Un sustituto que supere la prueba química aún puede fallar en la retención de la rosca o en la conductividad. Indica en el pedido quién se encarga de repetir la homologación y qué supuestos sobre el material y el acabado cambian con ella.
 
 ## ¿Cómo compruebas el material y las dimensiones a la llegada?
 

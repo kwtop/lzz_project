@@ -45,6 +45,30 @@ function verifyManuscript(a,b,en,es,article) {
  const index=b('.rs-reading-nav a').toArray();
  verify(es,index.length===headings.length && index.every((el,i)=>b(el).attr('href')==='#'+b(headings[i]).attr('id') && b(el).text()===b(headings[i]).text()),'reading index differs from headings');
 }
+function verifyRestoredGuide(a,b,en,es) {
+ const prose = page => page('.rs-guide-body [data-source-chapter] .rs-prose-content').find('p,li,th,td').toArray();
+ const headings = page => page('.rs-guide-body [data-source-chapter]').find('h2,h3,h4,h5,h6').toArray();
+ const figures = page => page('.rs-guide-body figure img').toArray().map(el=>page(el).attr('src'));
+ const references = page => page('.rs-guide-body .rs-prose-content a[href]').toArray().map(el=>{
+  const url=new URL(page(el).attr('href'),site+en);
+  if (url.origin===site && pairs.has(url.pathname)) url.pathname=pairs.get(url.pathname);
+  return url.href;
+ });
+ const numbers = value => (value.match(/\d+(?:[.,]\d+)*/g)||[]).sort().join('|');
+ verify(es,b('.rs-guide-body[data-guide-manuscript]').length===1,'Spanish full manuscript missing');
+ const original=prose(a), translated=prose(b);
+ verify(es,original.length>0 && original.length===translated.length,'incomplete full manuscript prose');
+ original.forEach((node,i)=>{
+  const target=translated[i];
+  if (!target) return;
+  verify(es,node.name===target.name && !!b(target).text().trim(),'incorrect restored block '+i);
+  verify(es,numbers(a(node).text())===numbers(b(target).text()),'changed figures in restored block '+i);
+ });
+ const before=headings(a), after=headings(b);
+ verify(es,digest(before.map(el=>[el.name,a(el).attr('id')]))===digest(after.map(el=>[el.name,b(el).attr('id')])),'full manuscript headings or anchors differ');
+ verify(es,digest(figures(a))===digest(figures(b)),'full manuscript images differ');
+ verify(es,digest(references(a))===digest(references(b)),'full manuscript link targets differ');
+}
 const mobileLabels = $ => $('main td[data-label]').map((_,el)=>$(el).attr('data-label')).get();
 const elements = 'main h1, main h2, main h3, main h4, main section, main figure, main table, main tr, main td, main th, main details, main img, main source, main video, main form, main [download]';
 function landmarks($) {
@@ -107,7 +131,7 @@ async function verifyPair([en,es]) {
  const sourceLayout = hasManuscript ? loadPage(a.html()) : a;
  const targetLayout = hasManuscript ? loadPage(b.html()) : b;
  if (hasManuscript) {
-  verify(es,b('main .rs-guide-body .rs-module').length > 0,'missing Spanish guide text');
+  verifyRestoredGuide(a,b,en,es);
   for (const page of [sourceLayout,targetLayout]) page('main .rs-guide-body, main .rs-reading-nav').remove();
  }
  const aLandmarks=landmarks(sourceLayout), bLandmarks=landmarks(targetLayout);

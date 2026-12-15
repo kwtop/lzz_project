@@ -7,13 +7,13 @@ export const corePages: SpanishPage[] = [
   cover:'milling-enclosure-operation', alt:'Fresa y carcasa de aluminio dentro de un centro de mecanizado CNC',
   sections:[
    {title:'Fresado, torneado y mecanizado de cinco ejes', body:['Una cavidad profunda limita el alcance de la fresa. Un agujero inclinado obliga a orientar la pieza o la herramienta. Revisamos el plano para decidir cómo sujetar la pieza y qué operaciones conviene hacer en cada montaje.'], links:['/capabilities/cnc-milling-service/','/capabilities/cnc-turning-service/','/capabilities/5-axis-cnc-machining/']},
-   {title:'Piezas y montajes de referencia', body:['En la galería puedes buscar una carcasa, un impulsor, un bloque o un racor parecido al tuyo. Los casos de mecanizado muestran cómo se sujeta cada pieza y desde qué cara entra la herramienta.'], links:['/machined-parts/gallery/','/machined-parts/machining-examples/']},
+   {title:'Piezas y montajes de referencia', body:['Busca en la galería una carcasa, un impulsor, un bloque o un racor que se parezca a tu pieza. En los casos de mecanizado puedes ver cómo se sujeta cada pieza y desde qué cara entra la herramienta.'], links:['/machined-parts/gallery/','/machined-parts/machining-examples/']},
    {title:'Inspección dimensional según plano', body:['En nuestro taller de Hangzhou disponemos de máquinas de medición por coordenadas (CMM), medidores de altura de precisión y equipos de medición óptica. Antes de fabricar, acordamos las cotas críticas, el método de control y el informe necesario.'], links:['/factory/']},
   ],
  },
  {
   en:'/capabilities/',path:'/capacidades/',title:'Procesos de mecanizado CNC y materiales',
-  lead:'Compara el fresado, el torneado y el mecanizado de 5 ejes y de piezas fundidas en nuestro taller de Hangzhou. Consulta ejemplos, materiales y métodos de inspección.',
+  lead:'En nuestro taller de Hangzhou fresamos y torneamos por CNC, mecanizamos en 5 ejes y hacemos el mecanizado final de piezas fundidas. Consulta ejemplos para comparar procesos y ver qué materiales y métodos de inspección convienen para tu pieza.',
   cover:'milling-enclosure-operation',alt:'Carcasa de aluminio sujeta en una fresadora CNC',
   sections:[
    {title:'Fresado, torneado y mecanizado de varias caras',body:['Con el fresado se hacen cavidades, caras planas y grupos de agujeros. El torneado se utiliza para mecanizar diámetros coaxiales, escalones y roscas. Si el plano combina caras inclinadas o perfiles curvos, revisamos si bastan varios montajes o conviene una máquina de cinco ejes.'],links:['/capabilities/cnc-milling-service/','/capabilities/cnc-turning-service/','/capabilities/5-axis-cnc-machining/','/capabilities/casting-machining/']},
@@ -23,7 +23,7 @@ export const corePages: SpanishPage[] = [
  },
  {
   en:'/factory/',path:'/taller/',title:'Taller CNC y control de calidad en Hangzhou',
-  lead:'Conoce el taller de LZZ y cómo pasamos del plano a la inspección final. El taller de Hangzhou ocupa 1 500 m² y cuenta con más de 40 máquinas y equipos auxiliares.',
+  lead:'Taller CNC de LZZ en Hangzhou, con 1 500 m², 8 máquinas de cinco ejes y 10 tornos CNC entre más de 40 máquinas y equipos auxiliares. Inspección con CMM según el pedido.',
   cover:'workshop-wide',alt:'Vista general del taller de mecanizado CNC de LZZ en Hangzhou',
   sections:[
    {title:'Preparación del trabajo',body:['Disponemos de centros de fresado CNC y tornos. Cuando hay que trabajar varias caras, valoramos si un centro de cinco ejes mejora el acceso y ayuda a conservar la posición relativa de los elementos mecanizados.'],links:['/capabilities/','/machined-parts/machining-examples/']},
@@ -46,12 +46,12 @@ export const corePages: SpanishPage[] = [
  },
  {
   en:'/machined-parts/machining-examples/',path:'/piezas/ejemplos-de-mecanizado/',title:'Ejemplos de mecanizado CNC',
-  lead:'Desde un panel de 29 pulgadas hasta una pieza cilíndrica torneada y fresada. Los ejemplos muestran cómo se apoya la pieza, qué caras se trabajan y qué relaciones se comprueban al finalizar.',
+  lead:'Consulta cómo mecanizamos la carcasa de una pantalla de 29 pulgadas y cómo torneamos y fresamos una pieza cilíndrica. Los ejemplos muestran los puntos de apoyo, las caras mecanizadas y las cotas que conviene comprobar entre esos elementos al final del trabajo.',
   listing:'examples',
  },
  {
   en:'/resources/',path:'/recursos/',title:'Recursos técnicos para comprar piezas CNC',
-  lead:'Prepara una solicitud de cotización, compara ofertas y deja claros los requisitos del plano. Las guías están pensadas para compras, ingeniería y calidad.',
+  lead:'Para pedir y comparar cotizaciones de mecanizado CNC, empieza por los requisitos del plano que afectan al precio y la inspección. Las guías ayudan a los equipos de compras, ingeniería y calidad a acordarlos.',
   sections:[
    {title:'Cotización y pedidos',body:['Encuentra listas de comprobación para enviar una solicitud completa, comparar ofertas con el mismo alcance y aprobar la primera pieza.'],links:['/resources/ordering/']},
    {title:'Guías técnicas de mecanizado',body:['Consulta qué indican los ajustes, las tolerancias y las referencias del plano, o cómo influyen el material y el acabado en la forma de inspeccionar.'],links:['/resources/technical-guides/']},
