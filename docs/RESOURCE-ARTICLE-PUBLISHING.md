@@ -136,3 +136,12 @@ The 46 English articles first issued from December 2 through 14 now have Spanish
 Each entry in `src/data/es/publications.json` records the source ID, paired routes, localized headline, title tag, description, alt text and caption. Store the full Spanish Markdown body under `src/content/resource-articles-es/` with the same filename as its English source. Keep the original order of headings, paragraphs, tables and citations. Internal URLs in the source use the English canonical path and the build maps them to the Spanish equivalent. The build keeps fragment identifiers stable across the two languages.
 
 Add the Spanish public path to `src/data/spanishRelease.json` and record the article and changed directories in `src/data/pageLastModified.json`. Run `node scripts/verify-spanish.mjs` after the build to check the two-way language switch, source links, reading index, media and content structure.
+
+## 2026-12-24
+
+Full manuscripts from the approved keyword library. Word counts exclude frontmatter, H1 and link destinations. Preserve the existing production API and withdrawn routes. For a fresh API bundle, run scripts/apply-withdrawn-routes.mjs on the staged Pages folder once.
+
+- G04-A2 · /resources/technical-guides/five-axis-tool-access-and-finish/ · /es/recursos/guias-tecnicas/acceso-herramienta-acabado-cinco-ejes/ · /media/evidence/five-axis-operation-1600.webp · 2907 to 2869 words
+- G10-A1 · /resources/ordering/stainless-cnc-machining-quote-and-acceptance/ · /es/recursos/pedidos/cotizar-piezas-inoxidables-y-verificar-el-acabado/ · /media/Custom-CNC-Turned-Stainless-Steel-Components-Manufacturer-and-Precision-Shaft-Supplier-1764816944325--cacdc81da0.webp · 2879 to 2877 words
+- G12-A1 · /resources/ordering/quote-small-batch-cnc-brass-parts/ · /es/recursos/pedidos/cotizar-lotes-pequenos-de-piezas-de-laton/ · /media/source-details/metal-brass-batch-1200.webp · 2869 to 2897 words
+- G17-A1 · /resources/ordering/order-nylon-guides-in-a-defined-condition/ · /es/recursos/pedidos/pedir-guias-de-nailon-con-humedad-definida/ · /media/capabilities-section-20261014/plastic-support-1200.webp · 2946 to 2962 words

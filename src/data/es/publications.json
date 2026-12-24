@@ -504,5 +504,49 @@
     "lead": "Define el método de medida de la dureza y las condiciones de apoyo del rodillo para comprobar el diámetro acabado, el descentramiento o salto radial y el perfil de la superficie.",
     "alt": "Tres rodillos de recubrimiento claro con los extremos metálicos del eje a la vista",
     "caption": "Rodillos recubiertos del archivo de LZZ. El plano debe especificar el compuesto y la dureza del recubrimiento."
+  },
+  {
+    "sourceId": "G04-A2",
+    "published": "2026-12-24",
+    "en": "/resources/technical-guides/five-axis-tool-access-and-finish/",
+    "path": "/recursos/guias-tecnicas/acceso-herramienta-acabado-cinco-ejes/",
+    "title": "Diseño para facilitar el acceso de la herramienta y el acabado superficial en el mecanizado CNC de cinco ejes",
+    "seoTitle": "Mecanizado de 5 ejes, acceso y acabado de superficies",
+    "lead": "Cuándo basta el mecanizado 3+2 y cuándo hace falta el movimiento simultáneo de cinco ejes. Evalúe el portaherramientas, los amarres y el acabado de las curvas.",
+    "alt": "Pieza metálica sobre una mesa basculante giratoria bajo el husillo",
+    "caption": "Al inclinar la mesa, la herramienta puede pasar libremente junto a la pieza y el portaherramientas llegar a tocar una brida."
+  },
+  {
+    "sourceId": "G10-A1",
+    "published": "2026-12-24",
+    "en": "/resources/ordering/stainless-cnc-machining-quote-and-acceptance/",
+    "path": "/recursos/pedidos/cotizar-piezas-inoxidables-y-verificar-el-acabado/",
+    "title": "Cómo solicitar una cotización de piezas de acero inoxidable mecanizadas por CNC según las condiciones de servicio",
+    "seoTitle": "Piezas CNC de acero inoxidable, cotización y control final",
+    "lead": "Cómo comparar ofertas para piezas de acero inoxidable según el entorno químico, el pasivado, el electropulido, la trazabilidad y el ajuste final.",
+    "alt": "Dos anillos mecanizados con interiores escalonados, taladros y marcas grabadas",
+    "caption": "En un anillo escalonado, señale qué diámetro interior y qué cara de asiento deben cumplir el plano tras el tratamiento."
+  },
+  {
+    "sourceId": "G12-A1",
+    "published": "2026-12-24",
+    "en": "/resources/ordering/quote-small-batch-cnc-brass-parts/",
+    "path": "/recursos/pedidos/cotizar-lotes-pequenos-de-piezas-de-laton/",
+    "title": "Cómo pedir lotes pequeños de piezas de latón mecanizadas por CNC con inspección final",
+    "seoTitle": "Cómo cotizar lotes pequeños de piezas de latón CNC",
+    "lead": "Defina la aleación de latón, los límites de plomo y la aprobación del prototipo. Acuerde cómo verificar la rosca y la estanqueidad tras el niquelado.",
+    "alt": "Racores de latón con cuerpo hexagonal y extremos roscados",
+    "caption": "El calibre comprueba la rosca. La cara de sellado necesita su propio criterio de aceptación en el plano."
+  },
+  {
+    "sourceId": "G17-A1",
+    "published": "2026-12-24",
+    "en": "/resources/ordering/order-nylon-guides-in-a-defined-condition/",
+    "path": "/recursos/pedidos/pedir-guias-de-nailon-con-humedad-definida/",
+    "title": "Cómo pedir guías y piezas de nailon a medida con un estado de humedad definido",
+    "seoTitle": "Guías de nailon mecanizadas y control de humedad",
+    "lead": "Cómo cotizar guías de nailon, acordar el acondicionamiento y verificar las medidas del lote. Pruebe el deslizamiento con la carga y la temperatura de servicio.",
+    "alt": "Pieza de polímero con una cavidad, sujeta sobre una placa rectangular",
+    "caption": "Los puntos de apoyo influyen en la lectura. Indíquelos en el plano de inspección y registre el estado de humedad al medir."
   }
 ]

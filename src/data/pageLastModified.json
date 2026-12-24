@@ -8,9 +8,9 @@
       "reason": "Added Hangzhou manufacturing capacity, sample enquiries, workshop visits and supplier verification."
     },
     "/resources/": {
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-24",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Linked the new CNC purchasing and design articles."
+      "reason": "Linked new bilingual machining guides."
     },
     "/resources/faq/": {
       "lastmod": "2026-11-08",
@@ -18,14 +18,14 @@
       "reason": "Published directory, introduction or FAQ copy changed."
     },
     "/resources/ordering/": {
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-24",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Linked the new CNC purchasing and design articles."
+      "reason": "Linked new bilingual machining guides."
     },
     "/resources/technical-guides/": {
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-24",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Linked the new CNC purchasing and design articles."
+      "reason": "Linked new bilingual machining guides."
     },
     "/resources/ordering/cnc-machining-cost-factors/": {
       "lastmod": "2026-11-16",
@@ -478,14 +478,14 @@
       "reason": "Improved reference matching, relevance ordering and mobile browsing."
     },
     "/es/recursos/guias-tecnicas/": {
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-24",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Linked the new Spanish articles."
+      "reason": "Linked new bilingual machining guides."
     },
     "/es/recursos/pedidos/": {
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-24",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Linked the new Spanish articles."
+      "reason": "Linked new bilingual machining guides."
     },
     "/es/piezas/ejemplos-de-mecanizado/torneado-y-fresado-de-pieza-cilindrica/": {
       "lastmod": "2026-12-12",
@@ -1113,9 +1113,49 @@
       "reason": "Published the full Spanish article."
     },
     "/es/recursos/": {
-      "lastmod": "2026-12-14",
+      "lastmod": "2026-12-24",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
-      "reason": "Linked the new Spanish articles."
+      "reason": "Linked new bilingual machining guides."
+    },
+    "/resources/technical-guides/five-axis-tool-access-and-finish/": {
+      "lastmod": "2026-12-24",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published complete buyer guide with sourcing comparison."
+    },
+    "/es/recursos/guias-tecnicas/acceso-herramienta-acabado-cinco-ejes/": {
+      "lastmod": "2026-12-24",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published complete buyer guide with sourcing comparison."
+    },
+    "/resources/ordering/stainless-cnc-machining-quote-and-acceptance/": {
+      "lastmod": "2026-12-24",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published complete buyer guide with sourcing comparison."
+    },
+    "/es/recursos/pedidos/cotizar-piezas-inoxidables-y-verificar-el-acabado/": {
+      "lastmod": "2026-12-24",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published complete buyer guide with sourcing comparison."
+    },
+    "/resources/ordering/quote-small-batch-cnc-brass-parts/": {
+      "lastmod": "2026-12-24",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published complete buyer guide with sourcing comparison."
+    },
+    "/es/recursos/pedidos/cotizar-lotes-pequenos-de-piezas-de-laton/": {
+      "lastmod": "2026-12-24",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published complete buyer guide with sourcing comparison."
+    },
+    "/resources/ordering/order-nylon-guides-in-a-defined-condition/": {
+      "lastmod": "2026-12-24",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published complete buyer guide with sourcing comparison."
+    },
+    "/es/recursos/pedidos/pedir-guias-de-nailon-con-humedad-definida/": {
+      "lastmod": "2026-12-24",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published complete buyer guide with sourcing comparison."
     }
   }
 }
