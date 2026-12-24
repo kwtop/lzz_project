@@ -21,7 +21,7 @@ const sourceIds=new Set<string>();
 
 export const publishedResourceArticles:PublishedArticle[]=drafts.map(draft=>{
  const {category,slug,sourceId,title,seoTitle,description,published,image,sources}=draft.frontmatter;
- if(!['technical-guides','ordering'].includes(category)||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)||!/^(?:G\d{2}-A[12]|AU-\d{2})$/.test(sourceId)){
+ if(!['technical-guides','ordering'].includes(category)||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)||!/^G\d{2}-A[12]$/.test(sourceId)){
   throw new Error('Invalid resource article route or source ID: '+draft.file);
  }
  if(!title?.trim()||!seoTitle?.trim()||!description?.trim()||!/^\d{4}-\d{2}-\d{2}$/.test(published)||
