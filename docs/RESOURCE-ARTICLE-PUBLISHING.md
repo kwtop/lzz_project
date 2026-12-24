@@ -136,3 +136,13 @@ The 46 English articles first issued from December 2 through 14 now have Spanish
 Each entry in `src/data/es/publications.json` records the source ID, paired routes, localized headline, title tag, description, alt text and caption. Store the full Spanish Markdown body under `src/content/resource-articles-es/` with the same filename as its English source. Keep the original order of headings, paragraphs, tables and citations. Internal URLs in the source use the English canonical path and the build maps them to the Spanish equivalent. The build keeps fragment identifiers stable across the two languages.
 
 Add the Spanish public path to `src/data/spanishRelease.json` and record the article and changed directories in `src/data/pageLastModified.json`. Run `node scripts/verify-spanish.mjs` after the build to check the two-way language switch, source links, reading index, media and content structure.
+
+## 2026-12-24
+
+Australian scenarios from AU-LZZ-20261216, published by LZZ Precision. Each guide pairs a verified product photograph with a labelled generated scene. Comparisons refer to the linked catalogue specifications, without claims of equivalent certification or performance.
+
+- AU-01 · 01-fremantle.md · /resources/technical-guides/stainless-flange-tea-staining-fremantle/ · /es/recursos/guias-tecnicas/manchas-en-bridas-inoxidables-fremantle/ · /media/product-sources-20261015/p19-framed-1200.webp · /media/australia-20261224/01-fremantle.webp
+- AU-02 · 02-sydney.md · /resources/ordering/watermark-brass-fittings-sydney/ · /es/recursos/pedidos/watermark-laton-agua-potable-sidney/ · /media/product-sources-20261015/p27-800.webp · /media/australia-20261224/02-sydney.webp
+- AU-03 · 03-mildura.md · /resources/technical-guides/bspt-npt-irrigation-adapter-mildura/ · /es/recursos/guias-tecnicas/adaptador-riego-bspt-npt-mildura/ · /media/source-details/metal-brass-batch-1200.webp · /media/australia-20261224/03-mildura.webp
+- AU-04 · 04-melbourne.md · /resources/ordering/display-housing-freight-inspection-melbourne/ · /es/recursos/pedidos/inspeccion-transporte-carcasa-pantalla-melbourne/ · /media/evidence/display-housing-panel-1600.webp · /media/australia-20261224/04-melbourne.webp
+- AU-05 · 05-kalgoorlie.md · /resources/ordering/spare-stepped-shafts-kalgoorlie/ · /es/recursos/pedidos/ejes-escalonados-repuesto-kalgoorlie/ · /media/source-details/metal-turned-shaft-1200.webp · /media/australia-20261224/05-kalgoorlie.webp
