@@ -548,5 +548,35 @@
     "lead": "Cómo cotizar guías de nailon, acordar el acondicionamiento y verificar las medidas del lote. Pruebe el deslizamiento con la carga y la temperatura de servicio.",
     "alt": "Pieza de polímero con una cavidad, sujeta sobre una placa rectangular",
     "caption": "Los puntos de apoyo influyen en la lectura. Indíquelos en el plano de inspección y registre el estado de humedad al medir."
+  },
+  {
+    "sourceId": "G01-A1",
+    "en": "/resources/ordering/compare-cnc-machining-quotations/",
+    "path": "/recursos/pedidos/comparar-cotizaciones-cnc/",
+    "title": "Cómo comparar cotizaciones de mecanizado CNC de China",
+    "seoTitle": "Cómo comparar cotizaciones de mecanizado CNC de China",
+    "lead": "Compare el costo de la pieza terminada con la misma revisión de plano, el mismo acabado y el mismo punto de entrega. Separe los costos fijos del precio por pieza.",
+    "alt": "Soporte mecanizado junto a dos documentos sobre una superficie de trabajo",
+    "caption": "Para este soporte, compare ambas ofertas con los mismos requisitos de acabado e inspección."
+  },
+  {
+    "sourceId": "G01-A2",
+    "en": "/resources/technical-guides/cnc-process-selection/",
+    "path": "/recursos/guias-tecnicas/elegir-proceso-de-mecanizado/",
+    "title": "Fresado o torneado CNC de piezas a medida: ¿qué detalles deciden la elección?",
+    "seoTitle": "Fresado o torneado CNC según la geometría de la pieza",
+    "lead": "Elija entre torneado y fresado CNC según las superficies de apoyo y los ajustes. Defina tolerancias, material y zonas que deben quedar sin recubrimiento.",
+    "alt": "Eje torneado y bloque con cavidades junto a las herramientas de corte correspondientes",
+    "caption": "La herramienta de torneado perfila el eje. La fresa abre la cavidad del bloque."
+  },
+  {
+    "sourceId": "G05-A2",
+    "en": "/resources/ordering/machined-prototype-approval-checklist/",
+    "path": "/recursos/pedidos/aprobar-un-prototipo-mecanizado/",
+    "title": "Qué debe demostrar un prototipo mecanizado por CNC antes de pasar a producción",
+    "seoTitle": "Cómo aprobar un prototipo CNC antes de fabricar el lote",
+    "lead": "Separe las pruebas de ajuste, acabado y funcionamiento. Determine qué puede aprobar con la primera muestra y qué debe repetir en una pieza de serie.",
+    "alt": "Soporte mecanizado comparado con la pieza con la que se monta",
+    "caption": "La prueba de montaje permite evaluar esta unión. Por sí sola no garantiza el ajuste de las piezas del próximo lote."
   }
 ]

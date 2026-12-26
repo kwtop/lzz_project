@@ -7,7 +7,11 @@ import {orderingPages,guidePages} from './es/resources';
 import publications from './es/publications.json';
 import type {SpanishPage} from './es/types';
 
-export const spanishPages:SpanishPage[]=[...corePages,...servicePages,...partPages,...examplePages,...orderingPages,...guidePages,...newsPages,
+export const spanishPages:SpanishPage[]=[...corePages,...servicePages,...partPages,...examplePages,...[...orderingPages,...guidePages].filter(page=>{
+ const replacement=publications.find(article=>article.en===page.en);
+ if(replacement&&replacement.path!==page.path)throw new Error('Spanish guide URL changed: '+page.en);
+ return !replacement;
+}),...newsPages,
  ...publications.map(article=>({...article,kind:'article' as const})),
 ];
 export const esHref=(path:string)=>path==='/'?'/es/':'/es'+path;

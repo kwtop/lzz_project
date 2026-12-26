@@ -16,10 +16,11 @@ const {publication}=Astro.props;
 const {Content,frontmatter}=publication;
 const {title,seoTitle,description,published,category,sources,image:cover}=frontmatter;
 const modified=(lastModified.pages as Record<string,{lastmod:string}>)[publication.href]?.lastmod||published;
+if(!modified)throw new Error('Missing guide modification date: '+publication.href);
 const guideSections=(await publication.getHeadings()).filter(item=>item.depth===2);
 const articleSection=category==='technical-guides'?'Technical guides':'RFQ & ordering';
 const preserveImage=cover.origin==='cad-reference'||cover.origin==='source-retouch';
-const dateLabel=new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date(published+'T00:00:00Z'));
+const dateLabel=new Intl.DateTimeFormat('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'UTC'}).format(new Date((published||modified)+'T00:00:00Z'));
 const quoteHref='/quote/?'+new URLSearchParams({part:title,source:publication.href}).toString();
 ---
 <Layout title={seoTitle} description={description} article articleHeadline={title} articlePublished={published} articleModified={modified} articleImage={cover.src} articleImageAlt={cover.alt} articleAuthor articleSection={articleSection} articleSources={sources} cta={false}>
@@ -28,7 +29,7 @@ const quoteHref='/quote/?'+new URLSearchParams({part:title,source:publication.hr
    <div class="rs-head-copy">
     <h1>{title}</h1>
     <p>{description}</p>
-    <p class="rs-editorial-meta"><a href="/about/company-profile/">LZZ Precision</a><time datetime={published}>{dateLabel}</time></p>
+    <p class="rs-editorial-meta"><a href="/about/company-profile/">LZZ Precision</a><time datetime={published||modified}>{dateLabel}</time></p>
    </div>
    <figure class="pi-visual pi-guide-cover published-hero" data-image-origin={cover.origin}>
     <EditorialImage image={cover} eager fit={preserveImage?'contain':undefined}/>

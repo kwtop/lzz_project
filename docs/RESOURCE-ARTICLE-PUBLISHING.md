@@ -145,3 +145,11 @@ Full manuscripts from the approved keyword library. Word counts exclude frontmat
 - G10-A1 · /resources/ordering/stainless-cnc-machining-quote-and-acceptance/ · /es/recursos/pedidos/cotizar-piezas-inoxidables-y-verificar-el-acabado/ · /media/Custom-CNC-Turned-Stainless-Steel-Components-Manufacturer-and-Precision-Shaft-Supplier-1764816944325--cacdc81da0.webp · 2879 to 2877 words
 - G12-A1 · /resources/ordering/quote-small-batch-cnc-brass-parts/ · /es/recursos/pedidos/cotizar-lotes-pequenos-de-piezas-de-laton/ · /media/source-details/metal-brass-batch-1200.webp · 2869 to 2897 words
 - G17-A1 · /resources/ordering/order-nylon-guides-in-a-defined-condition/ · /es/recursos/pedidos/pedir-guias-de-nailon-con-humedad-definida/ · /media/capabilities-section-20261014/plastic-support-1200.webp · 2946 to 2962 words
+
+## 2026-12-26
+
+In-place bilingual revisions at the original URLs. Full manuscripts from the approved keyword library. Word counts exclude frontmatter, H1 and link destinations. Preserve the existing production API and withdrawn routes. For a fresh API bundle, run scripts/apply-withdrawn-routes.mjs on the staged Pages folder once.
+
+- G01-A1 · /resources/ordering/compare-cnc-machining-quotations/ · /es/recursos/pedidos/comparar-cotizaciones-cnc/ · /media/brand-photography-20261018/guide-quotations-1440.webp · 2985 to 3134 words
+- G01-A2 · /resources/technical-guides/cnc-process-selection/ · /es/recursos/guias-tecnicas/elegir-proceso-de-mecanizado/ · /media/brand-photography-20261018/guide-process-selection-1440.webp · 3006 to 3221 words
+- G05-A2 · /resources/ordering/machined-prototype-approval-checklist/ · /es/recursos/pedidos/aprobar-un-prototipo-mecanizado/ · /media/brand-photography-20261018/guide-sample-approval-1440.webp · 2772 to 2691 words

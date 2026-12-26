@@ -9,7 +9,8 @@ interface ArticleFrontmatter {
  title:string;
  seoTitle:string;
  description:string;
- published:string;
+ published?:string;
+ replacesGuide?:boolean;
  image:InteriorImage;
  sources:string[];
 }
@@ -19,12 +20,12 @@ const drafts=Object.values(import.meta.glob<MarkdownInstance<ArticleFrontmatter>
 const routes=new Set<string>();
 const sourceIds=new Set<string>();
 
-export const publishedResourceArticles:PublishedArticle[]=drafts.map(draft=>{
+const articles:PublishedArticle[]=drafts.map(draft=>{
  const {category,slug,sourceId,title,seoTitle,description,published,image,sources}=draft.frontmatter;
  if(!['technical-guides','ordering'].includes(category)||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)||!/^G\d{2}-A[12]$/.test(sourceId)){
   throw new Error('Invalid resource article route or source ID: '+draft.file);
  }
- if(!title?.trim()||!seoTitle?.trim()||!description?.trim()||!/^\d{4}-\d{2}-\d{2}$/.test(published)||
+ if(!title?.trim()||!seoTitle?.trim()||!description?.trim()||(!draft.frontmatter.replacesGuide&&!/^\d{4}-\d{2}-\d{2}$/.test(published||''))||
     !image?.src?.startsWith('/media/')||!image.alt?.trim()||!image.caption?.trim()||!image.origin||image.width<=0||image.height<=0||
     !Array.isArray(sources)||sources.some(source=>!source.startsWith('https://'))){
   throw new Error('Incomplete resource article metadata: '+draft.file);
@@ -34,4 +35,15 @@ export const publishedResourceArticles:PublishedArticle[]=drafts.map(draft=>{
  routes.add(href);
  sourceIds.add(sourceId);
  return {...draft,href};
-}).sort((a,b)=>b.frontmatter.published.localeCompare(a.frontmatter.published)||a.frontmatter.sourceId.localeCompare(b.frontmatter.sourceId));
+}).sort((a,b)=>(b.frontmatter.published||'').localeCompare(a.frontmatter.published||'')||a.frontmatter.sourceId.localeCompare(b.frontmatter.sourceId));
+
+ // Revisions keep their original directory cards and URLs.
+export const publishedResourceArticles=articles.filter(item=>!item.frontmatter.replacesGuide);
+export function guidePublications(category:ResourceArticleCategory,guides:{slug:string}[]){
+ const matches=articles.filter(item=>item.frontmatter.category===category);
+ const existing=new Set(guides.map(item=>item.slug));
+ for(const {frontmatter:entry} of matches){
+  if(existing.has(entry.slug)!==!!entry.replacesGuide)throw new Error('Unexpected guide replacement: '+entry.slug);
+ }
+ return matches;
+}
