@@ -104,7 +104,7 @@ Use the same conditioning, support, instrument method and named measurement poin
 
 ## Sources
 
-- [LZZ CNC: Custom OEM CNC machined non-metallic components and insulating parts](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-machined-non-metallic-components-insulating-parts/)
+- [LZZ Precision · Machined plastic insulators and non-metallic components](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-machined-non-metallic-components-insulating-parts/)
 - [LZZ CNC: Critical features CNC drawing](https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/)
 - [IEC: IEC 60243-1 electric strength of insulating materials, short-time tests](https://webstore.iec.ch/en/publication/1101)
 - [LZZ CNC: Why machined plastic parts need defined measurement conditions](https://www.lzz-cnc.com/resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/)

@@ -8,7 +8,7 @@
 
 La distancia entre el hombro y el agujero determina la longitud necesaria. No hay una profundidad de encaje que sirva para todos los pedidos. En la sección de montaje, indica dónde empieza el diámetro útil del agujero, hasta dónde llega y dónde se detiene el pasador. Una punta redondeada o achaflanada puede entrar por la boca sin que la parte cilíndrica llegue al interior. Para determinar la profundidad de encaje del posicionador de muelle, el responsable del diseño establece primero el solape mínimo útil y a partir de ahí calcula la posición extendida que debe garantizar el plano.
 
-**Ejemplo.** Desde el hombro de montaje, el pasador extendido sobresale al menos 9.00 mm y la parte útil del agujero empieza a una distancia máxima de 5.20 mm. Con esos límites, el solape axial mínimo es 9.00 − 5.20 = 3.80 mm. Si el chaflán o el redondeo de la punta ocupa 0.60 mm en sentido axial, quedan 3.20 mm de solape cilíndrico útil, siempre que el agujero tenga profundidad suficiente y esté alineado con el pasador. Son límites geométricos y no definen la carga admisible.
+**Ejemplo.** Desde el hombro de montaje, el pasador extendido sobresale al menos 9,00 mm y la parte útil del agujero empieza a una distancia máxima de 5,20 mm. Con esos límites, el solape axial mínimo es 9,00 − 5,20 = 3,80 mm. Si el chaflán o el redondeo de la punta ocupa 0,60 mm en sentido axial, quedan 3,20 mm de solape cilíndrico útil, siempre que el agujero tenga profundidad suficiente y esté alineado con el pasador. Son límites geométricos y no definen la carga admisible.
 
 La retracción se comprueba con el otro extremo de la cadena de cotas. La carrera del posicionador debe dejar la punta libre, incluso con el mayor saliente residual y con la superficie móvil en su punto más próximo. Ten en cuenta su recorrido y las variaciones de altura de los apoyos, de los separadores y de la alineación. Una punta más larga puede alcanzar el agujero más lejano y aun así raspar la corredera al retraerse. Si el útil tiene varios puntos de indexado, el plano y la prueba deben abarcar el caso más desfavorable de entrada y la posición que deja la pieza móvil más cerca de la punta.
 
@@ -98,7 +98,7 @@ Da prioridad al diámetro de trabajo, la longitud útil, el tramo de deslizamien
 
 ## Fuentes
 
-- [LZZ CNC: Fabricación de posicionadores de muelle y pasadores de bloqueo de precisión en acero inoxidable](https://www.lzz-cnc.com/machined-parts/gallery/precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier/)
+- [LZZ Precision · Posicionadores de muelle y pasadores de bloqueo](https://www.lzz-cnc.com/machined-parts/gallery/precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier/)
 - [JW Winco: Posicionadores de muelle GN 817, cotas y fuerzas](https://live-catalog.jwwinco.com/pdf/winco/US/817.pdf?dispositiontype=attachment)
 - [Elesa+Ganter: Posicionadores de muelle GN 823](https://www.elesa-ganter.com/siteassets/PDF/EN/GN%20823.pdf)
 - [Outokumpu: Ficha de la gama Supra](https://otke-cdn.outokumpu.com/-/media/files/products/supra/outokumpu-supra-range-datasheet.pdf?modified=20251117111951&revision=7a909396-d1f3-4d36-9c1c-99606be41fd2#page=2)

@@ -43,7 +43,7 @@ export const exampleComparison:Record<string,string>={
  'precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier':'Locking-pin fits and the interfaces of a spring-loaded assembly.',
  'precision-cnc-turned-brass-components-manufacturer-and-copper-parts-supplier':'Threaded fitting forms. Define the thread, sealing surfaces and exact alloy for the order.',
  'custom-oem-cnc-machined-plastic-parts-manufacturer':'Milled and turned polymer parts with mating features.',
- 'precision-machining-for-functional-plastic-blocks-structural-components':'A circular polymer form with central and perimeter holes. Show the mating faces and assembly loads.',
+ 'precision-machining-for-functional-plastic-blocks-structural-components':'This circular polymer part has a central bore, four holes around it and curved recesses along the edge. Show the mating faces and assembly loads.',
  'precision-cnc-machining-for-complex-plastic-geometries-and-tight-tolerances':'Grouped bar forms with repeated holes. Review tool access and geometry for your new drawing.',
  'custom-automotive-performance-parts-manufacturer-and-aluminum-intercooler-prototype-supplier':'Intake and cooling-system interfaces for prototype fit checks.',
  'custom-cnc-machined-electronic-throttle-body-manufacturer-and-automotive-prototype-supplier':'Throttle-body bores and mounting interfaces for development checks.',

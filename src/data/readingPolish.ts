@@ -181,7 +181,7 @@ export const studyReadingPolish:Record<string,StudyReadingPolish>={
       "A hole cut in the second setup may need a set position relative to a bore or face cut in the first. Measuring its diameter won't show that.",
       "We inspect to your released drawing, after the final finish, supported as you specify. Sampling and reports are set for your order, not by these photos."
     ],
-    "heroIntro": "The two workshop photos show the same part before and after a change of setup. Once the clamps come off, how do we line up the next cut with the surfaces we just machined?",
+    "heroIntro": "The photos show two milling operations on the same part. When a second setup is needed, how do we line up the next cut with the surfaces we just machined?",
     "acceptanceHeading": "Evaluate the relationship across both setups"
   }
 };

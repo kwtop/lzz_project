@@ -72,6 +72,8 @@ Your hardware can stop the flange seating too. A washer that rides on a nearby w
 
 A flatness result is not a leak test. If the order calls for an air-side check, the tester needs the finished housing, actual gasket and mate, installed fasteners and procedure and pass limit for that boundary. A dimension report and a leak result should both identify the revision and condition. That way a failed seal can be investigated against the surface and assembly it used, not an earlier bare part.
 
+For the [first throttle body housing inspection](/resources/ordering/order-custom-cnc-throttle-body-housings/), state whether the flange is free or bolted to a fixture. A bore measurement in one condition may not explain a sticking plate in the other.
+
 ## When does a casting beat machining from billet?
 
 In a billet vs cast throttle housing decision, billet is the straightforward route for a prototype or changing design if the blank supports the work and the bore and cross-holes are reachable. Fixed-angle positioning may be enough for the flange and shaft seats; a continuously changing cutter angle is a different job. Our [five-axis CNC machining capabilities](https://www.lzz-cnc.com/capabilities/5-axis-cnc-machining/) page distinguishes indexed and simultaneous motion and the limits imposed by the blank, spindle and fixture. Fewer remounts are an advantage only if throttle housing tool access lets the cutter and gauge get to the faces that set the fit.
@@ -108,7 +110,7 @@ No. A billet part can show that a shared bore, shaft and flange layout fits. The
 
 ## Sources
 
-- [LZZ CNC: Custom CNC machined electronic throttle body manufacturer and automotive prototype supplier](https://www.lzz-cnc.com/machined-parts/gallery/custom-cnc-machined-electronic-throttle-body-manufacturer-and-automotive-prototype-supplier/)
+- [LZZ Precision · CNC machined throttle body housings](https://www.lzz-cnc.com/machined-parts/gallery/custom-cnc-machined-electronic-throttle-body-manufacturer-and-automotive-prototype-supplier/)
 - [LZZ CNC: How to specify fits and runout on turned parts](https://www.lzz-cnc.com/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/)
 - [Bosch Mobility: Electronic throttle valve](https://www.bosch-mobility.com/en/solutions/air-management/electronic-throttle-valve/)
 - [Bosch Motorsport: Electronic Throttle Body data sheet](https://www.bosch-motorsport.com/content/downloads/Raceparts/Resources/pdf/Data%20Sheet_68749835_Electronic_Throttle_Body.pdf)

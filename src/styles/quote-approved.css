@@ -65,6 +65,7 @@ body.redesign-site[data-reading-path="/quote/"] {
  main#main :is(.inquiry-file-notes,.inquiry-page-origin) a {color:#913b20;text-decoration:underline;text-underline-offset:3px}
  main#main .inquiry-file-notes {display:flex;flex-wrap:wrap;align-items:center;gap:0 14px;justify-content:space-between;font:400 1rem/1.45 var(--body);color:#535951;margin-top:8px}
  main#main .inquiry-file-notes a {padding-block:5px}
+ main#main .inquiry-nda {margin:4px 0 8px;max-width:64ch;font:400 1rem/1.5 var(--body);color:#484d49}
  main#main .inquiry-file-help {margin:0;font-size:1rem}
  main#main .inquiry-file-help summary {color:#85371e;cursor:pointer;line-height:1.4;min-height:34px;padding:5px 0}
  main#main .inquiry-file-help p,main#main .inquiry-page-origin {margin:0 0 8px;font:400 1rem/1.5 var(--body);color:#525752}

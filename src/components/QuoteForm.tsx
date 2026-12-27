@@ -432,6 +432,9 @@ export default function QuoteForm({ references, adapter, locale="en" }: Props) {
                 </span>
                 <a href={es ? "/es/privacidad/#selected-files" : "/privacy/#selected-files"} target="_blank" rel="noopener">{t("File privacy")}</a>
               </div>
+              <p className="inquiry-nda">{es
+                ? "¿Necesitas un acuerdo de confidencialidad? Puedes pedirlo sin adjuntar el plano. Indica el material, las medidas aproximadas y la cantidad."
+                : "Need an NDA first? You can request one without attaching a drawing. Include the material, approximate size and quantity."}</p>
               <details className="inquiry-file-help">
                 <summary>{t("File formats and larger files")}</summary>
                 <p>{es?attachmentFormatsLabel.replace(" or "," o "):attachmentFormatsLabel}.</p>

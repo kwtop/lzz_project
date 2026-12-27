@@ -6,7 +6,7 @@ Define la tolerancia del diámetro de paso según la holgura que necesitan la ma
 
 Para definir la holgura entre la mariposa y el conducto, usa una sección con la mariposa y el eje reales montados. Una mariposa biselada en su ángulo de cierre presenta a la pared un borde distinto del que ves cuando está parcialmente abierta. Si el conducto tiene conicidad, rebajes o interrupciones, muestra las franjas de trabajo a las profundidades pertinentes además del diámetro de entrada. Por eso nuestra [referencia de geometría y ajuste de carcasas de mariposa](https://www.lzz-cnc.com/machined-parts/gallery/custom-cnc-machined-electronic-throttle-body-manufacturer-and-automotive-prototype-supplier/) relaciona la sección del conducto con los apoyos del eje, la mariposa, la brida y la fijación del actuador.
 
-**Sección ilustrativa sin valor de límite de diseño.** Un conducto circular de 60.06 mm y una mariposa circular concéntrica de 60.00 mm difieren en 0.06 mm de diámetro. La holgura a cada lado en ese plano es (60.06 − 60.00) ÷ 2 = 0.03 mm. Si desplazas el centro de la mariposa hacia una pared, la holgura de ese lado disminuye aunque ambos diámetros se mantengan.
+**Sección ilustrativa sin valor de límite de diseño.** Un conducto circular de 60,06 mm y una mariposa circular concéntrica de 60,00 mm difieren en 0,06 mm de diámetro. La holgura a cada lado en ese plano es (60,06 − 60,00) ÷ 2 = 0,03 mm. Si desplazas el centro de la mariposa hacia una pared, la holgura de ese lado disminuye aunque ambos diámetros se mantengan.
 
 Al fijar la tolerancia del diámetro de paso real, el diseñador debe considerar el perfil y el ángulo instalado de la mariposa, la línea central del eje y su movimiento admisible, y la forma del conducto en toda la zona de barrido. Incluye el apriete de la brida y la temperatura si modifican las posiciones relativas. La holgura mínima puede aparecer cerca de un tope o una transición del conducto, lejos de la sección de menor diámetro. Identifica en el plano esas posiciones y los límites que verificarás en ellas.
 
@@ -60,6 +60,8 @@ Los accesorios también pueden impedir que la brida asiente. Una arandela que se
 
 El resultado de planitud no acredita la estanqueidad. Si el pedido exige un control del lado del aire, el responsable de la prueba necesita la carcasa terminada, la junta y la pieza de acoplamiento reales, las fijaciones instaladas y el procedimiento y límite de aceptación de esa envolvente. Tanto el informe dimensional como el resultado de fugas deben identificar la revisión y el estado. Así, si falla el sellado, se podrá investigar la superficie y el montaje utilizados sin confundirlos con una pieza anterior sin acabado.
 
+Para la [inspección de la primera carcasa de mariposa](/resources/ordering/order-custom-cnc-throttle-body-housings/), indica si la brida está libre o atornillada a un útil. El diámetro medido en una condición puede no explicar por qué se atasca la mariposa en la otra.
+
 ## ¿Cuándo conviene más la fundición que el mecanizado a partir de un bloque?
 
 Al elegir entre una carcasa mecanizada a partir de un bloque y una de fundición, el bloque es la vía más directa para un prototipo o diseño en evolución si la pieza en bruto permite la sujeción y se puede acceder al conducto y a los orificios transversales. El posicionamiento a ángulos fijos puede bastar para la brida y los asientos del eje. Variar continuamente el ángulo de la fresa exige otro trabajo. Nuestra página de [capacidades de mecanizado CNC de cinco ejes](https://www.lzz-cnc.com/capabilities/5-axis-cnc-machining/) distingue el movimiento indexado del simultáneo y explica los límites que imponen la pieza en bruto, el husillo y el dispositivo. Reducir los cambios de sujeción solo aporta ventajas si la fresa y el calibre pueden alcanzar las caras que determinan el ajuste.
@@ -96,7 +98,7 @@ No. La pieza mecanizada a partir de un bloque puede demostrar que encaja una dis
 
 ## Fuentes
 
-- [LZZ CNC: Fabricante de cuerpos de mariposa electrónicos a medida mecanizados por CNC y proveedor de prototipos de automoción](https://www.lzz-cnc.com/machined-parts/gallery/custom-cnc-machined-electronic-throttle-body-manufacturer-and-automotive-prototype-supplier/)
+- [LZZ Precision · Carcasas de cuerpo de mariposa mecanizadas por CNC](https://www.lzz-cnc.com/machined-parts/gallery/custom-cnc-machined-electronic-throttle-body-manufacturer-and-automotive-prototype-supplier/)
 - [LZZ CNC: Cómo especificar ajustes y control del descentramiento en piezas torneadas](https://www.lzz-cnc.com/resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/)
 - [Bosch Mobility: Válvula de mariposa electrónica](https://www.bosch-mobility.com/en/solutions/air-management/electronic-throttle-valve/)
 - [Bosch Motorsport: Ficha técnica del cuerpo de mariposa electrónico](https://www.bosch-motorsport.com/content/downloads/Raceparts/Resources/pdf/Data%20Sheet_68749835_Electronic_Throttle_Body.pdf)

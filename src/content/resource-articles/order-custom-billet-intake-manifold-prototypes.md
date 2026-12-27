@@ -106,7 +106,7 @@ No. An air leak test checks for leakage across the boundaries of a specified ass
 
 ## Sources
 
-- [LZZ CNC: Custom billet aluminum intake manifold manufacturer and automotive prototype supplier](https://www.lzz-cnc.com/machined-parts/gallery/custom-billet-aluminum-intake-manifold-manufacturer-and-automotive-prototype-supplier/)
+- [LZZ Precision · Billet intake manifolds with injector and rail interfaces](https://www.lzz-cnc.com/machined-parts/gallery/custom-billet-aluminum-intake-manifold-manufacturer-and-automotive-prototype-supplier/)
 - [US EPA: Tampering Policy, enforcement policy on vehicle and engine tampering](https://www.epa.gov/sites/default/files/2020-12/documents/epatamperingpolicy-enforcementpolicyonvehicleandenginetampering.pdf#page=6)
 - [LZZ CNC: Specifying a billet intake manifold for machining](https://www.lzz-cnc.com/resources/technical-guides/specifying-a-billet-intake-manifold-for-machining/)
 - [Bosch Motorsport: Injection Valve EV 14 data sheet](https://www.bosch-motorsport.com/content/downloads/Raceparts/Resources/pdf/Data%20sheet_67797771_Injection_Valve_EV_14.pdf#page=4)

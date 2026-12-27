@@ -66,6 +66,8 @@ In the first example, 0.4 mm is all the cutter has to work with on that side. Wh
 
 For the casting machining allowance review, give each measured section an identifier. Show both axes in one coordinate system, the actual cast profile, the finished cut line, the minimum cleanup required and the wall left beside the nearest passage or outside face. Check along the bore as well. A tilted core can leave ample stock at the entrance and a shortage at the far end. Record the decision on this blank separately from changes the foundry might make to future lots.
 
+If your foundry supplies the blanks, include the incoming acceptance limits in the [finish machining RFQ](/resources/ordering/quote-customer-supplied-casting-machining/). Agree who replaces a casting that cannot clean up at the specified bore size.
+
 ## How can you clamp the housing without bending it?
 
 The first question in casting machining fixture design is where the blank can sit reliably across an entire lot. Start with the casting drawing and the variation the foundry allows. Put supports close to the cutting forces and apply clamps over stiff, supported areas. A broad cover flange, thin web or tall boss can bend under a clamp. On our [cast structural housing](https://www.lzz-cnc.com/machined-parts/gallery/oem-precision-cnc-machined-casting-housing-structural-enclosures/), the ribs offer room for supports clear of the tool path into the deep cavity. Check holder clearance and make sure the inspection probe can reach the bottom too.

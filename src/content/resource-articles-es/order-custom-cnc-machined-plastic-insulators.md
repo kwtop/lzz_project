@@ -92,7 +92,7 @@ Reproduce el acondicionamiento, los apoyos, el método de medición y los puntos
 
 ## Fuentes
 
-- [LZZ CNC: Mecanizado CNC de componentes no metálicos y aislantes a medida para fabricantes](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-machined-non-metallic-components-insulating-parts/)
+- [LZZ Precision · Aisladores de plástico y componentes no metálicos mecanizados](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-machined-non-metallic-components-insulating-parts/)
 - [LZZ CNC: Elementos críticos de un plano de mecanizado CNC](https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/)
 - [IEC: IEC 60243-1, ensayos de corta duración de la rigidez dieléctrica de materiales aislantes](https://webstore.iec.ch/en/publication/1101)
 - [LZZ CNC: Por qué hay que definir las condiciones de medición de los plásticos mecanizados](https://www.lzz-cnc.com/resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/)

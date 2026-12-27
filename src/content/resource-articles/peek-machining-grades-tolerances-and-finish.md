@@ -46,6 +46,8 @@ A broad part can need two results for one feature. Receiving checks the unrestra
 
 If your PEEK part locates on a pin, you read the same surface twice: free at the agreed reference temperature, and in position in the approved assembly or fixture. The pair of readings shows whether the fit moved through expansion, constraint or support. Tight PEEK machining tolerances on that pin bore should come from the application's limit, not from the illustrative coefficient above.
 
+For a [PEEK part exposed to heat or chemicals](/resources/ordering/order-custom-peek-machined-parts/), give the service condition and the inspection temperature separately. They answer different questions about the same fit.
+
 ## When does PEEK need stress relief before final machining?
 
 Before you decide on PEEK annealing before machining, find out what condition your stock was supplied in; a catalog line for extruded rod says nothing about its thermal history. The [Ensinger guidance on machining stock polymers](https://www.ensingerplastics.com/en/faq) says dimensionally precise parts can only be made from stress-annealed semi-finished stock. It recommends an intermediate anneal for narrow tolerances, warp-prone shapes with asymmetric or narrowed sections, pockets and grooves, and fiber-reinforced grades, where fiber orientation can add to warping. That is PEEK machining stock stress at work, and your part can also move when the clamp load comes off.

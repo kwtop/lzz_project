@@ -1,4 +1,5 @@
 ---
+import BuyerGuidance from './BuyerGuidance.astro';
 import {capabilityDecisions} from '../data/capabilityDecisions';
 import RelatedLinks from './RelatedLinks.astro';
 interface Props {slug:string;compact?:boolean}
@@ -13,6 +14,7 @@ const guide=capabilityDecisions[slug];
   <dd class="decision-choice"><span class="decision-mobile-label" aria-hidden="true">Consider</span>{item.consider}</dd>
   <dd class="decision-reason"><span class="decision-mobile-label" aria-hidden="true">Why it matters</span>{item.reason}</dd>
  </div>)}</dl>
+ <BuyerGuidance/>
  <RelatedLinks class="decision-links" label="Related machining & materials" items={guide.links}/>
 </div>
 <style>
@@ -22,6 +24,7 @@ const guide=capabilityDecisions[slug];
  .decision-columns,.decision-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) minmax(0,1.9fr);column-gap:28px}
  .decision-columns{padding:0 0 12px;border-bottom:2px solid #C9C9BE;color:#AC4829;font-size:13px;font-weight:700}
  .decision-list{margin:0;padding:0}
+ .decision-list + :global(.buyer-guidance){padding-top:1rem}
  .decision-row{padding-block:20px;border-bottom:1px solid #DDDCD5;align-items:start}
  .decision-row dt,.decision-row dd{margin:0;min-width:0;font-size:15px;line-height:1.65}
  .decision-row dt{font-weight:700}

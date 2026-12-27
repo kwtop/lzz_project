@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 292" width="720" height="292">
+ <style>
+  text{fill:#243433;font:600 24px Arial,sans-serif}
+  .dim{stroke:#a5401f;stroke-width:2;fill:none}
+  .value{fill:#973615}
+  .axis{stroke:#687b77;stroke-width:1.5;stroke-dasharray:9 6;fill:none}
+  .work{stroke:#243433;stroke-width:2.5;fill:#dce3de}
+ </style>
+ <defs>
+  <pattern id="section" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#e2e8e4"/><path d="M0 0V10" stroke="#6f837d" stroke-width="2"/></pattern>
+  <marker id="tip" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#a5401f"/></marker>
+ </defs>
+ <rect width="720" height="292" rx="12" fill="#f3f3ef"/>
+
+ <g stroke="#233732" stroke-width="2.5" fill="url(#section)">
+  <path d="M44 46H164V88H44Z M44 204H164V246H44Z"/>
+  <path d="M442 46H638V88H442Z M442 204H638V246H442Z"/>
+ </g>
+ <path fill="#e3a178" stroke="#663a28" stroke-width="2" d="M222 79H321V115H222Z M222 177H321V213H222Z M442 88H638V118H442Z M442 174H638V204H442Z"/>
+ <path class="work" d="M402 127H679V165H402Z"/>
+ <path class="axis" d="M26 146H338M391 146H696"/>
+ <path class="dim" d="M164 88H218M164 204H218M164 79H222M164 213H222M637 118H690M637 174H690"/>
+ <g class="dim" marker-end="url(#tip)"><path d="M193 44V79"/><path d="M193 122V88"/><path d="M658 78V118"/><path d="M658 154V127"/></g>
+ <path stroke="#c5cdc8" d="M360 26V266"/>
+ <text x="177" y="271">A</text><text x="532" y="271">B</text>
+</svg>

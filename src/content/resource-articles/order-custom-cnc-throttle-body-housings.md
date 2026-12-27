@@ -44,6 +44,8 @@ Your designer's travel limits define which part of the bore the plate sweeps. Th
 
 A fit report should say where the clearance was checked through travel and what the fixture represents. If you measure on a rig that supports the housing differently from the actual flange, keep that condition with the result. Record the hardware identities, any specified temperature and any changes made for the trial. A substituted shaft or interim bearing might make a sample easy to assemble without giving you the answer for the parts on your final bill of materials.
 
+If the plate sticks only when the mounting bolts are tight, compare [bore and shaft alignment](/resources/technical-guides/design-throttle-housing-bore-shaft-and-flange/) before and after tightening. Record the mounting condition alongside the readings.
+
 ## When should you release the rest of the batch?
 
 If you're ordering low volume throttle body housings, it pays to hold the balance until the first piece has passed the checks that could change the drawing. A raw sample is enough to see whether you can get a socket around the actuator mount. It is not the piece to approve for a bearing fit that depends on the final coating. For throttle housing prototype approval, agree who signs off the finished dimensions and when that report is due; we then know what work we can start without risking the whole order.
@@ -106,6 +108,6 @@ The controls or test organization named by the product owner calibrates the unit
 
 ## Sources
 
-- [LZZ CNC: Custom CNC machined electronic throttle body manufacturer and automotive prototype supplier](https://www.lzz-cnc.com/machined-parts/gallery/custom-cnc-machined-electronic-throttle-body-manufacturer-and-automotive-prototype-supplier/)
+- [LZZ Precision · CNC machined throttle body housings](https://www.lzz-cnc.com/machined-parts/gallery/custom-cnc-machined-electronic-throttle-body-manufacturer-and-automotive-prototype-supplier/)
 - [LZZ CNC: Critical features CNC drawing](https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/)
 - [Bosch Mobility: Electronic throttle valve](https://www.bosch-mobility.com/en/solutions/air-management/electronic-throttle-valve/)

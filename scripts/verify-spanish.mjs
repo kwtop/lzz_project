@@ -14,6 +14,15 @@ const verify = (route, condition, problem) => {if (!condition) errors.push(route
 const loadPage = html => load(html,{scriptingEnabled:false});
 const translations = JSON.parse(fs.readFileSync('src/data/es/translated-pages.json','utf8'));
 const publications = new Map(JSON.parse(fs.readFileSync('src/data/es/publications.json','utf8')).map(article=>[article.en,article]));
+// Compare the full precision. In Spanish, 0,005 mm is five microns,
+// while the English thousands separator in 1,500 m² belongs to an integer.
+function figuresInText(text, locale) {
+ const localized = locale === 'es'
+  ? text.replace(/(?<=\d)\u202f(?=\d{3}\b)/g,'').replace(/(?<=\d),(?=\d)/g,'.')
+  : text.replace(/(?<=\d),(?=\d{3}\b)/g,'');
+ return (localized.match(/\d+(?:[.,]\d+)*/g)||[]).sort().join('|');
+}
+
 function verifyManuscript(a,b,en,es,article) {
  const container='.published-body';
  const rows='h2,h3,h4,p,li,th,td';
@@ -26,17 +35,26 @@ function verifyManuscript(a,b,en,es,article) {
  const entry=schema(b).filter(x=>x['@type']==='Article');
  verify(es,entry.length===1 && entry[0].headline===article.title && entry[0].inLanguage==='es' && entry[0].url===site+es,'incorrect article schema');
  verify(es,original.length>0 && original.length===translated.length,'missing or extra blocks');
- const numbers = text => (text.match(/\d+(?:[.,]\d+)*/g)||[]).sort().join('|');
+
  original.forEach((node,i)=>{
   const target=translated[i];
   if(!target) return;
   const from=a(node).text(),to=b(target).text();
   verify(es,node.name===target.name && !!to.trim(),'unexpected block '+i);
-  verify(es,numbers(from)===numbers(to),'changed figures in block '+i);
+  verify(es,figuresInText(from,'en')===figuresInText(to,'es'),'changed figures in block '+i);
   verify(es,from.length<90 || from!==to,'untranslated block '+i);
  });
  const links = page => page(container+' a[href]').toArray().map(el=>{
-  const url=new URL(page(el).attr('href'),site+en);
+  const route=page===a?en:es;
+  const url=new URL(page(el).attr('href'),site+route);
+  if(url.origin===site && url.pathname===(page===a?'/quote/':'/es/cotizacion/')){
+   const expected=new URLSearchParams({part:page('main h1').text().trim(),source:route});
+   verify(route,url.searchParams.toString()===expected.toString(),'incorrect inline inquiry context');
+   verify(route,url.href===new URL(page('.rs-next a.rd-button').attr('href'),site+route).href,'inline and closing inquiry links differ');
+   // Compare translated destinations only after checking every localized parameter.
+   url.searchParams.set('source',en);
+   url.searchParams.set('part',a('main h1').text().trim());
+  }
   if(url.origin===site && pairs.has(url.pathname)) url.pathname=pairs.get(url.pathname);
   return url.href;
  });
@@ -54,7 +72,7 @@ function verifyRestoredGuide(a,b,en,es) {
   if (url.origin===site && pairs.has(url.pathname)) url.pathname=pairs.get(url.pathname);
   return url.href;
  });
- const numbers = value => (value.match(/\d+(?:[.,]\d+)*/g)||[]).sort().join('|');
+
  verify(es,b('.rs-guide-body[data-guide-manuscript]').length===1,'Spanish full manuscript missing');
  const original=prose(a), translated=prose(b);
  verify(es,original.length>0 && original.length===translated.length,'incomplete full manuscript prose');
@@ -62,7 +80,7 @@ function verifyRestoredGuide(a,b,en,es) {
   const target=translated[i];
   if (!target) return;
   verify(es,node.name===target.name && !!b(target).text().trim(),'incorrect restored block '+i);
-  verify(es,numbers(a(node).text())===numbers(b(target).text()),'changed figures in restored block '+i);
+  verify(es,figuresInText(a(node).text(),'en')===figuresInText(b(target).text(),'es'),'changed figures in restored block '+i);
  });
  const before=headings(a), after=headings(b);
  verify(es,digest(before.map(el=>[el.name,a(el).attr('id')]))===digest(after.map(el=>[el.name,b(el).attr('id')])),'full manuscript headings or anchors differ');
@@ -87,7 +105,8 @@ const localPath = (url, base) => {
  return target.origin===site ? target : null;
 };
 function staticFingerprint($) {
- return digest([landmarks($),mobileLabels($),$('main h1,main h2, main h3, main p, main td, main th, title').map((_,el)=>$(el).text().replace(/\s+/g,' ').trim()).get(),schema($)]);
+ const actions=$('main a[data-analytics-type="quote_click"],main a[data-analytics-type="download_click"]').map((_,el)=>$(el).attr('href')).get();
+ return digest([landmarks($),mobileLabels($),actions,$('main h1,main h2, main h3, main p, main td, main th, title').map((_,el)=>$(el).text().replace(/\s+/g,' ').trim()).get(),schema($)]);
 }
 function normalizeCloudflare($) {
  $('.__cf_email__[data-cfemail]').each((_, el) => {
@@ -121,6 +140,16 @@ async function verifyPair([en,es]) {
   verify(es,Boolean(label) && label !== b('head > title').text().trim(),'technical diagram lost its own accessible name');
  });
  if(publications.has(en)) verifyManuscript(a,b,en,es,publications.get(en));
+ if(/^\/resources\/(?:technical-guides|ordering)\/[^/]+\/$/.test(en)){
+  for(const [page,route,destination] of [[a,en,'/quote/'],[b,es,'/es/cotizacion/']]){
+   const button=page('.rs-next a.rd-button');
+   const url=new URL(button.attr('href')||'',site+route);
+   const topic=url.searchParams.get('part')?.trim();
+   verify(route,button.length===1 && url.origin===site && url.pathname===destination &&
+    url.searchParams.get('source')===route && !!topic,'missing or misdirected closing inquiry');
+   if(publications.has(en)) verify(route,topic===page('main h1').text().trim(),'incorrect article topic in closing inquiry');
+  }
+ }
  stats.pairs++;
  stats.sections += a('main section').length;
  stats.images += a('main img').length;
@@ -147,6 +176,10 @@ async function verifyPair([en,es]) {
  verify(es,b('link[hreflang=es]').attr('href')===site+es && b('link[hreflang=en]').attr('href')===site+en && b('link[hreflang=x-default]').attr('href')===site+en,'invalid hreflang');
  verify(en,a('link[hreflang=es]').attr('href')===site+es,'missing reverse hreflang');
  verify(es,b('.lzz-language-switch').attr('href')===en && a('.lzz-language-switch').attr('href')===es,'broken language selector');
+ for(const page of [a,b]){
+  const toggle=page('.lzz-language-switch');
+  verify(page===a?en:es,toggle.attr('aria-label')?.startsWith(toggle.text().trim()),'language selector label must start with its visible text');
+ }
  verify(es,b('main h1').length===1 && Boolean(b('meta[name=description]').attr('content')),'missing page content or metadata');
  if (en === '/') {
   const viewer = b('script[src*="/_astro/SiteInteractions."]').attr('src');

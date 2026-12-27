@@ -1,0 +1,101 @@
+---
+import {photo} from '../data/evidence';
+import {workshopViews} from '../data/workshopViews';
+import type {ProductPhotograph} from '../data/productPhotography';
+
+interface Props {
+ display:ProductPhotograph;
+ source:{src:string;srcset:string;width:number;height:number};
+}
+const {display,source}=Astro.props;
+const example=workshopViews[display.id];
+const related=photo(example);
+const exampleLabel:Record<string,string>={
+ 'multi-feature-milling-operation':'Workshop example · CNC milling',
+ 'five-axis-machine-wide':'Workshop example · Five-axis machine',
+ 'five-axis-operation':'Workshop example · Five-axis milling',
+ 'turning-operation':'Workshop example · CNC turning',
+ 'milling-enclosure-operation':'Workshop example · Milling a housing',
+};
+const drawing=display.sourceKind==='design-or-assembly-reference';
+const sourceFirst=['P00','P02','P03','P11','P12','P13','P17','P20','P22','P24','P25','P26','P28','P29','P30','P33','P34'].includes(display.id);
+const views=[
+ {...display,label:'Part preview'},
+ {...source,origin:drawing?'design-reference':'source-photograph',
+  label:drawing?'Design reference':display.selection?'Original group':'Original photo',
+  alt:drawing?'Design or assembly reference':display.selection?'Original group of parts for comparison':'Original part photograph'},
+ {...related,origin:'original-photo',label:'Workshop',alt:related.alt},
+];
+if(sourceFirst) [views[0],views[1]]=[views[1],views[0]];
+---
+<div class="part-views" data-part-views>
+ <div class="part-stage" data-gallery-scope>
+  {views.map((v,i)=><a href={v.src} target="_blank" rel="noopener" class="part-frame" data-image-origin={v.origin} hidden={i!==0}>
+   <img src={v.src} srcset={v.srcset} alt={v.alt} width={v.width} height={v.height} sizes="(max-width:767px) calc(100vw - 40px), 560px" loading={i===0?'eager':'lazy'} decoding="async" fetchpriority={i===0?'high':undefined}/>
+   {i===2&&<span class="part-scene">{exampleLabel[example]||'Inside the Hangzhou workshop'}</span>}
+   <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 10V4h6m4 0h6v6M4 14v6h6m10-6v6h-6"/></svg>
+  </a>)}
+ </div>
+ <div class="part-choices" role="group" aria-label="Part and workshop views">
+  {views.map((v,i)=><a href={v.src} class="part-choice" aria-current={i===0?'true':'false'} target="_blank" rel="noopener">
+   <span aria-hidden="true" style={{backgroundImage:'url("'+(v.srcset?.split(' ')[0]||v.src)+'")'}}></span>
+   <strong>{v.label}</strong>
+  </a>)}
+ </div>
+</div>
+<script>
+ for(const box of document.querySelectorAll<HTMLElement>('[data-part-views]')){
+  // Without JS the thumbnails link directly to the source files. In the
+  // interactive view only the large image should launch the site's lightbox.
+  const controls=Array.from(box.querySelectorAll<HTMLAnchorElement>('.part-choice'),link=>{
+   const control=document.createElement('button');
+   control.type='button';
+   control.className=link.className;
+   control.setAttribute('aria-pressed',link.getAttribute('aria-current')||'false');
+   control.append(...link.childNodes);
+   link.replaceWith(control);
+   return control;
+  });
+  const frames=box.querySelectorAll<HTMLAnchorElement>('.part-frame');
+  function show(i:number){
+   controls.forEach((link,k)=>{
+    link.setAttribute('aria-pressed',String(k===i));
+    frames[k].hidden=k!==i;
+   });
+  }
+  controls.forEach((link,i)=>{
+   link.addEventListener('click',event=>{
+    event.preventDefault();
+    show(i);
+   });
+   link.addEventListener('keydown',event=>{
+    if(!['ArrowRight','ArrowLeft','Home','End',' '].includes(event.key))return;
+    event.preventDefault();
+    const n=controls.length;
+    const to=event.key==='Home'?0:event.key==='End'?n-1:event.key===' ' ? i:(i+(event.key==='ArrowRight'?1:-1)+n)%n;
+    show(to);controls[to].focus();
+   });
+  });
+ }
+</script>
+<style>
+ .part-views {width:100%;min-width:0}
+ .part-stage {position:relative;width:100%;aspect-ratio:4/3;max-height:390px;overflow:hidden;border-radius:12px;background:#e8e9e7}
+ .part-stage .part-frame {position:absolute;inset:0;color:#242e29;cursor:zoom-in}
+ .part-stage .part-frame[hidden] {display:none!important}
+ .part-stage .part-frame img {width:100%!important;height:100%!important;object-fit:contain!important;display:block}
+  .part-stage .part-frame:is([data-image-origin="source-photograph"],[data-image-origin="design-reference"]){background:white}
+ .part-scene{position:absolute;bottom:12px;left:12px;max-width:calc(100% - 70px);font-size:14px;line-height:1.28;background:#202623ed;color:white;border-radius:6px;padding:8px 12px}
+ .part-stage .part-frame svg {position:absolute;right:12px;bottom:12px;border-radius:50%;padding:8px;width:35px;height:35px;box-sizing:border-box;background:#ffffffe8}
+ .part-choices {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+ .part-choices :global(.part-choice) {display:flex;text-align:left;cursor:pointer;border:0;background:none;padding:0;font:inherit;align-items:center;gap:8px;min-height:54px;color:#414840;text-decoration:none;border-bottom:2px solid #d7d6ce;padding-bottom:8px;line-height:1.18}
+ .part-choices strong {font-size:14px;font-weight:500;overflow-wrap:anywhere}
+ .part-choices span {width:42px;flex:none;aspect-ratio:1;background-position:center;background-size:cover;border-radius:5px;background-color:#eeede8}
+ .part-choices :global([aria-pressed=true]),.part-choices :global(.part-choice:hover) {color:#983e21;border-color:#aa4928}
+ .part-views a:focus-visible,.part-views :global(button:focus-visible) {outline:3px solid #aa4928;outline-offset:-3px}
+ @media(max-width:1140px){
+  .part-choices :global(.part-choice){flex-direction:column;align-items:stretch;text-align:center}
+  .part-choices span {width:100%;height:52px;background-size:contain;background-repeat:no-repeat}
+ }
+ @media(max-width:767px){.part-stage {max-height:290px}.part-choices {gap:7px}.part-choices strong{font-size:13px}}
+</style>

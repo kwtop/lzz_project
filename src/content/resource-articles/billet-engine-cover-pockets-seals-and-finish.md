@@ -3,8 +3,8 @@ sourceId: "G27-A2"
 category: "technical-guides"
 slug: "billet-engine-cover-pockets-seals-and-finish"
 title: "Designing billet engine cover pockets, seals and visible surfaces"
-seoTitle: "Design Billet Engine Cover Pockets, Seals and Finish"
-description: "Design underside pockets and gasket faces for billet covers. Select alloy and finish, check fastener access and decide when five-axis machining helps."
+seoTitle: "Billet Engine Cover Design: Pockets, Gasket Faces and Finish"
+description: "An 18 mm opening leaves just 1 mm per side for a centered 16 mm socket. Plan fastener access, underside pockets, gasket support and the visible finish."
 published: "2026-12-10"
 image: {"id": "g27-a2-cover", "src": "/media/source-details/engine-cover-original-1200.webp", "width": 1080, "height": 814, "alt": "Curved machined metal cover held in a hand, with visible cutter marks", "caption": "Cutter marks follow the curve of this reference cover. Use a finish sample to agree where the pattern should remain visible.", "origin": "reference-photo", "srcset": "/media/source-details/engine-cover-original-480.webp 480w, /media/source-details/engine-cover-original-800.webp 800w, /media/source-details/engine-cover-original-1200.webp 1080w"}
 sources: ["https://www.lzz-cnc.com/machined-parts/machining-examples/29-inch-display-housing-cnc-machining/", "https://www.parker.com/content/dam/Parker-com/Literature/O-Ring-Division-Literature/ORD-5700.pdf?BtThxW=gAjJMV#page=98", "https://www.lzz-cnc.com/resources/technical-guides/6061-vs-7075-cnc-aluminum/", "https://www.lzz-cnc.com/resources/technical-guides/which-aluminum-features-need-masking-before-anodizing/", "https://www.lzz-cnc.com/capabilities/5-axis-cnc-machining/"]

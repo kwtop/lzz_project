@@ -4,7 +4,7 @@ category: "ordering"
 slug: "machined-prototype-approval-checklist"
 title: "What a CNC prototype must prove before production"
 seoTitle: "CNC Prototype Acceptance for Fit, Finish and Production"
-description: "Choose a printed or machined prototype, then approve material, finished fits, separate functional tests and first-article records before production."
+description: "Decide what a CNC prototype can prove, which fits to check after finishing and which tests to repeat before first article approval and production."
 replacesGuide: true
 image: {"src": "/media/brand-photography-20261018/guide-sample-approval-1440.webp", "srcset": "/media/brand-photography-20261018/guide-sample-approval-480.webp 480w, /media/brand-photography-20261018/guide-sample-approval-800.webp 800w, /media/brand-photography-20261018/guide-sample-approval-1120.webp 1120w, /media/brand-photography-20261018/guide-sample-approval-1440.webp 1440w", "width": 1440, "height": 960, "alt": "Machined bracket being checked against a mating component", "origin": "image-reference", "position": "50% 45%", "mobilePosition": "50% 45%", "id": "g05-a2-cover", "caption": "A trial fit checks this joint. It cannot establish whether the next batch will fit."}
 sources: ["https://www.nist.gov/additive-manufacturing/research-areas/technologies", "https://www.nist.gov/publications/measurement-science-roadmap-polymer-based-additive-manufacturing", "https://www.lzz-cnc.com/capabilities/prototype-machining/", "https://www.lzz-cnc.com/resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/", "https://www.lzz-cnc.com/resources/technical-guides/material-and-finish-checklist/", "https://www.lzz-cnc.com/resources/technical-guides/which-aluminum-features-need-masking-before-anodizing/", "https://www.elesa-ganter.com/siteassets/PDF/EN/GN%20617.pdf", "https://www.lzz-cnc.com/about/how-we-work/", "https://www.lzz-cnc.com/resources/ordering/prototype-vs-small-batch-cnc/", "https://www.lzz-cnc.com/quote/", "https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/"]
@@ -12,7 +12,7 @@ sources: ["https://www.nist.gov/additive-manufacturing/research-areas/technologi
 
 ## What can you approve from one sample?
 
-A circuit board fits in an unfinished housing. Can you release the batch? You can accept the board clearance if the finish won’t affect it. The lid register and locating bore may still need measuring after anodizing. Set CNC prototype acceptance criteria for each decision. Keep the drawing, sample ID, mating parts and test method together. Repeat any hand-adjusted fit on a representative production part. For pressure, electrical or other functional tests, agree on the fixture, provider and limits first.
+A circuit board fits in an unfinished housing. Can you release the batch? No. Measure the board clearance against the drawing. If it meets the tolerance and anodizing won’t change it, you can approve that clearance separately. The lid register and locating bore may still need measuring after anodizing. Set CNC prototype acceptance criteria for each decision. Keep the drawing, sample ID, mating parts and test method together. Repeat any hand-adjusted fit on a representative production part. For pressure, electrical or other functional tests, agree on the fixture, provider and limits first.
 
 ## Which prototypes need machining and which can be 3D printed?
 
@@ -39,13 +39,13 @@ A cheaper material is fine when it reproduces the features your current test use
 
 If you're weighing a metal vs. plastic CNC prototype, moving to plastic changes stiffness, wear, temperature response and sometimes what happens when a fastener is tightened. Two plastics from the same family behave differently with a different grade, filler or moisture content. Our [plastic measurement guide](https://www.lzz-cnc.com/resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/) explains why final dimensions depend on support, temperature and material condition. A low-cost sample may confirm a location while leaving the working fit and load capacity untested.
 
-The reverse substitution catches people too. A metal prototype stays rigid where the intended polymer flexes during assembly, so its fit shows the outline clears and leaves insertion force and retention unanswered. Your report should name the material used and the result you want to carry forward. Mark every test that must be repeated on the production configuration before you buy the batch.
+A rigid metal sample can hide a problem with a plastic snap fit. It may fit in the space available, but how much force will it take to push the plastic part into place? Will it stay put? Your report should name the material used and the result you want to carry forward. Mark every test that must be repeated on the production configuration before you buy the batch.
 
-For CNC prototype material substitution, the cleanest approach is a written drawing departure for one identified piece, naming its purpose and limits. Request the production-grade price and lead time for a representative trial separately. Keep the original grade on the production order while we review availability and finishing. Our [materials and finish guide](https://www.lzz-cnc.com/resources/technical-guides/material-and-finish-checklist/) covers how we compare exact grades, conditions and working surfaces.
+If you substitute a material for a CNC prototype, document the deviation from the drawing. Identify the sample, what it can prove and which decisions still need a production-grade part. Request the production-grade price and lead time for a representative trial separately. Keep the original grade on the production order while we review availability and finishing. Our [materials and finish guide](https://www.lzz-cnc.com/resources/technical-guides/material-and-finish-checklist/) covers how we compare exact grades, conditions and working surfaces.
 
 ## Which dimensions carry into the real assembly?
 
-The dimensions that carry into production are the ones that locate, support, seal or set clearance with other parts. Identify the mating parts and the datums used to locate them. A row of mounting holes that went in easily on one fixture can still put the mounted unit out of line with a cover, so the drawing should define both the hole pattern and the reference that matters in service.
+The bolts may pass easily through the mounting holes in a part on the fixture, yet the part can still sit out of line with the cover. Which surfaces locate the two parts in service? Identify both mating parts and specify the common datum scheme on the drawings. Dimension the hole pattern from those references and call out the surfaces that support, seal or set the clearance between the parts.
 
 A 10.20 mm hole around a 10.00 mm pin leaves 0.20 mm of diametral clearance, or 0.10 mm per side when centered. A flange may bolt up even with a misplaced hole. Measure [hole size, pattern location and angular orientation](/resources/technical-guides/datums-and-hole-position-on-circular-machined-parts/) separately.
 
@@ -55,11 +55,11 @@ A drawing also covers open space, raw edges and the outer profile. Highlight the
 
 A prototype also exposes interfaces the drawing is missing. When a purchased cable passes a sharp internal corner, the assembly team often finds that bend room, not the nominal opening, is the real limit. Your change should describe that new constraint and the surrounding dimensions it affects. It then gets a measurement or an objective assembly test, instead of an open request to “make it fit.”
 
-In the [first-article inspection report](/resources/technical-guides/critical-features-cnc-drawing/), link each drawing feature number to its limit, measured value, method, inspection stage and pass or fail result. Keep the sample ID and revision on the report. A photo of the board in place can document a trial but cannot establish hole position. Supply any required FAI standard or form with the inquiry so we can agree on coverage. A missing result stays open.
+In the [first-article inspection report](/resources/technical-guides/critical-features-cnc-drawing/), link each drawing feature number to its limit, measured value, method, inspection stage and pass or fail result. Record the sample ID and revision. For each fit, include the mating part number and the drawing reference that defines the fit. A photo of the board in place can document a trial but cannot establish hole position. Supply any required FAI standard or form with the inquiry so we can agree on coverage. A missing result stays open.
 
 ## Where the prototype finish needs to match
 
-Use the production finish whenever the trial depends on it. A seal depends on finished surface texture or edge condition. A coating changes a bore's usable diameter. An electrical contact needs bare metal in exactly the intended place, and a cosmetic review needs the real finish or an accepted representative sample. For an early envelope trial you can skip finishing, as long as those later checks stay open on the record.
+Use the production finish whenever the trial depends on it. Surface texture and edge condition can affect a seal. A coating can change a bore’s usable diameter. If the drawing calls for bare aluminum at a grounding point, mark the area to mask before anodizing. For a cosmetic review, use the specified finish or an approved reference sample. For an early envelope trial you can skip finishing, as long as those later checks stay open on the record.
 
 An aluminum housing may have a visible face, a fitted register and a conductive contact. Review appearance separately from the register size and masking boundary that determine whether the lid seats and the contact works. Our [anodizing masking guide](https://www.lzz-cnc.com/resources/technical-guides/which-aluminum-features-need-masking-before-anodizing/) explains why the drawing has to mark which features are protected and which limits apply after the treatment.
 
@@ -67,13 +67,13 @@ A finishing supplier needs somewhere to hold or hang the part. Mark where rack m
 
 A dimensional report taken before polishing or treatment can help diagnose stock or geometry issues. It leaves the finished fit open. Pair those early measurements with the results needed after finishing. Agree in the quotation which finish and dimensional records will accompany the sample.
 
-## Who supplies the pressure or functional test?
+## Who runs the functional test, and what counts as a pass?
 
-The provider named in the quotation runs the test. A pressure test, a leak check and an operating trial are three different jobs. Spell out the CNC prototype pressure test requirements in the order. Identify the test, provider, sample, configuration, acceptance limits and required report. “Functional check” alone gives the provider no pass criteria.
+A pressure test, a leak check and an operating trial answer different questions. “Functional check” on a purchase order leaves the test provider guessing. Before any functional test can go ahead, agree in writing on the procedure, who will run it and the acceptance criteria. For a CNC prototype pressure test, the order should also identify the sample, the assembled configuration and the report required. The provider named in the quotation runs the agreed test.
 
 A machined body can have a bore, a sealing face and threaded ports that all measure in tolerance, while the assembled system still depends on the real fasteners, fittings, seals and preparation. The trial needs the approved configuration and the technical requirements for its service. Where you own the specification and the lab procedure, we supply a measured component and you run the assembly test. Assign functional test responsibility in writing before the prototype is made. If the scope includes an outside qualified lab, the offer should name it and the basis of its work.
 
-Consider a spring-loaded pin. The [Elesa+Ganter GN 617](https://www.elesa-ganter.com/siteassets/PDF/EN/GN%20617.pdf) has no rest position. If the catalog dimensions suit the bracket and the pin needn’t stay retracted, try that size first. For a [custom LZZ indexing plunger](/machined-parts/gallery/precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier/), specify the tip-to-shoulder distance, travel and spring requirements. In either case, [test engagement and withdrawal](/resources/technical-guides/what-matters-when-ordering-a-custom-indexing-plunger/) in the actual bracket and record the mounting setup.
+For a spring-loaded pin, the question is whether it engages and retracts in the actual bracket. Should it also stay retracted when the operator lets go? The [Elesa+Ganter GN 617](https://www.elesa-ganter.com/siteassets/PDF/EN/GN%20617.pdf) has no rest position. It’s an option if the dimensions suit the bracket and the pin needn’t stay retracted. For a [custom LZZ indexing plunger](/machined-parts/gallery/precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier/), specify the tip-to-shoulder distance, travel and spring requirements. In either case, [test engagement and withdrawal](/resources/technical-guides/what-matters-when-ordering-a-custom-indexing-plunger/) under the agreed conditions and record the mounting setup.
 
 Your approval plan should also say whether the sample stays usable after the test, and which measurements come first. A trial can mark or alter a surface that later has to be compared with the drawing. Budget a second specimen, or use a separate sample for that review. A photo or gauge reading taken before the test records the earlier condition only, and should be filed that way.
 
@@ -81,21 +81,21 @@ Our [inspection and order process](https://www.lzz-cnc.com/about/how-we-work/) c
 
 ## When the first article can release production
 
-Repeat the critical fit check on a production-representative part before carrying forward an approval earned by a hand-fitted prototype. First article approval should show that the production setup reproduces the corrected fit without hand adjustment. That first article includes the dimensional checks and any assembly or special tests the configuration needs. You release production once the designated person accepts those results and every open decision is closed or recorded as an approved limit.
+Repeat the critical fit check on a production-representative part before carrying forward an approval earned by a hand-fitted prototype. First article approval should show that the production setup reproduces the corrected fit without extra hand fitting outside the agreed process. That first article includes the dimensional checks and any assembly or special tests the configuration needs. Resolve any outstanding issues before the designated approver releases the batch. For a partial release, document which operations may proceed, where work must stop and who can authorize the next step.
 
 Keep prototype findings separate from the production route. A one-off with hand-dressed edges answers an assembly question but says nothing about how the corners come off a repeated setup. A change of stock or process makes an earlier result less representative too. Our [small-batch planning guide](https://www.lzz-cnc.com/resources/ordering/prototype-vs-small-batch-cnc/) covers the handover from an initial trial to repeatable inspection.
 
-Your first production batch has to preserve what was proved. Name the manufacturing revision, the allowed materials and the sample used in the accepted trial. Your purchase order and inspection packet should read together, including which features are sampled and which are checked on every part. If a design change affects the relationship between two fitted pieces, both revisions get checked before the rest of the run starts.
+Your first production batch has to preserve what was proved. Name the manufacturing revision, the allowed materials and the sample used in the accepted trial. Your purchase order and inspection packet should read together, including which features are sampled and which are checked on every part. If a design change affects the relationship between two fitted pieces, identify who can approve the change and review both revisions before the run resumes.
 
-Keep the approved sample, report and drawing together. Mark any failed feature, correction and difference between a modified sample and the production revision. A buyer reordering six months later should be able to identify the approved configuration. Include quantity, packing and schedule in the written release.
+If the order calls for LZZ to retain the approved sample, we keep it with the report and drawing. The record should flag any failed feature, the correction and any difference between a modified sample and the production revision. A buyer reordering six months later should be able to identify the approved configuration. Include quantity, packing and schedule in the written release.
 
-A conditional approval might read “Board clearance accepted. Finished bore and lid fit pending.” Identify which parts can be machined while the appearance sample is reviewed, where work must stop before treatment and who can release it. Label the unfinished lot and link its measurements to the final results.
+A conditional approval might read “Board clearance accepted. Finished bore and lid fit pending.” Identify which parts can be machined while the appearance sample is reviewed, where work must stop before treatment and who can release it. When we hold a lot for approval before finishing, we label it and link the pre-finish measurements to the final results.
 
 Recheck doubtful readings against the datum, part condition and method. If a result is confirmed out of tolerance, identify the sample and stop affected work pending a documented decision to rework, replace or accept it as is. Close a missed test with the result or an approved change to the requirement.
 
-Send the production revision, trial record, conditions to reproduce and decisions still open through our [prototype inquiry form](https://www.lzz-cnc.com/quote/). We can then specify which approval allows each operation to proceed.
+Send the production revision, trial record, conditions to reproduce and decisions still open through our [prototype inquiry form](https://www.lzz-cnc.com/quote/). We can then identify the approval needed for each operation in the quotation and the production release checklist.
 
-## Frequently Asked Questions
+## Before you sign off on the prototype
 
 ### When should I machine a prototype instead of printing it?
 

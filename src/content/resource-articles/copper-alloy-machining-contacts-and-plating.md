@@ -80,6 +80,8 @@ A thickness reading on the outside doesn’t show how much coating reached the b
 
 The shop uses the bare size to plan the cut and the delivered size to accept the fit. Our [coated fits guide](https://www.lzz-cnc.com/resources/technical-guides/material-and-finish-checklist/) explains why the drawing needs both the treatment and the final dimension. Agree on the sample count and location for final measurements; a thickness check at a witness location does not replace gauging the mating feature. If you also need an electrical check, specify whether you’re testing the material or the installed contact.
 
+When [ordering machined C10200 copper contacts](/resources/ordering/order-machined-copper-contact-thermal-parts/), mark the mating faces and the temper on the drawing. Show which limits apply after plating so the shop can allow for the deposit in the cut.
+
 ## How to verify alloy and temper before cutting
 
 You need the full alloy designation, temper, product specification and stock dimensions before the shop cuts the blank. “Pure copper” leaves both the grade and the condition open. The shop should match the mill or material supplier’s certificate and heat or lot number to the actual bar or plate. For a thin-wall job, the machinist also needs that stock condition when planning how to hold the part.

@@ -1,4 +1,5 @@
 ---
+import BuyerGuidance from './BuyerGuidance.astro';
 import ProductsFigure from './ProductsFigure.astro';
 import PartDrawingRequirements from './PartRequirementsTable.astro';
 import QuotePanel from './QuotePanel.astro';
@@ -6,7 +7,7 @@ import ProductsFinishReview from './ProductsFinishReview.astro';
 import {partReadingPolish} from '../data/readingPolish';
 import {engineeringCases} from '../data/cases';
 import {photo} from '../data/evidence';
-import {siteImage} from '../data/siteImages';
+import PartViews from './PartViews.astro';
 import {partPlan,partVisual,partDisplayTitle,type PartRecord} from '../data/productsEditorial';
 import {productIdentity,primaryReferenceIds} from '../data/productIdentity';
 import {productFocus} from '../data/productFocus';
@@ -44,7 +45,7 @@ const photograph=productPhotograph(product.slug);
 const realDetail=realProductDetails[review.id];
 const heroVisual=photograph?{...photograph,caption:photograph.caption+(reading.scopeInCaption&&captionScope?' '+captionScope:'')}:realDetail||{...visual,caption:sourceCaption};
 const study=engineeringCases.find(item=>item.slug===links.study)!;
-const studyVisual=product.slug==='ultra-high-precision-machining-services'?siteImage('impeller-machining'):{...photo(study.collection==='plastic'?'plastic-ptfe-shafts':study.collection==='metal'?'metal-aluminum-close':study.hero),origin:'original-photo'};
+const studyVisual={...photo(product.slug==='ultra-high-precision-machining-services'?'five-axis-machine-wide':study.collection==='plastic'?'plastic-ptfe-shafts':study.collection==='metal'?'metal-aluminum-close':study.hero),origin:'original-photo'};
 const requirements=[...review.features,...(partSupplement[review.id]?[{title:'Further drawing requirements',body:partSupplement[review.id].drawing,check:partSupplement[review.id].check}]:[])].filter(feature=>!reading.omitFeatureTitles?.includes(feature.title));
 const referenceNote=(id:string)=>id.startsWith('plenum-')?'Your approved model shows the full internal section and production revision.':id==='intercooler-batch-detail'?'End sections and repeated fins. List the assembly parts and any cooling tests you need.':'Reference view only. Show hidden surfaces and mating details on your drawing.';
 const supporting=reading.referenceInFeatures?distinctReferences.map(id=>{const im=additional.photos[id];return {...im,caption:reading.omitSupportingCaption?'':im.caption,alt:im.caption,origin:im.kind,note:referenceNote(id)};}):[];
@@ -58,7 +59,7 @@ import ReadingIndex from './ReadingIndex.astro';
 <article class="rd-page pd-page pd-part-page" data-part={product.slug} data-material-options={Object.keys(materialPatterns).filter(key=>matchesBrowseFilter(product,key)).join(' ')} data-layout={task} data-form={plan.kind}><div class="rd-wrap">
  <section class="pd-part-opening" aria-labelledby="part-title" data-product-module="Part and material" data-core-section="Part, material and final condition">
   <header class="pd-part-heading"><h1 id="part-title">{title}</h1><p class="pd-lead">{focus.lead}</p>{task==='assembly'&&!reading.omitIdentityScope&&<p class="pd-supply-identity">{identity.scope}</p>}</header>
-  <div class="pd-part-media"><div class="pd-main-image" id="reference-views"><span id="reference-title" class="pd-anchor"/><ProductsFigure {...heroVisual} showSourceLink caption={heroVisual.caption} eager/>
+  <div class="pd-part-media"><div class="pd-main-image" id="reference-views"><span id="reference-title" class="pd-anchor"/>{photograph?<PartViews display={photograph} source={detail}/>:<ProductsFigure {...heroVisual} showSourceLink caption={heroVisual.caption} eager/>}
    {review.id==='P14'&&<p class="pd-assembly-note">Assembly view. The machining enquiry covers the intake components shown with the engine.</p>}
    {review.id==='P15'&&<p class="pd-assembly-note">CAD reference. The machined part is the throttle housing. Specify any actuator or shaft requirements separately.</p>}
    {!casting&&(reading.scopeInIntro||reading.scopeInCaption)&&scope&&<p class="pd-intro-scope" id={casting?'casting-blank':'supply-scope'}>{scope}</p>}</div>
@@ -68,14 +69,14 @@ import ReadingIndex from './ReadingIndex.astro';
   </div>
 
  </section>
- <AdvantageStrip/>
+ <AdvantageStrip partForm={plan.kind}/>
  {reading.finishReview&&<ProductsFinishReview reference={related[0].product} reason={focus.comparison}/>}
  {<>{plan.kind==='polymer'&&reading.polymerConditionsInRequirements&&scope&&<span id="measurement-state" class="pd-anchor"/>}<PartDrawingRequirements {...drawing}/></>}
  <section class="rd-section pd-process-context pd-production-review" aria-labelledby="machining-context-title" data-core-section="Machining and application review">
-  <div class="pd-process-photo"><ProductsFigure {...studyVisual} caption={reading.studyCaption||(study.collection?'Separate source collection; individual forms and materials require confirmation.':'Related workshop setup, shown on a separate component.')} origin={studyVisual.origin}/><a class="rd-link" href={'/machined-parts/machining-examples/'+links.study+'/'}>{links.studyTitle}</a></div>
+  <div class="pd-process-photo"><ProductsFigure originalOnly {...studyVisual} recordLabel={plan.kind==='impeller'?'Five-axis workholding example on a different component':undefined} caption={reading.studyCaption||(study.collection?'Separate source collection; individual forms and materials require confirmation.':'Related workshop setup, shown on a separate component.')} origin={studyVisual.origin}/><a class="rd-link" href={'/machined-parts/machining-examples/'+links.study+'/'}>{links.studyTitle}</a></div>
   <div class="pd-process-explanation">
    <h2 id="machining-context-title">{focus.processHeading}</h2>
-   {focus.process.map(paragraph=><p class="pd-object-process">{paragraph}</p>)}
+   {focus.process.map(paragraph=><p class="pd-object-process">{paragraph}</p>)}<BuyerGuidance/>
    {specialQuestion&&!reading.omitQuestion&&!reading.questionInFeatures&&<div class="pd-order-question"><h3>{question.question}</h3><p>{question.answer}</p></div>}
    {!reading.omitContexts&&contexts.map(c=><aside class="pd-application-context"><h3>{c.title}</h3>{c.description&&!reading.omitContextDescriptions&&<p>{c.description}</p>}<p>{c.body}</p>{!reading.compactResources&&<a class="rd-link" href={c.href}>Application requirements</a>}</aside>)}
    {!reading.compactResources&&casting&&<a class="rd-link" href={casting.href}>{casting.label}</a>}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 292" width="720" height="292">
+ <style>
+  text{fill:#243433;font:600 24px Arial,sans-serif}
+  .dim{stroke:#a5401f;stroke-width:2;fill:none}
+  .value{fill:#973615}
+  .axis{stroke:#687b77;stroke-width:1.5;stroke-dasharray:9 6;fill:none}
+  .work{stroke:#243433;stroke-width:2.5;fill:#dce3de}
+ </style>
+ <defs>
+  <pattern id="section" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#e2e8e4"/><path d="M0 0V10" stroke="#6f837d" stroke-width="2"/></pattern>
+  <marker id="tip" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#a5401f"/></marker>
+ </defs>
+ <rect width="720" height="292" rx="12" fill="#f3f3ef"/>
+
+ <path class="work" fill-rule="evenodd" d="M30 27H333V264H30ZM65 106Q65 62 109 62H254Q298 62 298 106V185Q298 229 254 229H109Q65 229 65 185Z"/>
+ <rect x="65" y="62" width="233" height="167" rx="44" fill="#fafaf8" stroke="#243433" stroke-width="2.5"/>
+ <circle cx="109" cy="106" r="44" fill="#f4d7c6" stroke="#9c411e" stroke-width="2.5"/>
+ <path class="axis" d="M109 46V167M51 106H165"/>
+ <path class="dim" marker-end="url(#tip)" d="M208 100H161L140 76"/>
+ <text class="value" x="215" y="107">R3</text>
+ <path class="dim" d="M65 119V188M153 119V188"/>
+ <path class="dim" marker-start="url(#tip)" marker-end="url(#tip)" d="M65 177H153"/>
+ <text x="89" y="212">Ø6</text>
+ <path stroke="#c5cdc8" d="M360 26V266"/>
+ <path d="M386 77H430V233H574V77H609V265H386Z" fill="url(#section)" stroke="#243433" stroke-width="2.5"/>
+ <path d="M442 19H562V42L548 58H456L442 42Z" class="work"/>
+ <rect x="489" y="58" width="26" height="175" fill="#f4d7c6" stroke="#9c411e" stroke-width="2"/>
+ <path class="axis" d="M502 10V246"/>
+ <path class="dim" d="M612 77H688M579 233H688"/>
+ <path class="dim" marker-start="url(#tip)" marker-end="url(#tip)" d="M647 77V233"/>
+ <text x="659" y="163" class="value">36</text><text x="622" y="266">mm</text>
+</svg>

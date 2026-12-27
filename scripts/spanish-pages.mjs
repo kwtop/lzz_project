@@ -254,7 +254,8 @@ function translatePage(enDoc, esDoc, en, routeMap, translate, options) {
   }
   const children = element.children || [];
   // Related guide lists reuse the individual guide titles in different combinations.
-  if (el.is('nav.rs-related') || (article && el.is('.site-breadcrumb,.rs-editorial-meta'))) {
+  // Translate the update label and format the time separately on legacy guides.
+  if (el.is('nav.rs-related,.rs-editorial-meta,.rs-editorial-meta > span') || (article && el.is('.site-breadcrumb'))) {
    children.slice().forEach(visit);
    return;
   }
@@ -333,10 +334,28 @@ function translatePage(enDoc, esDoc, en, routeMap, translate, options) {
  const displayDate = article?.published ?? options.date;
  const spanishDate = new Intl.DateTimeFormat('es',{year:'numeric',month:'long',day:'numeric',timeZone:'UTC'}).format(new Date(displayDate));
  $('.rs-editorial-meta time[datetime]').attr('datetime',displayDate).text(spanishDate);
- if (en === '/resources/ordering/rfq-checklist/') {
-  $('a[href="/downloads/cnc-rfq-brief.txt"]').attr('href','/downloads/cnc-rfq-brief-es.txt');
-  $('a[href="/downloads/order-acceptance-checklist.txt"]').attr('href','/downloads/order-acceptance-checklist-es.txt');
+ // Use the localized forms on every page that offers the original downloads.
+ $('a[href="/downloads/cnc-rfq-brief.txt"]').attr('href','/downloads/cnc-rfq-brief-es.txt');
+ if (en !== '/') {
+  $('a[href="/downloads/lzz-supplier-profile.pdf"]').attr('href','/downloads/lzz-supplier-profile-es.pdf');
+  $('.shop-film track[srclang="en"]').each((_,node)=>{
+   const track=$(node);
+   track.attr({srclang:'es',label:'Español',src:track.attr('src').replace('.en.vtt','.es.vtt')});
+  });
+  $('main a[href^="mailto:roger@lzz-cnc.com?"]').each((_,node)=>{
+   const el=$(node), mail=new URL(el.attr('href'));
+   const purpose=mail.searchParams.get('subject');
+   const templates={
+    'Workshop visit enquiry':['Solicitud de visita al taller','Me gustaría visitar su taller en Hangzhou.\n\nEmpresa:\nFechas propuestas:\nPiezas o procesos que me interesa conocer:'],
+    'Sample inspection report request':['Solicitud de un informe de inspección anonimizado','¿Podrían compartir un informe de inspección anonimizado de una pieza similar a la mía? Me interesan la revisión del plano, los límites de aceptación, el método de medición y los resultados.\n\nProyecto o referencia de la pieza:\nRegistros de inspección necesarios:'],
+    'Supplier qualification documents':['Documentación para la homologación del proveedor','Solicito el certificado ISO 9001 vigente de Hangzhou Lizhizao Precision Machinery Co., Ltd., con el número de certificado, el organismo emisor, las fechas de validez, el centro certificado, el alcance y el método de verificación.\n\nReferencia del proyecto o del plano:\nRegistros de inspección y otros documentos necesarios:'],
+   };
+   if(!Object.hasOwn(templates,purpose))return;
+   const [subject,body]=templates[purpose];
+   el.attr('href','mailto:'+mail.pathname+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body.replaceAll('\n','\r\n')));
+  });
  }
+ $('a[href="/downloads/order-acceptance-checklist.txt"]').attr('href','/downloads/order-acceptance-checklist-es.txt');
 
  // Keep the English page's structured data types, media and source references.
  $('script[type="application/ld+json"]').each((_, node) => {

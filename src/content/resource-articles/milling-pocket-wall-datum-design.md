@@ -3,8 +3,8 @@ sourceId: "G02-A2"
 category: "technical-guides"
 slug: "milling-pocket-wall-datum-design"
 title: "Design CNC milled pockets, thin walls and locating bores"
-seoTitle: "CNC Milling Pocket Design: Corner Radius, Walls and Fits"
-description: "Size CNC milled pocket radii around cutter reach. Review thin-wall support, 3- versus 4-axis access, surface roughness and bore position after finishing."
+seoTitle: "CNC Pocket Milling: Corner Radius, Wall Thickness and Fits"
+description: "A 3 mm inside radius limits the end mill to 6 mm. See how pocket depth, thin walls and 3- or 4-axis access affect surface finish and bore position."
 published: "2026-12-05"
 image: {"id":"g02-a2-cover","src":"/media/evidence/milling-enclosure-operation-1200.webp","srcset":"/media/evidence/milling-enclosure-operation-480.webp 480w, /media/evidence/milling-enclosure-operation-800.webp 800w, /media/evidence/milling-enclosure-operation-1200.webp 1200w","width":1200,"height":900,"alt":"CNC spindle over a recessed metal workpiece held in a row of vises","caption":"An LZZ workshop photo showing cutter access and workholding for recessed parts. The example dimensions below are hypothetical.","origin":"original-photo"}
 sources: ["https://help.autodesk.com/cloudhelp/2025/ENU/FCAM/files/GUID-ABFCCC70-ECC1-4433-B73C-BBC2E52C0138.htm","https://videos.sandvik.coromant.com/tips-film-long-overhang","https://www.asme.org/getmedia/f22128e5-acad-429d-bc75-0ac4bdffdf44/b46-1-2019-11x17-poster.pdf#page=1"]
@@ -32,11 +32,15 @@ At the bottom of a blind pocket, the cutter, its neck and the holder all need cl
 
 **Example:** A pocket is 36 mm deep with an internal radius of 3 mm at the four vertical corners. A cutter larger than 6 mm in diameter cannot form those corners by side milling, so 6 mm is the geometric upper limit. At 36 mm depth, that tool works at a reach of six times its diameter and still needs flute or neck length, holder clearance and room to clear chips. A cutter that exactly matches the radius wraps more of its edge around the corner, so the shop will normally pick a smaller one. Open the corner to 5 mm and the machinist can consider cutters up to 10 mm in diameter, a much stiffer tool at 36 mm, with clearance and engagement still to check. You approve that radius against the part that fits inside.
 
+<figure class="fit-example"><img src="/media/drawing-notes/milling-radius.svg" width="720" height="292" loading="lazy" decoding="async" alt="Plan view of a 6 mm cutter tangent to an R3 corner and section through a 36 mm pocket."><figcaption>For the R3 corner, Ø6 mm is the geometric limit. A 36 mm pocket calls for at least six cutter diameters of reach. The holder also needs clearance.</figcaption></figure>
+
 A cutter that reaches the floor still has to carry chips out. In a deep blind cavity, recut chips mark the face and shorten tool life. A wider entry, room at the bottom or an open path for chip clearing changes what is practical. The [Sandvik Coromant guidance on long-reach milling](https://cdn2.sandvik.coromant.com/files/a53b485b-be0f-019d-8100-3f0d1619b9fa/566395ec-d74f-4b6c-a966-3f812baf7072/c-1040-166.pdf#page=6) describes purpose-built long-reach tools and how the fixture and machine affect stability. The right cutting parameters still come from the actual tool, material and machine.
 
 A section view does more than a note saying "fillet all internal corners." It shows which radius sits between vertical walls and which sits where the floor meets a wall. A flat-ended insert, a locating tab or a seal sets a different limit at each junction. Draw the mating item in the pocket and allow a larger corner radius wherever it cannot touch. If two walls must meet sharply, we review a relief at that one corner instead of cutting the whole pocket with the smallest tool.
 
 A quote built from the model alone can assume a cavity is cut from one direction when the holder neck cannot clear the opening. We go through a section and the drawing notes with you before production, while you can still open the pocket or choose another orientation. Caught at drawing review, the problem costs an email. Caught after the stock is cut, it costs a new blank.
+
+For a [custom CNC milling quote](/resources/ordering/custom-cnc-milling-order/), distinguish a radius the mating part needs from one the designer can enlarge. That gives the shop room to propose a stiffer tool without changing the fit.
 
 ## What sets the minimum useful wall thickness?
 

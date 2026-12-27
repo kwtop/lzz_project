@@ -35,10 +35,22 @@ export function annotateAnalytics(html,route){
    if(missing.length)throw Error(route+': React contact link needs source metadata: '+missing.join(', '));
   }
   const location=element.sourceCodeLocation?.startTag;if(!location)throw Error(route+': CTA source location missing');
+  // Manuscripts keep canonical reference URLs. Inline enquiries use the same
+  // localized drawing context as the article's closing CTA, even without JS.
+  if(type==='quote_click' && !url.search && !url.hash && a.closest('.published-body').length){
+   const closing=a.closest('article.published-guide').find('.rs-next a.rd-button').attr('href');
+   const href=location.attrs?.href;
+   const context=new URL(closing||'',url);
+   if(!href||context.origin!==url.origin||context.pathname!==url.pathname||
+      context.searchParams.get('source')!==route||!context.searchParams.get('part')){
+    throw Error(route+': missing or inconsistent article inquiry context');
+   }
+   additions.push({offset:href.startOffset,end:href.endOffset,text:'href="'+escape(context.pathname+context.search)+'"'});
+  }
   const text=Object.entries(attributes).filter(([key])=>!a.attr(key)).map(([key,value])=>' '+key+'="'+escape(value)+'"').join('');
   additions.push({offset:location.endOffset-1,text});
  });
- for(const addition of additions.sort((a,b)=>b.offset-a.offset))html=html.slice(0,addition.offset)+addition.text+html.slice(addition.offset);
+ for(const addition of additions.sort((a,b)=>b.offset-a.offset))html=html.slice(0,addition.offset)+addition.text+html.slice(addition.end??addition.offset);
  return {html,count:used.size,ids:[...used]};
 }
 export async function annotateSite(root=ROOT){

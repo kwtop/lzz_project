@@ -1,6 +1,9 @@
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
 
+/media/home-fullscreen-20261018/*
+  Cache-Control: public, max-age=604800
+
 /admin/*
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow

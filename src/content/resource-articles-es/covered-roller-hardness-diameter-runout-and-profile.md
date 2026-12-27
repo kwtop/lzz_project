@@ -16,11 +16,13 @@ La dureza sirve para una primera evaluación del comportamiento del recubrimient
 
 Un recubrimiento uniforme y concéntrico aumenta el diámetro del núcleo en el doble de su espesor radial. Si la superficie tiene bombeo, rebajes o ranuras, el espesor y el diámetro varían a lo ancho del rodillo. Dibuja una sección que muestre el núcleo y la superficie terminada e indica dónde medir el diámetro exterior del rodillo recubierto. Así el taller conocerá tanto el perfil que necesitas como el espesor mínimo que debe quedar bajo cualquier detalle que se mecanice en el recubrimiento.
 
-**Ejemplo:** Un núcleo de 80.00 mm con un recubrimiento acabado de 6.00 mm por lado da un diámetro exterior de 92.00 mm. En el extremo inferior de las tolerancias, 79.97 mm + 2 × 5.95 mm dan 91.87 mm. En el superior, 80.03 mm + 2 × 6.05 mm dan 92.13 mm. Esta acumulación de tolerancias solo contempla el tamaño. Quedan fuera el acabado posterior, la excentricidad, las variaciones locales de forma y la deformación bajo carga. Si la máquina exige un intervalo más estrecho, antes de aprobar el plano verifica que se pueda cumplir. Las tolerancias individuales del núcleo y del recubrimiento podrían no garantizarlo.
+**Ejemplo:** Un núcleo de 80,00 mm con un recubrimiento acabado de 6,00 mm por lado da un diámetro exterior de 92,00 mm. En el extremo inferior de las tolerancias, 79,97 mm + 2 × 5,95 mm dan 91,87 mm. En el superior, 80,03 mm + 2 × 6,05 mm dan 92,13 mm. Esta acumulación de tolerancias solo contempla el tamaño. Quedan fuera el acabado posterior, la excentricidad, las variaciones locales de forma y la deformación bajo carga. Si la máquina exige un intervalo más estrecho, antes de aprobar el plano verifica que se pueda cumplir. Las tolerancias individuales del núcleo y del recubrimiento podrían no garantizarlo.
 
 El agujero o los muñones que posicionan el rodillo sirven también de referencia para la superficie de trabajo. Un rodillo de alimentación con bombeo puede tener un diámetro en el centro y otro cerca de cada extremo. Si lleva ranuras, indica si el diámetro se mide sobre las crestas o en los fondos. El taller mide en las posiciones axiales señaladas y en un estado definido de la pieza, montada o libre, con carga o sin ella y a la temperatura especificada. Si necesita dejar material para el acabado, indica la sobremedida por separado de la cota final.
 
 En un recubrimiento blando, apretar más el instrumento no mejora la medición. Si el palpador hunde la superficie, el diámetro leído será menor. En un rodillo largo, desplazar un apoyo también puede cambiar el perfil aparente. Registra junto con el resultado el instrumento, la fuerza de contacto, los puntos de apoyo y el estado de la pieza. Si el pedido lo exige, las [tolerancias dimensionales y geométricas de ISO 6123-3:2026](https://www.iso.org/standard/89293.html) proporcionan clases y métodos de ensayo para el diámetro y la forma de rodillos recubiertos de caucho o plástico. El taller necesita saber qué cotas y métodos se aplican al plano concreto.
+
+Antes de [pedir un núcleo de rodillo para recubrirlo](/resources/ordering/order-custom-covered-rollers-for-existing-equipment/), acuerda quién mide el núcleo sin recubrir y quién aprueba el diámetro final. Cada medida corresponde a una etapa distinta.
 
 ## ¿Qué compuesto conviene para los fluidos y la temperatura del rodillo?
 
@@ -76,7 +78,7 @@ No. Indica Shore A o Shore D según el procedimiento aprobado, además del instr
 
 ### ¿Cómo afecta al diámetro el espesor radial del recubrimiento?
 
-Cuando el recubrimiento terminado es uniforme y concéntrico, se suma el doble de su espesor radial al diámetro del núcleo. Con un núcleo de 80.00 mm y un espesor radial de 6.00 mm, el diámetro resulta de 92.00 mm. Si hay ranuras o bombeo, indica los diámetros finales en posiciones identificadas y el espesor mínimo local. El cálculo del espesor por sí solo no verifica la forma ni el descentramiento con los apoyos previstos.
+Cuando el recubrimiento terminado es uniforme y concéntrico, se suma el doble de su espesor radial al diámetro del núcleo. Con un núcleo de 80,00 mm y un espesor radial de 6,00 mm, el diámetro resulta de 92,00 mm. Si hay ranuras o bombeo, indica los diámetros finales en posiciones identificadas y el espesor mínimo local. El cálculo del espesor por sí solo no verifica la forma ni el descentramiento con los apoyos previstos.
 
 ### ¿Qué información envío si el rodillo se calienta o está expuesto a productos químicos?
 

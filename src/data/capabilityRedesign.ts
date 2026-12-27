@@ -1,7 +1,7 @@
 import {capabilityPage} from './capabilityDesign';
 import type {CheckRow} from './serviceReading';
 
-export const orderConditions="Order from 1 piece. Production takes 7–14 business days once we confirm your drawing and order. That includes finishing, but not shipping time. See your quote for the schedule.";
+export const orderConditions="Order from 1 piece. Production typically takes 7–14 business days once we confirm your drawing and order. That includes finishing, but not shipping time. See your quote for the schedule.";
 export const materialGuide='/resources/technical-guides/material-and-finish-checklist/';
 export const processSlugs=['cnc-milling-service','cnc-turning-service','5-axis-cnc-machining','casting-machining'];
 export const materialSlugs=['aluminum-cnc-parts','stainless-steel-cnc-parts','copper-brass-cnc-parts','plastic-machined-parts'];

@@ -29,7 +29,7 @@ const axisHero={...operation,width:operationFrame.width,height:operationFrame.he
  <section class="axis-section axis-workshop" id="five-axis-workshop" data-core-section="workshop-evidence">
   <header class="axis-heading"><h2>Five-axis machining<br/>at LZZ</h2><p>Rotary workholding gives the cutter access to several faces of a clamped part.</p></header>
   <dl class="axis-capacity-facts"><div><dt>Five-axis machines</dt><dd>{manufacturingCapacity.fiveAxisMachines}</dd></div><div><dt>Critical dimensions</dt><dd>{manufacturingCapacity.criticalFeatureTolerance}<span>On selected features, after we review your part</span></dd></div><div><dt>Dimensional inspection</dt><dd>CMM<span>Feature and datum checks to the drawing</span></dd></div></dl>
-  <div class="axis-workshop-photos"><CapabilityEvidence id="five-axis-machine-wide" showCaption caption="Five-axis machine and rotary workholding" sizes="(max-width:767px) calc(100vw - 40px), 420px"/><CapabilityEvidence id="five-axis-operation" originalOnly showCaption caption="The workpiece secured beneath the spindle during machining." sizes="(max-width:767px) calc(100vw - 40px), 680px"/></div>
+  <div class="axis-workshop-photos"><CapabilityEvidence originalOnly id="five-axis-machine-wide" showCaption caption="Five-axis machine and rotary workholding" sizes="(max-width:767px) calc(100vw - 40px), 420px"/><CapabilityEvidence id="five-axis-operation" originalOnly showCaption caption="The workpiece secured beneath the spindle during machining." sizes="(max-width:767px) calc(100vw - 40px), 680px"/></div>
  </section>
  <section class="axis-section axis-forms" id="part-examples" data-core-section="forms-and-features">
   <header class="axis-heading"><h2>Machined parts &amp;<br/>complex geometries</h2></header>
@@ -61,7 +61,7 @@ const axisHero={...operation,width:operationFrame.width,height:operationFrame.he
  <section class="axis-section axis-quality" id="engineering-fit" data-core-section="inspection">
   <div class="axis-inspection-opening">
    <header><h2>Measure against the model and datums</h2><p>We check profiles and positions from the drawing datums, then roughness and reports per the inspection plan.</p></header>
-   <CapabilityEvidence id="cmm-room" showCaption caption="Coordinate measuring machine" class="axis-inspection-photo" sizes="(max-width:767px) calc(100vw - 40px), 500px"/>
+   <CapabilityEvidence originalOnly id="cmm-room" showCaption caption="Coordinate measuring machine" class="axis-inspection-photo" sizes="(max-width:767px) calc(100vw - 40px), 500px"/>
    <aside class="axis-tests"><h3>{page.scopeQuestions[0].question}</h3><p>Balancing, leak and rotor tests aren’t included. If you need them, send the procedure and acceptance limits.</p></aside>
   </div>
   <table class="rd-table rd-stacked axis-checks" id="capability-scope"><thead><tr><th scope="col">Feature</th><th scope="col">Specify on the drawing</th><th scope="col">Confirm before production</th></tr></thead><tbody>{checks.map(row=><tr><th scope="row">{row.feature}</th><td data-label="Drawing">{row.drawing}</td><td data-label="Before production">{row.inspection}</td></tr>)}</tbody></table>

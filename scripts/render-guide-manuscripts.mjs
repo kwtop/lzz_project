@@ -193,4 +193,38 @@ async function renderGuide({title,fragment}, route, positions, lang) {
   });
   await fs.writeFile(output, $.html());
 }
+// Keep links to the original sections working after copy edits. Both
+// languages share English fragment IDs and the same reading index.
+const originalSections = {
+  "/resources/ordering/compare-cnc-machining-quotations/": {
+    "will-the-setup-charge-disappear-on-a-repeat-order": "how-much-does-a-cnc-machining-quote-depend-on-order-quantity",
+    "how-to-audit-a-cnc-shop-using-one-part": "how-to-qualify-the-workshop-before-you-order",
+    "questions-buyers-ask-before-placing-a-cnc-order": "frequently-asked-questions"
+  },
+  "/resources/ordering/machined-prototype-approval-checklist/": {
+    "who-runs-the-functional-test-and-what-counts-as-a-pass": "who-supplies-the-pressure-or-functional-test",
+    "before-you-sign-off-on-the-prototype": "frequently-asked-questions"
+  },
+  "/resources/technical-guides/cnc-process-selection/": {
+    "can-you-drill-the-cross-hole-without-a-second-setup": "how-would-two-suppliers-cut-the-same-cross-hole",
+    "which-dimensions-can-stay-on-the-general-drawing-tolerance": "should-i-put-a-tight-tolerance-on-every-cnc-machined-dimension",
+    "when-should-you-choose-metal-over-plastic": "when-do-metal-and-plastic-make-different-parts"
+  }
+};
+for (const [en, entries] of Object.entries(originalSections)) {
+ const route = path.join(dist, en, 'index.html');
+ const sourcePage = load(await fs.readFile(route, 'utf8'));
+ const localized = sourcePage('link[hreflang="es"]').attr('href');
+ for (const file of [route, path.join(dist,new URL(localized,site).pathname,'index.html')]) {
+  const $ = load(await fs.readFile(file,'utf8'));
+  for (const [current, original] of Object.entries(entries)) {
+   if ($('#'+original).length === 1 && !$('#'+current).length) continue;
+   const heading = $('.published-body :is(h2,h3)#'+current);
+   if (heading.length !== 1 || $('#'+original).length) throw new Error('Check section link in '+file+' '+original);
+   heading.attr('id',original);
+   $('a[href="#'+current+'"]').attr('href','#'+original);
+  }
+  await fs.writeFile(file,$.html());
+ }
+}
 console.log(JSON.stringify({restoredGuideManuscripts:files.length,spanishGuideManuscripts:spanishFiles.length}));

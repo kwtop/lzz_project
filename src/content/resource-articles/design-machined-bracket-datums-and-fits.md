@@ -46,6 +46,8 @@ A side hole might have to agree with a face we machined in the first setup. If w
 
 If your mount has to go back to the same setting after service, decide how to find it again: a separate locator, a physical stop or a controlled adjustment setting. Your drawing and trial need the contact location and allowable movement. When a slot is only there for a bolt to pass through, identify the surface that does the locating. The slot still needs enough clearance to assemble, but the inspector shouldn't use it to set the bracket's position.
 
+When [ordering a custom mounting bracket](/resources/ordering/order-precision-cnc-machined-mounting-brackets/), include the mating hole pattern. Identify any slot intended to absorb variation during installation.
+
 ## Check cutter and holder access to pockets and side holes
 
 The section through the deepest wall of a pocket is the view we look at first. The bracket pocket corner radius between two walls governs a different part of the cut than the radius at the floor. If the mating block doesn't reach the corner, a larger wall radius is worth reviewing before you commit to a small cutter reaching deep into the pocket. Our [guide to milling pockets, brackets and holes](https://www.lzz-cnc.com/capabilities/cnc-milling-service/) covers these features; the drawing should distinguish the two radii wherever the mating part needs one or both.

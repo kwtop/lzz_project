@@ -58,6 +58,8 @@ Decide in advance what the test record should show the next time the joint is se
 
 Where the design has little stroke to spare, review the sustained preload against every stack dimension before cutting stock, because a change in installed height can alter engagement elsewhere in the housing. Adjustment and service access are worth agreeing with your equipment owner. A new filler choice counts as equivalent only after it passes the same acceptance conditions, including any chemical or surface requirement. The result stays with the lot and the design revision, not as something one technician remembers from the first build.
 
+For a [small batch of machined PTFE parts](/resources/ordering/order-small-batch-machined-ptfe-parts/), agree when to measure after the fixture releases the part. Use the same interval for the first piece and the rest of the lot.
+
 ## How do you inspect a thin PTFE sealing lip?
 
 In its working geometry. PTFE machined sealing surfaces need a section on your drawing that shows the contact band, heel, adjacent radius and the accepted edge region. The machinist needs to know how the last cut will be supported and how the part comes off without being nicked. A thin wall moves under a conventional gauge and recovers once released, so decide whether your receiving team checks the free state and use a supported check for the assembled shape. We need the housing dimensions and any installation ramp or corner where the lip could be damaged.

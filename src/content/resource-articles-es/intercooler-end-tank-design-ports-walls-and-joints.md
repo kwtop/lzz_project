@@ -16,11 +16,15 @@ Cuando ambos extremos de un tubo están sujetos, el movimiento o el calor pueden
 
 Empezaríamos con una cara y un borde del núcleo que permitan posicionar el depósito de forma repetible. Después usaríamos un elemento de posicionamiento que fije el giro y relacione el núcleo con los soportes del vehículo. Conviene otra referencia si el intercooler se posiciona por un elemento de montaje que el núcleo no determina con fiabilidad. Para definir la orientación de las bocas, incluye en el plano un ángulo con signo, la dirección de observación y las posiciones del eje y del extremo del tubo desde las mismas referencias. Nuestra [referencia de prototipos y soportes de intercooler](https://www.lzz-cnc.com/machined-parts/gallery/custom-automotive-performance-parts-manufacturer-and-aluminum-intercooler-prototype-supplier/) presenta las cotas de boca y montaje como dos controles que se realizan juntos tras la unión.
 
-**Ejemplo.** Si el extremo de la boca está a 140 mm del punto de giro sobre su eje nominal, un giro de 1.0° en el plano de la disposición lo desplaza lateralmente 140 mm × sin(1.0°), aproximadamente 2.4 mm. Es un cálculo de ajuste. Excluye las tolerancias de posición o longitud, la rigidez del tubo y las restricciones de los soportes, y no mide la pérdida de presión. Compara el desplazamiento con el espacio disponible para el manguito y el soporte instalados, además del radio del plano.
+**Ejemplo.** Si el extremo de la boca está a 140 mm del punto de giro sobre su eje nominal, un giro de 1,0° en el plano de la disposición lo desplaza lateralmente 140 mm × sin(1,0°), aproximadamente 2,4 mm. Es un cálculo de ajuste. Excluye las tolerancias de posición o longitud, la rigidez del tubo y las restricciones de los soportes, y no mide la pérdida de presión. Compara el desplazamiento con el espacio disponible para el manguito y el soporte instalados, además del radio del plano.
+
+<figure class="fit-example"><img src="/media/drawing-notes/port-clock.svg" width="720" height="292" loading="lazy" decoding="async" alt="El eje de la boca gira alrededor de un punto fijo. El extremo se desplaza lateralmente a 140 mm del centro de giro."><figcaption>Un giro de 1° a 140 mm del centro desplaza el extremo unos 2,4 mm en sentido lateral. El ángulo se ha ampliado para que se aprecie.</figcaption></figure>
 
 Los soportes, las fijaciones y los aisladores determinan dónde queda el intercooler en servicio. El modelo necesita las dimensiones de la interfaz de montaje, incluidas las alturas de los apoyos, las posiciones de los orificios, la dirección de instalación y las holguras durante el movimiento permitido. Las [notas de Garrett Motion sobre el diseño de intercoolers](https://www.garrettmotion.com/racing-and-performance/choosing-a-turbocharger/turbo-system-optimization/) describen el aislamiento con caucho en instalaciones aire-aire para absorber vibraciones y dilataciones térmicas. Si lo usas, comunica al inspector las condiciones de apoyo instaladas para evitar que apruebe la boca en un dispositivo rígido que la sitúe en otra posición.
 
 Podemos usar un dispositivo de prueba si reproduce los puntos fijos especificados y deja acceso a la cara y al extremo de la boca. Su plano debe indicar qué representa y dónde sigue siendo necesario comprobar holguras en el vehículo. Si la boca recibe el mecanizado de acabado después de la unión, el informe final debe recoger la lectura posterior a esa operación e identificar las condiciones de montaje. El ángulo previo al acabado ayuda a diagnosticar un desplazamiento. La lectura final muestra dónde quedará el tubo.
+
+Al [pedir depósitos para un núcleo de intercooler existente](/resources/ordering/order-custom-intercooler-end-tanks-for-an-existing-core/), acota ambas bocas desde los puntos de fijación del vehículo. Deja espacio para apretar las abrazaderas.
 
 ## ¿Qué aleación y estado metalúrgico indicar en la lista de piezas?
 
@@ -94,7 +98,7 @@ La fabricación por piezas conviene cuando la fresa o el calibre no llegan a un 
 
 ## Fuentes
 
-- [LZZ CNC: Fabricante de componentes de alto rendimiento a medida para automoción y proveedor de prototipos de intercooler de aluminio](https://www.lzz-cnc.com/machined-parts/gallery/custom-automotive-performance-parts-manufacturer-and-aluminum-intercooler-prototype-supplier/)
+- [LZZ Precision · Prototipos de intercooler de aluminio](https://www.lzz-cnc.com/machined-parts/gallery/custom-automotive-performance-parts-manufacturer-and-aluminum-intercooler-prototype-supplier/)
 - [Garrett Motion: Optimización del sistema de turboalimentación](https://www.garrettmotion.com/racing-and-performance/choosing-a-turbocharger/turbo-system-optimization/)
 - [LZZ CNC: Piezas de aluminio mecanizadas por CNC](https://www.lzz-cnc.com/capabilities/aluminum-cnc-parts/)
 - [The Aluminum Association: Preguntas frecuentes sobre diseño de estructuras de aluminio](https://www.aluminum.org/sites/default/files/2021-09/DesigningAluminumStructuresFAQs20201012_0.pdf#page=3)

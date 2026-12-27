@@ -46,6 +46,8 @@ Your inspection plan should distinguish free-state face geometry from a trial bo
 
 Where the project requires an assembled leak or pressure test, its drawing or governing procedure sets the setup, medium, conditions and acceptance limits. The report should name the actual mate, gasket, fasteners, finish and configuration so the result can be traced to the tested joint. A dimensional report checks what was made; it doesn't say the assembly passed a test that nobody ran.
 
+If the flange must sit flat after coating, include the coating and the support points in the [flange purchase specification](/resources/ordering/order-custom-machined-flanges-from-a-controlled-drawing/). The receiving inspector needs both to reproduce the check.
+
 ## Which flange fits need checking after plating or anodizing?
 
 A clearance hole can stay coated if the treatment suits the service and the hole still clears your hardware. On your drawing, flange anodizing masking callouts belong on the pilot bore, screw seat or gasket face, and a conductive pad may need to stay bare. Our [anodizing masking guide](https://www.lzz-cnc.com/resources/technical-guides/which-aluminum-features-need-masking-before-anodizing/) shows why the boundary at the chamfer, shoulder or intersecting hole needs a dimension or clear extent. A mask that preserves the bore size but lets a ridge reach the seating face solves only half the problem. Your design needs to account for protection on the bare area, particularly where moisture collects.
@@ -103,4 +105,4 @@ Yes, if the split gives the cutter or fixture better access or allows a simpler 
 - [ASME: PCC-1 Guidelines for Pressure Boundary Bolted Flange Joint Assembly](https://www.asme.org/codes-standards/find-codes-standards/pressure-boundary-bolted-flange-joint-assembly)
 - [LZZ CNC: Which aluminum features need masking before anodizing](https://www.lzz-cnc.com/resources/technical-guides/which-aluminum-features-need-masking-before-anodizing/)
 - [LZZ CNC: CNC turning service](https://www.lzz-cnc.com/capabilities/cnc-turning-service/)
-- [LZZ CNC: Custom OEM CNC turned fittings connectors and flanges manufacturer](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-turned-fittings-connectors-and-flanges-manufacturer/)
+- [LZZ Precision · Custom turned fittings, connectors and flanges](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-turned-fittings-connectors-and-flanges-manufacturer/)

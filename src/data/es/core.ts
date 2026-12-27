@@ -13,7 +13,7 @@ export const corePages: SpanishPage[] = [
  },
  {
   en:'/capabilities/',path:'/capacidades/',title:'Procesos de mecanizado CNC y materiales',
-  lead:'En nuestro taller de Hangzhou fresamos y torneamos por CNC, mecanizamos en 5 ejes y hacemos el mecanizado final de piezas fundidas. Consulta ejemplos para comparar procesos y ver qué materiales y métodos de inspección convienen para tu pieza.',
+  lead:'Fresado, torneado de precisión, mecanizado CNC de 5 ejes y acabado de piezas fundidas en Hangzhou, China. Compara materiales y métodos de inspección.',
   cover:'milling-enclosure-operation',alt:'Carcasa de aluminio sujeta en una fresadora CNC',
   sections:[
    {title:'Fresado, torneado y mecanizado de varias caras',body:['Con el fresado se hacen cavidades, caras planas y grupos de agujeros. El torneado se utiliza para mecanizar diámetros coaxiales, escalones y roscas. Si el plano combina caras inclinadas o perfiles curvos, revisamos si bastan varios montajes o conviene una máquina de cinco ejes.'],links:['/capabilities/cnc-milling-service/','/capabilities/cnc-turning-service/','/capabilities/5-axis-cnc-machining/','/capabilities/casting-machining/']},
@@ -32,8 +32,8 @@ export const corePages: SpanishPage[] = [
   ],
  },
  {
-  en:'/machined-parts/',path:'/piezas/',title:'Piezas CNC fabricadas a medida',
-  lead:'Busca una pieza de forma parecida o consulta cómo se sujeta en la máquina. Puedes usar la referencia para explicar lo que necesitas y adjuntar tu plano para definir el pedido.',
+  en:'/machined-parts/',path:'/piezas/',title:'Piezas mecanizadas por CNC bajo plano',
+  lead:'Compara carcasas, ejes, racores y piezas de plástico que mecanizamos en China. Consulta ejemplos de sujeción y qué enviar para cotizar tu pieza.',
   sections:[
    {title:'Busca una forma parecida a tu pieza',body:['Un bloque perforado y una carcasa con paredes finas pueden requerir fresado, pero se sujetan de forma distinta. En la galería encontrarás carcasas, ejes, impulsores, racores y piezas de plástico.'],links:['/machined-parts/gallery/']},
    {title:'Ve cómo se mecaniza',body:['Los ejemplos del taller muestran cómo cambia el acceso al girar o volver a sujetar una pieza. Son una buena referencia si te preocupa una superficie de apoyo, una pared delicada o la posición de un agujero entre dos caras.'],links:['/machined-parts/machining-examples/']},
@@ -45,8 +45,8 @@ export const corePages: SpanishPage[] = [
   listing:'parts',
  },
  {
-  en:'/machined-parts/machining-examples/',path:'/piezas/ejemplos-de-mecanizado/',title:'Ejemplos de mecanizado CNC',
-  lead:'Consulta cómo mecanizamos la carcasa de una pantalla de 29 pulgadas y cómo torneamos y fresamos una pieza cilíndrica. Los ejemplos muestran los puntos de apoyo, las caras mecanizadas y las cotas que conviene comprobar entre esos elementos al final del trabajo.',
+  en:'/machined-parts/machining-examples/',path:'/piezas/ejemplos-de-mecanizado/',title:'Ejemplos de mecanizado CNC en el taller de Hangzhou',
+  lead:'Cómo sujetamos una carcasa para medir la planitud y situamos un taladro transversal tras el torneado. Seis ejemplos de mecanizado CNC con fotos del taller.',
   listing:'examples',
  },
  {

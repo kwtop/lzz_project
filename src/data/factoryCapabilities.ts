@@ -26,5 +26,5 @@ export const factoryCapabilityRows=[
 export const factoryWorkshopRecords=[
  {title:'5-axis machining',photo:'five-axis-operation',text:'Cutter access to angled faces and pockets from several directions.',href:'/machined-parts/machining-examples/five-axis-machining-multi-face-parts/',link:'See a multi-face 5-axis job'},
  {title:'CNC turning and milling',photo:'turn-mill-operation',text:'Turned bodies with holes, slots and other features added by milling.',href:'/machined-parts/machining-examples/turning-then-milling-cylindrical-parts/',link:'See a turn-mill job'},
- {title:'Aluminum housings',photo:'aluminum-housings',text:'Housings with machined cavities, bores and mounting faces.',href:'/machined-parts/machining-examples/29-inch-display-housing-cnc-machining/',link:'See a display-housing case study'},
+ {title:'Aluminum housings',photo:'aluminum-housings',text:'Housings with machined cavities, bores and mounting faces.',href:'/machined-parts/machining-examples/custom-metal-parts-batch-examples/#aluminum-housings',link:'See a batch of aluminum housings'},
 ];

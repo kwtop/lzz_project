@@ -3,10 +3,10 @@ import {photo} from '../data/evidence';
 import {photoFrame} from '../lib/photoFrame';
 import {processDisplay} from '../data/processImageDisplays';
 import {editorialPhotoCaption,imageDescription} from '../lib/imagePresentation';
-interface Props {id?:string;src?:string;srcset?:string;alt?:string;caption?:string;width?:number;height?:number;eager?:boolean;class?:string;sizes?:string;origin?:string;sourceHref?:string;position?:string}
+interface Props {originalOnly?:boolean;id?:string;src?:string;srcset?:string;alt?:string;caption?:string;width?:number;height?:number;eager?:boolean;class?:string;sizes?:string;origin?:string;sourceHref?:string;position?:string}
 const {id,eager=false,class:className='',sizes='(max-width:767px) calc(100vw - 44px), 560px',origin='original-photo',position}=Astro.props;
 const original=id?photo(id):{src:Astro.props.src!,srcset:Astro.props.srcset,width:Astro.props.width!,height:Astro.props.height!,alt:Astro.props.alt!,caption:Astro.props.caption};
-const replacement=processDisplay(original.src),item=replacement||original;
+const replacement=Astro.props.originalOnly?undefined:processDisplay(original.src),item=replacement||original;
 const frame=await photoFrame(item.src,item.width,item.height);
 const caption=Astro.url.pathname.startsWith('/about/company-news/')?editorialPhotoCaption(replacement?.caption??Astro.props.caption??item.caption):undefined;
 ---

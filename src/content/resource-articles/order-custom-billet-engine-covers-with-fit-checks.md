@@ -104,6 +104,6 @@ Yes, once you have a controlled replacement drawing. The old cover provides shap
 
 ## Sources
 
-- [LZZ CNC: Custom billet aluminum engine cover manufacturer and automotive prototype supplier](https://www.lzz-cnc.com/machined-parts/gallery/custom-billet-aluminum-engine-cover-manufacturer-and-automotive-prototype-supplier/)
+- [LZZ Precision · Billet aluminum engine covers](https://www.lzz-cnc.com/machined-parts/gallery/custom-billet-aluminum-engine-cover-manufacturer-and-automotive-prototype-supplier/)
 - [LZZ CNC: Critical features CNC drawing](https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/)
 - [LZZ CNC: CNC milling service](https://www.lzz-cnc.com/capabilities/cnc-milling-service/)

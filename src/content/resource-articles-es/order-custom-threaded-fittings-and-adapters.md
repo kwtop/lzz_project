@@ -92,6 +92,6 @@ Empieza por la aleación real, el estado de suministro y el lote. Si el pedido e
 
 ## Fuentes
 
-- [LZZ CNC: Racores, conectores y bridas a medida torneados por CNC para fabricantes de equipos originales](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-turned-fittings-connectors-and-flanges-manufacturer/)
+- [LZZ Precision · Racores, conectores y bridas torneados a medida](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-turned-fittings-connectors-and-flanges-manufacturer/)
 - [LZZ CNC: Cómo elegir los requisitos de roscas y sellado para racores mecanizados](https://www.lzz-cnc.com/resources/technical-guides/choosing-thread-and-seal-requirements-for-machined-fittings/)
 - [LZZ CNC: Mecanizado CNC de cobre y latón](https://www.lzz-cnc.com/capabilities/copper-brass-cnc-parts/)

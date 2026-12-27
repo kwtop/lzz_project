@@ -62,6 +62,8 @@ Si una lectura queda cerca de un límite, compara la incertidumbre de medición,
 
 Examina las superficies protegidas y el embalaje por si se han dañado durante la manipulación. Si hay que limpiar las piezas antes del uso, compara el estado de entrega con el procedimiento de embalaje y limpieza acordado y su criterio de aceptación. Cuando la exposición durante el almacenamiento afecte al estado que necesitas, registra en recepción la fecha de apertura del embalaje. Para juzgar una marca fuera de la zona protegida, aplica los requisitos de acabado y montaje del plano además de la inspección visual.
 
+Si el diámetro del agujero está cerca del límite, anota el [grado de PEEK y el acabado superficial](/resources/technical-guides/peek-machining-grades-tolerances-and-finish/) en la misma hoja de control que el diámetro medido.
+
 ## ¿Cómo influye el formato del material en el plazo de entrega?
 
 Al planificar el mecanizado de PEEK, separa la confirmación del material de la aprobación del plano. Un grado puede venderse en barra y placa y, aun así, solo algunos diámetros o espesores incluirán la documentación de lote que necesitas. La cotización debe indicar las dimensiones iniciales, la procedencia y la disponibilidad confirmada. Si el material pasa por un distribuidor, reserva tiempo para recibirlo y comprobar el certificado. Solo se puede programar el mecanizado una vez confirmada la pieza en bruto y recibida la revisión aprobada.

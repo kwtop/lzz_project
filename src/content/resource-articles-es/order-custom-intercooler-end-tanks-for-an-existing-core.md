@@ -94,6 +94,6 @@ Abarca la configuración fabricada y las verificaciones que contrataste para ell
 
 ## Fuentes
 
-- [LZZ CNC: Fabricante de componentes de alto rendimiento a medida para automoción y proveedor de prototipos de intercooler de aluminio](https://www.lzz-cnc.com/machined-parts/gallery/custom-automotive-performance-parts-manufacturer-and-aluminum-intercooler-prototype-supplier/)
+- [LZZ Precision · Prototipos de intercooler de aluminio](https://www.lzz-cnc.com/machined-parts/gallery/custom-automotive-performance-parts-manufacturer-and-aluminum-intercooler-prototype-supplier/)
 - [LZZ CNC: Plano CNC de elementos críticos](https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/)
 - [Garrett Motion: Optimización del sistema de turboalimentación](https://www.garrettmotion.com/racing-and-performance/choosing-a-turbocharger/turbo-system-optimization/)

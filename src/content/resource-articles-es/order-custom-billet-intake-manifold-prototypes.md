@@ -52,7 +52,7 @@ En pedidos repetidos, la muestra y cada unidad de ensayo necesitan identificador
 
 ## ¿Encajarán los inyectores con la rampa de combustible?
 
-La familia de un inyector no define las dimensiones de montaje. Para comprobar el ajuste en el colector, empieza por el número de pieza exacto. Los [datos de instalación del EV 14 de Bosch Motorsport](https://www.bosch-motorsport.com/content/downloads/Raceparts/Resources/pdf/Data%20sheet_67797771_Injection_Valve_EV_14.pdf#page=4) indican longitudes de instalación de 33.6, 48.65 y 60.65 mm para las versiones Compact, Standard y Long. Son opciones de la familia y debes verificar cuál corresponde antes de acotar la rampa. El plano necesita los datos de instalación del número concreto de inyector Bosch o de otra marca y los detalles de la copa y el elemento de retención de la rampa real.
+La familia de un inyector no define las dimensiones de montaje. Para comprobar el ajuste en el colector, empieza por el número de pieza exacto. Los [datos de instalación del EV 14 de Bosch Motorsport](https://www.bosch-motorsport.com/content/downloads/Raceparts/Resources/pdf/Data%20sheet_67797771_Injection_Valve_EV_14.pdf#page=4) indican longitudes de instalación de 33,6, 48,65 y 60,65 mm para las versiones Compact, Standard y Long. Son opciones de la familia y debes verificar cuál corresponde antes de acotar la rampa. El plano necesita los datos de instalación del número concreto de inyector Bosch o de otra marca y los detalles de la copa y el elemento de retención de la rampa real.
 
 Una buena compatibilidad entre colector y rampa significa que, con las juntas y retenedores elegidos ya instalados, la rampa asienta en sus soportes sin apoyarse sobre los inyectores. Dos diámetros de orificio no bastan. El taller necesita los ejes de la copa y el asiento del colector, la profundidad de asiento, el ángulo admisible, las entradas y la altura de la rampa en sus soportes o separadores reales. Cambiar un separador afecta tanto al acoplamiento de las juntas como a la longitud de rosca que toma el perno de montaje. La orientación del conector también debe dejar espacio para el cableado y su pestaña de bloqueo tras apretar la rampa.
 
@@ -94,7 +94,7 @@ No. Una prueba de estanqueidad de aire comprueba las fugas a través de los lím
 
 ## Fuentes
 
-- [LZZ CNC: Fabricante de colectores de admisión a medida mecanizados a partir de un bloque de aluminio y proveedor de prototipos de automoción](https://www.lzz-cnc.com/machined-parts/gallery/custom-billet-aluminum-intake-manifold-manufacturer-and-automotive-prototype-supplier/)
+- [LZZ Precision · Colectores de admisión mecanizados con alojamientos para inyectores y anclajes de rampa](https://www.lzz-cnc.com/machined-parts/gallery/custom-billet-aluminum-intake-manifold-manufacturer-and-automotive-prototype-supplier/)
 - [EPA de EE. UU.: Política de aplicación de la normativa sobre manipulación de vehículos y motores](https://www.epa.gov/sites/default/files/2020-12/documents/epatamperingpolicy-enforcementpolicyonvehicleandenginetampering.pdf#page=6)
 - [LZZ CNC: Cómo especificar un colector de admisión para mecanizarlo a partir de un bloque](https://www.lzz-cnc.com/resources/technical-guides/specifying-a-billet-intake-manifold-for-machining/)
 - [Bosch Motorsport: Ficha técnica de la válvula de inyección EV 14](https://www.bosch-motorsport.com/content/downloads/Raceparts/Resources/pdf/Data%20sheet_67797771_Injection_Valve_EV_14.pdf#page=4)

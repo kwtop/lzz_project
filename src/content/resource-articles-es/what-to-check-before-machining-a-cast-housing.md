@@ -16,7 +16,7 @@ En nuestro [ejemplo de carcasas de transmisión y cuerpos de bomba](https://www.
 
 ### ¿Se puede mecanizar la misma carcasa a partir de un bloque macizo?
 
-Para una bomba o una caja de cambios de nuevo diseño, compare las dos opciones con el mismo plano de pieza terminada. Puede partir de una fundición de forma próxima a la definitiva o de un bloque macizo. Siga cada conducto interior de un extremo al otro. Aunque la herramienta alcance fácilmente el perfil exterior, quizá no pueda abrir un conducto curvo que en fundición se obtiene con un macho. Una vez que ambos diseños cumplan los requisitos funcionales, compare los costes de suministro, utillaje y mecanizado para la cantidad que necesita.
+Para una bomba o una caja de cambios de nuevo diseño, compare las dos opciones con el mismo plano de pieza terminada. Puede partir de una fundición de forma próxima a la definitiva o de un bloque macizo. Siga cada conducto interior de un extremo al otro. Aunque la herramienta alcance fácilmente el perfil exterior, quizá no pueda abrir un conducto curvo que en fundición se obtiene con un macho. Una vez que ambos diseños cumplan los requisitos funcionales, compare los costos de suministro, utillaje y mecanizado para la cantidad que necesita.
 
 <div id="incoming-blank" style="scroll-margin-top:120px"></div>
 
@@ -34,7 +34,7 @@ Compruebe el identificador de la pieza fundida, la revisión del plano, la aleac
 | Un alojamiento o una pared queda fuera de la geometría aprobada | Retener la pieza hasta que se rechace o se apruebe un cambio | Elemento afectado, mediciones y decisión |
 | Una reparación o una indicación en el material requiere evaluación | Consultar los criterios de compra y al ingeniero designado | Ubicación, actuación permitida y controles que deben repetirse |
 
-Si usted suministra las piezas en bruto, acuerde quién las inspecciona, quién sustituye las inutilizables y quién asume el coste del trabajo ya realizado si aparece un defecto oculto. Cuando el taller compra las piezas, la fundición también necesita la revisión del plano del bruto que corresponde al plano de la pieza acabada. Una pieza de prueba permite a ambas partes comprobar los apoyos y la distribución del sobreespesor antes de iniciar las entregas periódicas.
+Si usted suministra las piezas en bruto, acuerde quién las inspecciona, quién sustituye las inutilizables y quién asume el costo del trabajo ya realizado si aparece un defecto oculto. Cuando el taller compra las piezas, la fundición también necesita la revisión del plano del bruto que corresponde al plano de la pieza acabada. Una pieza de prueba permite a ambas partes comprobar los apoyos y la distribución del sobreespesor antes de iniciar las entregas periódicas.
 
 <div id="core-shift-and-stock" style="scroll-margin-top:120px"></div>
 
@@ -46,12 +46,14 @@ Para secciones circulares con ejes paralelos, reste el diámetro en bruto del di
 
 | Agujero en bruto y alojamiento acabado | Sobreespesor radial con ejes coincidentes | Material disponible en el lado más desfavorable tras el desplazamiento |
 | --- | --- | --- |
-| Agujero de 49 mm, alojamiento de 52 mm | (52 − 49) ÷ 2 = 1.5 mm | Con un desplazamiento de 1.1 mm quedan 0.4 mm. Con uno de 1.7 mm faltan 0.2 mm. |
-| Agujero de 38 mm, alojamiento de 40 mm | (40 − 38) ÷ 2 = 1 mm | Con un desplazamiento de 0.8 mm quedan 0.2 mm. Con uno de 1.2 mm faltan 0.2 mm. |
+| Agujero de 49 mm, alojamiento de 52 mm | (52 − 49) ÷ 2 = 1,5 mm | Con un desplazamiento de 1,1 mm quedan 0,4 mm. Con uno de 1,7 mm faltan 0,2 mm. |
+| Agujero de 38 mm, alojamiento de 40 mm | (40 − 38) ÷ 2 = 1 mm | Con un desplazamiento de 0,8 mm quedan 0,2 mm. Con uno de 1,2 mm faltan 0,2 mm. |
 
-En el primer ejemplo, la herramienta solo dispone de 0.4 mm en ese lado. Que basten para eliminar toda la piel de fundición depende de la superficie local, de la profundidad mínima de pasada necesaria y de las variaciones que aún falte considerar. Donde el agujero sobrepasa en 0.2 mm la circunferencia acabada, ya hay un hueco donde el plano exige metal.
+En el primer ejemplo, la herramienta solo dispone de 0,4 mm en ese lado. Que basten para eliminar toda la piel de fundición depende de la superficie local, de la profundidad mínima de pasada necesaria y de las variaciones que aún falte considerar. Donde el agujero sobrepasa en 0,2 mm la circunferencia acabada, ya hay un hueco donde el plano exige metal.
 
 Para revisar el sobreespesor de mecanizado, asigne un identificador a cada sección medida. Represente en un mismo sistema de coordenadas los dos ejes, el perfil real de fundición, el contorno acabado, el material mínimo que hay que retirar y la pared que quedará junto al conducto o la cara exterior más próximos. Compruebe también varias secciones a lo largo del alojamiento. Si el macho está inclinado, puede sobrar material en la entrada y faltar en el extremo opuesto. Registre por separado la decisión sobre esta pieza y los posibles cambios de la fundición para lotes futuros.
+
+Si su fundición suministra las piezas en bruto, especifique los criterios de aceptación en recepción al [solicitar una cotización del mecanizado final](/resources/ordering/quote-customer-supplied-casting-machining/). Acuerde con el proveedor quién repondrá la pieza si quedan zonas sin mecanizar al alcanzar el diámetro especificado.
 
 ## ¿Cómo sujetar la carcasa sin deformarla?
 

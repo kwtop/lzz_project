@@ -50,6 +50,8 @@ A raised burr at a bolt hole is enough to hold two faces apart. If an electrical
 
 You don’t need every cosmetic feature on a prototype for a shape check. A temporary mounting hole is a different proposition for a heat or resistance test if it moves the clamp or changes the contact pressure. The sample drawing and lab instructions should show what differs from production, including how the working pad was supported, cleaned and finished. Otherwise the next team won’t know whether a changed reading comes from the part or the way they put it together.
 
+A copper heat spreader and a spring contact can share a footprint and need very different stock. Compare [copper grades and tempers](/resources/technical-guides/copper-alloy-machining-contacts-and-plating/) before approving a substitution.
+
 ## Which material records should come with a small batch?
 
 A copper material certificate should identify the alloy, temper, product specification and heat or lot for the stock used. If your order needs copper parts material certificates, it also needs a way to tie the cut parts to them after finish and packaging. For a C11000 order filled from two stock lots, the shop needs to maintain both links so receiving knows which certificate goes with which pieces. A certificate in the box without a matching lot ID leaves that question open.

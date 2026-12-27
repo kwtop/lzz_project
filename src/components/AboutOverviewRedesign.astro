@@ -1,5 +1,7 @@
 ---
+import '../styles/workshop-entrance.css';
 import Layout from '../layouts/Layout.astro';
+import {workshopPhoto} from '../data/workshopViews';
 import ImmersiveInnerHero from './ImmersiveInnerHero.astro';
 import AboutRedesignPhoto from './AboutRedesignPhoto.astro';
 import AboutRedesignClosing from './AboutRedesignClosing.astro';
@@ -19,7 +21,7 @@ Object.assign(legacyHashes,{documents:'/about/company-profile/#documents','compa
 ---
 <Layout title="About LZZ: CNC machining in Hangzhou" description="Meet LZZ Precision in Hangzhou. Explore the company, drawing-to-delivery process, supplier documents, workshop visits and contact details." cta={false}>
  <article class="ar-page ar-overview rd-wrap rd-page">
-  <ImmersiveInnerHero title="Custom machining in Hangzhou" lead="Send us your drawing for a prototype or a small production run. We machine the parts at our workshop in Hangzhou." secondaryHref="/about/company-profile/" secondaryLabel="Meet LZZ Precision"><p class="ar-legal">LZZ Precision · Hangzhou Lizhizao Precision Machinery Co., Ltd.</p></ImmersiveInnerHero>
+  <ImmersiveInnerHero image={{...workshopPhoto('workshop-wide'),mobilePosition:'56% 75%'}} title="Custom machining in Hangzhou" lead="Send us your drawing for a prototype or a small production run. We machine the parts at our workshop in Hangzhou." secondaryHref="/about/company-profile/" secondaryLabel="Meet LZZ Precision"><p class="ar-legal">LZZ Precision · Hangzhou Lizhizao Precision Machinery Co., Ltd.</p></ImmersiveInnerHero>
   <section class="ar-company-paths ar-company-review" id="al-supplier-review" data-core-section="Supplier information and order responsibilities"><nav aria-label="Choose company information" id="al-company-paths">{paths.map(item=><a href={item.href}><h2>{item.title}</h2></a>)}</nav></section>
   <section class="rd-section ar-visit-story" aria-labelledby="al-working-people" data-core-section="Workshop visit record"><AboutRedesignPhoto src={image.src} srcset={image.srcset} width={image.width} height={image.height} alt={image.caption} caption={image.caption}/><div><time datetime={article.eventDate}>{article.eventDateLabel}</time><h2 id="al-working-people"><a href={'/about/company-news/'+article.slug+'/'}>{article.title}</a></h2><nav class="ar-links" aria-label="Company records"><a href="/about/company-news/">All company news</a></nav></div></section>
   <AboutRedesignClosing core="Part inquiry" title="Have a part to discuss?"/>

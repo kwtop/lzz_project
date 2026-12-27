@@ -92,7 +92,7 @@ Debes recibir la revisión especificada, las medidas reales en el estado final e
 
 ## Fuentes
 
-- [LZZ CNC: Fabricante de racores, conectores y bridas a medida torneados por CNC para fabricantes de equipos originales](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-turned-fittings-connectors-and-flanges-manufacturer/)
+- [LZZ Precision · Racores, conectores y bridas torneados a medida](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-turned-fittings-connectors-and-flanges-manufacturer/)
 - [ASME: Folleto de normas B16 y descripción de su alcance](https://www.asme.org/wwwasmeorg/media/resourcefiles/events/b16/b16_brochure-180323.pdf#page=5)
 - [LZZ CNC: Referencias y posición de orificios en piezas circulares mecanizadas](https://www.lzz-cnc.com/resources/technical-guides/datums-and-hole-position-on-circular-machined-parts/)
 - [LZZ CNC: Servicio de torneado CNC](https://www.lzz-cnc.com/capabilities/cnc-turning-service/)

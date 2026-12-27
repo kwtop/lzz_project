@@ -124,7 +124,7 @@ Only for process control. Pre-plating readings help the shop hit the coating all
 
 - [Xometry: Inspection options](https://www.xometry.com/resources/industry-design-tips/inspection-options/)
 - [LZZ CNC: Copper and brass CNC machining](https://www.lzz-cnc.com/capabilities/copper-brass-cnc-parts/)
-- [LZZ CNC: Precision CNC turned brass components and copper parts](https://www.lzz-cnc.com/machined-parts/gallery/precision-cnc-turned-brass-components-manufacturer-and-copper-parts-supplier/)
+- [LZZ Precision · Turned brass and copper components](https://www.lzz-cnc.com/machined-parts/gallery/precision-cnc-turned-brass-components-manufacturer-and-copper-parts-supplier/)
 - [LZZ CNC: CNC machining cost factors](https://www.lzz-cnc.com/resources/ordering/cnc-machining-cost-factors/)
 - [LZZ CNC: CNC RFQ checklist](https://www.lzz-cnc.com/resources/ordering/rfq-checklist/)
 - [LZZ CNC: Machined prototype approval checklist](https://www.lzz-cnc.com/resources/ordering/machined-prototype-approval-checklist/)

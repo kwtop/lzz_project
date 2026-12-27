@@ -74,6 +74,8 @@ When one of your readings sits near a limit, compare measurement uncertainty, su
 
 Protected surfaces and packaging get a look for handling damage. If the parts need cleaning before use, compare the delivered state with the agreed packing and cleaning procedure and its acceptance criterion. Where shelf exposure affects the condition you need, the receiving notes should carry the date the pack was opened. A blemish outside the protected area is judged against the finish and assembly requirements on the drawing, not by eye alone.
 
+If the bore is close to its limit, the [PEEK grade and surface finish](/resources/technical-guides/peek-machining-grades-tolerances-and-finish/) belong on the same inspection record as the measured diameter.
+
 ## How does the stock form change the delivery schedule?
 
 For PEEK machining lead time, stock confirmation is a separate milestone from drawing confirmation. A grade may be sold in rod and plate, yet only some diameters or thicknesses come with the lot paperwork you need. The quote should state the starting size, source and confirmed availability. If the stock comes through a distributor, the schedule needs time to receive it and check the certificate. Machining can be booked only once a confirmed blank and the released revision are both in hand.

@@ -52,7 +52,7 @@ Pulir una rebaba gruesa no resuelve el problema si se redondea un hombro que det
 
 Un agujero recubierto se estrecha y un pasador recubierto aumenta de diámetro. El plano debe mostrar juntos el sistema de recubrimiento, el espesor de la capa del contacto de cobre, la cobertura y el ajuste final. La zona funcional del conductor puede necesitar una capa concreta o una zona desnuda, mientras que una cara visible quizá solo deba cumplir el aspecto especificado. Si ambas están en la misma pieza, una nota general de «recubrir toda la pieza» no permite conseguir los dos estados.
 
-**Ejemplo.** Con una capa uniforme de 10 µm de espesor en cada pared, un agujero pierde 20 µm (0.020 mm) de diámetro. Un pasador con el mismo recubrimiento gana 20 µm de diámetro. Si ambas piezas de acoplamiento reciben esa capa, la pareja pierde 40 µm de holgura diametral. Se trata de una geometría idealizada que no predice la uniformidad del depósito. El taller de acabado y el de mecanizado aún deben acordar cuánto material se deposita en el diámetro funcional y dónde comprobarlo.
+**Ejemplo.** Con una capa uniforme de 10 µm de espesor en cada pared, un agujero pierde 20 µm (0,020 mm) de diámetro. Un pasador con el mismo recubrimiento gana 20 µm de diámetro. Si ambas piezas de acoplamiento reciben esa capa, la pareja pierde 40 µm de holgura diametral. Se trata de una geometría idealizada que no predice la uniformidad del depósito. El taller de acabado y el de mecanizado aún deben acordar cuánto material se deposita en el diámetro funcional y dónde comprobarlo.
 
 Si la zona de contacto debe permanecer desnuda, marca la línea de enmascarado y la transición permitida fuera de la zona funcional para que el enmascarado del cobre antes del recubrimiento siga el plano y no la costumbre del taller. Una franja estrecha de recubrimiento sobre el borde del contacto puede mantener separada la pieza de acoplamiento aunque casi toda la cara esté limpia. Para un pasador o una rosca, indica toda la longitud o profundidad que debe quedar utilizable. Una máscara que no cubra todo el acoplamiento deja un problema de ajuste que el calibre de la pieza sin recubrir no mostraría.
 
@@ -67,6 +67,8 @@ Una lectura de espesor en el exterior no muestra cuánto recubrimiento llegó al
 | Superficie visible | Acabado aceptado y zonas donde se admiten marcas de suspensión, manipulación o embalaje |
 
 El taller usa la medida sin recubrir para planificar el corte y la medida de entrega para aceptar el ajuste. Nuestra [guía de ajustes con recubrimiento](https://www.lzz-cnc.com/resources/technical-guides/material-and-finish-checklist/) explica por qué el plano necesita tanto el tratamiento como la dimensión final. Acuerda el número de muestras y los puntos de medición final. Comprobar el espesor en una zona testigo no sustituye la verificación con calibre del elemento de acoplamiento. Si también necesitas un control eléctrico, especifica si vas a ensayar el material o el contacto instalado.
+
+Al [pedir contactos mecanizados en cobre C10200](/resources/ordering/order-machined-copper-contact-thermal-parts/), indica en el plano las caras de contacto y el estado metalúrgico. Identifica las cotas finales para que el taller tenga en cuenta el espesor del recubrimiento al mecanizar.
 
 ## Cómo verificar la aleación y el estado metalúrgico antes de cortar
 

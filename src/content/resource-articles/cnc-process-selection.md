@@ -2,7 +2,7 @@
 sourceId: "G01-A2"
 category: "technical-guides"
 slug: "cnc-process-selection"
-title: "CNC milling vs turning for custom parts: which features decide?"
+title: "CNC milling vs turning for custom parts: how geometry guides the choice"
 seoTitle: "CNC Milling vs Turning for Fits, Finishes and Drawings"
 description: "Choose CNC milling or turning from the working geometry. Define critical tolerances, material, finishes and the records needed for the finished part."
 replacesGuide: true
@@ -12,7 +12,9 @@ sources: ["https://www.lzz-cnc.com/capabilities/cnc-turning-service/", "https://
 
 ## Start with the surfaces that locate the part
 
-Turn a part when its critical surfaces share an axis. A shaft with two bearing seats is a good example. Mill it when the features that decide fit are flats, slots and pockets reached from one or more directions. Many parts need CNC milling and turning in sequence. Take a round blank with three side slots. You can turn the blank first and mill the slots afterward. The drawing has to relate the slots to the locating bore and the seating face. Put tight limits only where they change fit, choose material by load, temperature and moisture, and mark where each finish stops. The inspection report should identify the drawing revision and show how the finished features measured in the condition specified for delivery.
+Turning is usually the first choice for coaxial diameters, such as the two bearing seats on a shaft. Milling suits flats, slots and pockets that control the fit. Many parts need CNC milling and turning in sequence. Take a round blank with three side slots. You can turn the blank first and mill the slots afterward. The drawing has to relate the slots to the locating bore and the seating face. Put tight limits only where they change fit, choose material by load, temperature and moisture, and mark where each finish stops. The inspection report should identify the drawing revision and show how the finished features measured in the condition specified for delivery.
+
+On the three-slot blank, the bore sets the working axis and the seating face sets the axial stop. If you need one slot to face a particular direction, your drawing needs a separate angular reference. A cosmetic outside face gives the clamp something to hold without becoming the origin for a locating bore. If your datum has to be recovered after the part is turned over, put it on a surface that still exists in that state.
 
 ## Which features make this a milled or turned part?
 
@@ -33,9 +35,9 @@ Indexed machining turns the part or the tool to a fixed angle before a cut. Simu
 
 <div id="tool-access-and-support" style="scroll-margin-top:120px"></div>
 
-### How would two suppliers cut the same cross-hole?
+### Can you drill the cross-hole without a second setup?
 
-[LZZ’s turned shaft example](https://www.lzz-cnc.com/machined-parts/machining-examples/turning-then-milling-cylindrical-parts/) shows a separate milling setup. [Protolabs’ CNC turning service](https://www.protolabs.com/services/cnc-machining/cnc-turning/) uses live tooling for features including radial holes and flats. For a shaft with a cross-hole aligned to a flat, live tooling may save a transfer if both features are accessible. With a second setup, the flat can orient the shaft in the fixture. Either way, a pin needs a clear path through the hole. Specify its position relative to the shoulder and angle relative to the flat, and include deburring where the drill breaks through into the bore.
+[LZZ’s turned shaft example](https://www.lzz-cnc.com/machined-parts/machining-examples/turning-then-milling-cylindrical-parts/) shows a separate milling setup. [Protolabs’ CNC turning service](https://www.protolabs.com/services/cnc-machining/cnc-turning/) uses live tooling for features including radial holes and flats. For a shaft with a cross-hole aligned to a flat, live tooling may save a transfer if both features are accessible. If the flat has already been machined, it can locate the shaft in a second setup. Either way, a pin needs a clear path through the hole. Specify its position relative to the shoulder and angle relative to the flat, and include deburring where the drill breaks through into the bore.
 
 ### When does the tool need to tilt?
 
@@ -43,27 +45,25 @@ In [3+2 machining](https://help.autodesk.com/cloudhelp/ENU/Fusion-CAM/files/MFG-
 
 For a [deep pocket](https://www.sandvik.coromant.com/en-gb/knowledge/milling/milling-holes-cavities-pockets/closed-pockets-or-angles), opening width and corner radius limit usable cutter diameter. A round end mill leaves a radius even on a five-axis machine. If a square mating corner fouls it, a local relief may help, subject to design approval. A [second milling setup](https://www.lzz-cnc.com/machined-parts/machining-examples/two-stage-cnc-milling/) may cost less on a short run than a dedicated fixture.
 
-On the three-slot blank, the bore sets the working axis and the seating face sets the axial stop. If you need one slot to face a particular direction, your drawing needs a separate angular reference. A cosmetic outside face gives the clamp something to hold without becoming the origin for a locating bore. If your datum has to be recovered after the part is turned over, put it on a surface that still exists in that state.
-
 ## Where is a tighter tolerance worth paying for?
 
 Tighten the dimension that changes function when it moves, and leave the rest on the general tolerance. A locating bore ties the part to its installed axis. A shoulder positions another part along that axis. The width of a clearance pocket may only count where a cable passes. Spend your measuring budget on results that decide whether the part assembles or works.
 
-On a milled housing, a lid binds when the locating recess is too small for the lid's boss or when the seating face distorts. A large outside diameter on the housing will usually take more variation than the shallow register the lid seats in. Each feature's machining and inspection should follow its own functional limit, and our [drawing requirements guide](https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/) ties those limits to the features that locate and support the part.
+On a milled housing, a lid binds when the locating recess is too small for the lid's boss or when the seating face distorts. Check the recess diameter and the flatness of the seating face separately against the drawing. A large outside diameter on the housing will usually take more variation than the shallow register the lid seats in. Each feature's machining and inspection should follow its own functional limit, and our [drawing requirements guide](https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/) ties those limits to the features that locate and support the part.
 
 **Example:** A finished bore is allowed from 20.020 to 20.040 mm and a mating pin from 19.985 to 20.005 mm. The minimum diametral clearance from size alone is 20.020 minus 20.005, or 0.015 mm. The maximum is 20.040 minus 19.985, or 0.055 mm. Those two numbers are what the accepted sizes permit. Position, straightness, form, temperature and finish still decide whether a long pin entering several supports slides freely.
 
 That arithmetic gets you a better quote than a blanket request for tight tolerance CNC machining. If you need 0.015 mm of clearance over a working length, the inspector must know where along the bore to measure and whether the size applies after treatment. And a diameter measured at the easy end of the bore says nothing about the section where the pin works.
 
-The cost of tighter CNC machining tolerances comes from tool changes, slower methods, more handling and longer measurement. On a part that needs CNC milling and turning, a slot-to-bore relationship crosses two setups, so it costs more to hold than a size cut in either one alone. A flexible wall needs support during cutting and an agreed free or supported measurement afterward. Our reference is ±0.01 mm on selected features and ±0.005 mm on reviewed critical dimensions, as our [factory page](https://www.lzz-cnc.com/factory/) shows. An extra decimal place alone does not say what you want to improve, so send the intended fit and we quote the work that holds it.
+The cost of tighter CNC machining tolerances comes from tool changes, slower methods, more handling and longer measurement. If the shop turns the bore and mills the slot in a second setup, it usually costs more to control their relative position than it would in a single setup. A flexible wall needs support during cutting and an agreed free or supported measurement afterward. Our reference is ±0.01 mm on selected features and ±0.005 mm on reviewed critical dimensions, as our [factory page](https://www.lzz-cnc.com/factory/) shows. An extra decimal place alone does not say what you want to improve, so send the intended fit and we quote the work that holds it.
 
-## When do metal and plastic make different parts?
+## When should you choose metal over plastic?
 
-Start with metal for a part that locates a precision assembly under sustained load, where stiffness, temperature and dimensional stability come first. Choose an engineering plastic for a sliding, insulating or corrosion-exposed part once the grade and operating conditions fit. For CNC machining material selection, use the actual loads, chemicals, temperatures and assembly limits to narrow the choice to a grade and condition you can specify on the drawing.
+Start with metal for a part that locates a precision assembly under sustained load, where stiffness, temperature and dimensional stability come first. Choose an engineering plastic for a sliding, insulating or corrosion-exposed part once the grade and operating conditions fit. The drawing should name a grade and condition that can handle the actual loads, chemicals, temperatures and assembly limits.
 
-For an equipment enclosure, weight may favor aluminum. Frequent washdowns may favor stainless steel. Aluminum alloys and tempers vary in strength, treatment response and availability, and the suitability of stainless steel depends on the alloy, surface finish and cleaning chemicals. Our [CNC turning capability page](https://www.lzz-cnc.com/capabilities/cnc-turning-service/) lists 6061 and 7075 aluminum with the temper specified, and 303, 304 or 316L stainless. We machine both groups and review stock, finishing and interfaces through our [materials and finishes guide](https://www.lzz-cnc.com/resources/technical-guides/material-and-finish-checklist/).
+For an equipment enclosure, weight may favor aluminum. Frequent washdowns or a particularly corrosive environment may favor stainless steel. Aluminum alloys and tempers vary in strength, treatment response and availability, and the suitability of stainless steel depends on the alloy, surface finish and cleaning chemicals. Our [CNC turning capability page](https://www.lzz-cnc.com/capabilities/cnc-turning-service/) lists 6061 and 7075 aluminum with the temper specified, and 303, 304 or 316L stainless. We machine both groups and review stock, finishing and interfaces through our [materials and finishes guide](https://www.lzz-cnc.com/resources/technical-guides/material-and-finish-checklist/).
 
-A machined polymer is the right answer when a part needs electrical isolation or a low-friction sliding surface. Acetal, nylon and PTFE differ in stiffness, moisture response and load behavior. Temperature moves a fit in every grade, and moisture moves it further in a grade that absorbs water. Our [plastic measurement guide](https://www.lzz-cnc.com/resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/) gives an example with an assumed expansion coefficient of 100 × 10⁻⁶ /°C: a 100 mm dimension grows about 0.10 mm over a 10°C rise, and a 400 mm one about 0.40 mm. Put the stock form, grade and any conditioning on the order, since a part measured warm off the machine may fail at a cooler receiving dock.
+A machined polymer can provide electrical insulation or a low-friction sliding surface. Acetal, nylon and PTFE differ in stiffness, moisture response and load behavior. Temperature changes the clearance between mating parts. In a polymer that absorbs water, moisture can change it further. Our [plastic measurement guide](https://www.lzz-cnc.com/resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/) gives an example with an assumed expansion coefficient of 100 × 10⁻⁶ /°C: a 100 mm dimension grows about 0.10 mm over a 10°C rise, and a 400 mm one about 0.40 mm. Put the stock form, grade and any conditioning on the order, since a part measured warm off the machine may fail at a cooler receiving dock.
 
 Long, thin sections need care in any material: removing one side of a large stock shape changes how the remaining section sits, and a clamp that squeezes a polymer sleeve changes the apparent bore while the part is held. The machinist will point out which geometry is vulnerable. You, as drawing owner, decide whether the requirement applies to a free part, a supported part or an installed one, and that choice moves both your price and the acceptance check.
 
@@ -73,13 +73,13 @@ Before you accept a material substitution, check what else changes: temper, fill
 
 One panel can need three different finishes. A textured outside panel needs consistent color and appearance. A fitted bore needs its size checked after treatment or a defined mask. A grounding face needs bare metal and protection in the pack. A blanket finish callout would leave the shop with conflicting requirements.
 
-Aluminum anodizing shows why the boundary has to be drawn. The coating builds on any bore or thread where you need another part to fit. Our [anodizing and masking guide](https://www.lzz-cnc.com/resources/technical-guides/which-aluminum-features-need-masking-before-anodizing/) shows how to mark where the finish ends on a bore, contact pad, thread or seating face. It also gives an illustration: a process assumed to add 8 micrometers outward on each side of a coated bore closes the opening by about 16 micrometers. In the pin example above, that is more than the 0.015 mm minimum clearance: a bore cut to 20.020 mm before treatment ends near 20.004 mm and no longer accepts a 20.005 mm pin.
+Aluminum anodizing shows why the boundary has to be drawn. The coating builds on any bore or thread where you need another part to fit. Our [anodizing and masking guide](https://www.lzz-cnc.com/resources/technical-guides/which-aluminum-features-need-masking-before-anodizing/) shows how to mark where the finish ends on a bore, contact pad, thread or seating face. It also gives an illustration: a process assumed to add 8 micrometers outward on each side of a coated bore closes the opening by about 16 micrometers. In the pin example above, that is more than the 0.015 mm minimum clearance: a bore cut to 20.020 mm before treatment ends near 20.004 mm and no longer accepts a 20.005 mm pin. The finished bore is 0.016 mm below its lower limit, with 0.001 mm of diametral interference against the largest pin.
 
-So your CNC machined part masking requirements go on the order with the anodizing type and film requirements. A finished fit is then either measured against its limit after treatment or kept on a masked surface with its own acceptance method. For stainless steel, the grade and environment help determine whether passivation or electropolishing is appropriate. A brushed finish controls appearance and grain direction. A surface roughness requirement describes measured texture on a defined surface. Brush direction on the outside does nothing for a gasket that has to seal on a clean land.
+Mark the areas to mask on the drawing. Give the anodizer the coating type, required film thickness and any other masking requirements for the machined part. A finished fit is then either measured against its limit after treatment or kept on a masked surface with its own acceptance method. For stainless steel, the grade and environment help determine whether passivation or electropolishing is appropriate. A brushed finish controls appearance and grain direction. A surface roughness requirement describes measured texture on a defined surface. Brush direction on the outside does nothing for a gasket that has to seal on a clean land.
 
 Your finish drawing marks the cosmetic zones and leaves room for unavoidable contact points on a hidden surface. If the finisher must hang or touch your part during treatment, agree those points before production. On a panel with a continuous edge seal, a contact mark moved a few millimeters onto the seal track is enough to fail the assembly.
 
-We price finishing with the machining when both are on one order. If you send finishing to a separate stage, our quote still names the process route, the company doing it and who checks dimensions afterward. With that on the quote, your incoming measurement holds up even when two shops issue different documents.
+We price finishing with machining when both are on the order. If another company applies the finish, agree who will do the work and who will check the final dimensions. Both reports should identify the operation and the condition of the part at inspection.
 
 ## Which file tells the machinist what to make?
 
@@ -105,11 +105,11 @@ When your part is ready for review, send the model, controlled requirements, int
 
 ### Does a round bore mean the whole part should be turned?
 
-No. Turn the part when its important features share one axis, as on a shaft or sleeve. A part with a round locating bore and side slots starts on the lathe and goes to the mill for slots the turning setup cannot reach. A block with flat mounts, a pocket and a round bore is milled, with the bore finished to hold its size and position. Flats or a cross hole on a turned part need a stated angular reference.
+No. Turn the part when its important features share one axis, as on a shaft or sleeve. A part with a round locating bore and side slots can start on the lathe and move to the mill for slots the turning setup cannot reach. A block with flat mounts, a pocket and a round bore is milled, with the bore finished to hold its size and position. Specify an angular reference if a flat or cross-hole must line up with another feature.
 
-### Should I put a tight tolerance on every CNC machined dimension?
+### Which dimensions can stay on the general drawing tolerance?
 
-No. Put close limits only on dimensions that control a fit, a moving contact, sealing or alignment, and leave clearance faces on the general drawing tolerance. Each tight limit adds operations and measurement time to the price. For the features you do tighten, state the datum, the allowed size or location and the condition at final inspection, so the supplier knows where the extra work and measurement go.
+A clearance face can usually stay on the general tolerance if the full range still leaves room for assembly. Reserve tighter limits for fits, moving contacts, seals and alignment. A tighter limit can add operations and measurement time to the price. For the features you do tighten, state the datum, the allowed size or location and the condition at final inspection, so the supplier knows where the extra work and measurement go.
 
 ### Is a machined plastic part interchangeable with an aluminum one?
 

@@ -1,0 +1,33 @@
+---
+import media from '../data/additionalMedia.generated.json';
+type Clip=keyof typeof media.videos|'on-the-floor';
+interface Props {clip:Clip}
+const {clip}=Astro.props;
+const overview=clip==='on-the-floor';
+const item=media.videos[overview?'display-housing':clip];
+const labels: Record<Clip,string>={
+ 'on-the-floor':'Workshop tour · 33 s · No audio',
+ 'display-housing':'Panel and milling setup · 18 s · No audio',
+ 'metal-cleaned-parts':'Aluminum parts after cleaning',
+ 'peek-parts':'Machined PEEK components',
+ 'plastic-pe-guides':'Straight and curved PE guides',
+ 'plastic-pom-gears':'POM gear teeth and hub',
+ 'plastic-ptfe-parts':'PTFE parts on the bench',
+ 'plastic-acrylic-parts':'Acrylic part and machining detail',
+};
+const url='/media/workshop-20261227/'+clip+'.mp4';
+const title=labels[clip];
+---
+<figure class="shop-film" data-image-origin="original-video" data-clip={clip}>
+ <video aria-label={title} controls playsinline preload="none" muted poster={item.poster} width={overview?540:item.width} height={overview?960:item.height} src={url}>
+  {(overview||clip==='display-housing')&&<track kind="captions" label="English" srclang="en" src={url.replace('.mp4','.en.vtt')} default/>}
+ </video>
+ <figcaption><span>{title}</span><a href={url} target="_blank" rel="noopener">Open video</a></figcaption>
+</figure>
+<style>
+ .shop-film {margin:0;min-width:0;align-self:start}
+ .shop-film video {border-radius:12px;background:#1a1f1d;display:block;max-width:100%;height:auto;width:100%;max-height:460px;object-fit:contain}
+ .shop-film figcaption{display:flex;justify-content:space-between;gap:12px;align-items:baseline;margin:9px 1px 0;color:inherit;font-size:14px;line-height:1.4}
+ .shop-film figcaption a{font-weight:500;text-decoration:underline;text-underline-offset:3px;flex-shrink:0;color:inherit}
+ @media(max-width:767px){.shop-film video{max-height:400px}}
+</style>

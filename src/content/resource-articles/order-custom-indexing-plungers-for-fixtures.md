@@ -106,6 +106,6 @@ The agreed parts list is the answer: pin, body, spring, handle, retainers and an
 
 ## Sources
 
-- [LZZ CNC: Precision stainless steel indexing plunger manufacturer and spring loaded locking pin supplier](https://www.lzz-cnc.com/machined-parts/gallery/precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier/)
+- [LZZ Precision · Spring-loaded indexing plungers and locking pins](https://www.lzz-cnc.com/machined-parts/gallery/precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier/)
 - [LZZ CNC: Material and finish checklist](https://www.lzz-cnc.com/resources/technical-guides/material-and-finish-checklist/)
 - [LZZ CNC: What matters when ordering a custom indexing plunger](https://www.lzz-cnc.com/resources/technical-guides/what-matters-when-ordering-a-custom-indexing-plunger/)

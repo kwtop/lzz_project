@@ -26,7 +26,7 @@ const inputs=inquiryInputs[page.slug];
  </section>
  <section class="turning-section turning-workshop" id="machining-studies" data-core-section="operations">
   <header class="turning-heading"><h2>Turning and secondary milling</h2><p>We locate secondary cuts from the turned surfaces to keep flats and cross-holes aligned to the axis.</p></header>
-  <div class="turning-operations">{page.plan.steps.slice(0,2).map(step=><article><CapabilityEvidence id={step.photo!} caption={step.caption}/><h3>{step.title}</h3><p>{step.text}</p></article>)}</div>
+  <div class="turning-operations">{page.plan.steps.slice(0,2).map(step=><article><CapabilityEvidence originalOnly id={step.photo!} caption={step.caption}/><h3>{step.title}</h3><p>{step.text}</p></article>)}</div>
   {page.study&&<a class="rd-link" href={page.study.href}>{page.study.title}</a>}
  </section>
  <div class="turning-section turning-materials" data-core-section="parts-and-materials"><CapabilityMaterialTable page={page} intro={guide.materialsIntro}>
@@ -35,7 +35,7 @@ const inputs=inquiryInputs[page.slug];
  <section class="turning-section turning-quality" id="engineering-fit" data-core-section="inspection">
   <header class="turning-heading"><h2>Check the axis, fits and threads</h2><p>{page.overview.inspection}</p></header>
   <table class="rd-table rd-stacked turning-checks" id="capability-scope"><thead><tr><th scope="col">Feature</th><th scope="col">Specify on the drawing</th><th scope="col">Confirm before production</th></tr></thead><tbody>{page.acceptanceChecks.map(row=><tr><th scope="row">{row.feature}</th><td data-label="Drawing">{row.drawing}</td><td data-label="Before production">{row.inspection}</td></tr>)}</tbody></table>
-  <div class="turning-quality-context"><CapabilityEvidence id="cmm-room" caption="LZZ CMM. Check measurement range and current calibration for your features." sizes="220px"/><div><CapabilityApplications slug={page.slug}/></div></div>
+  <div class="turning-quality-context"><CapabilityEvidence originalOnly id="cmm-room" caption="LZZ CMM. Check measurement range and current calibration for your features." sizes="220px"/><div><CapabilityApplications slug={page.slug}/></div></div>
  </section>
  <QuotePanel id="enquiry" title={page.plan.rfqTitle} href={quoteHref} core="quotation">
   <ul>{inputs.map(input=><li>{input}</li>)}</ul>

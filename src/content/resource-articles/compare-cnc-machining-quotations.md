@@ -20,21 +20,21 @@ One shop quotes an anodized housing with a report on the finished bore. Another 
 
 When you ask for a CNC machining quote from drawings, pick the shop that can explain how it will hold the part and how it will check the features you care about. A spindle count says nothing about a narrow sealing pocket or a bore that has to line up with a face on the other side. A good first reply names those features. If you send a 3D model as well, keep the dimensioned drawing in the package: a quote based on a STEP file alone may cover the geometry, but the tolerance and finish notes usually live on the drawing.
 
-We machine OEM components in Hangzhou. We mill, turn and machine parts on multiple axes, including castings you supply, and inspect the finished dimensions. Our 1500 m² plant runs 8 five-axis machines and 10 CNC lathes among more than 40 units of equipment, according to our [factory page](/factory/). A pocketed instrument block normally stays on the mill. A threaded body with a cross hole goes from the lathe to the mill. The routes, typical parts and our 1-piece minimum order are on our [CNC capabilities page](/capabilities/).
+We machine OEM components in Hangzhou. We mill, turn and machine parts on multiple axes, including castings you supply, and inspect the finished dimensions. Our 1500 m² plant runs 8 five-axis machines and 10 CNC lathes among more than 40 units of equipment, according to our [factory page](/factory/). A pocketed instrument block normally stays on the mill. A threaded body may go from the lathe to the mill for a cross-hole if the turning setup cannot reach it. The routes, typical parts and our 1-piece minimum order are on our [CNC capabilities page](/capabilities/).
 
-When you search for CNC machining suppliers in China, narrow the list by finding out who will take responsibility for the finished part. Whichever shop you pick should put the same legal name on the quotation and the invoice and tell you which site makes the parts, who does secondary work and who answers questions after the shipment leaves. Ours, listed under [supplier qualification](/factory/), is Hangzhou Lizhizao Precision Machinery Co., Ltd. If anodizing happens at another workshop, the order still needs one company that owns the final bore size, the appearance and the paperwork at receiving.
+When you search for CNC machining suppliers in China, narrow the list by finding out who will take responsibility for the finished part. Whichever shop you pick should put the same legal name on the quotation and the invoice and tell you which site makes the parts, who does secondary work and who answers questions after the shipment leaves. Our legal name, listed under [supplier qualification](/factory/), is Hangzhou Lizhizao Precision Machinery Co., Ltd. If anodizing happens at another workshop, the order still needs one company that owns the final bore size, the appearance and the paperwork at receiving.
 
 A comparable part proves more than a claim about general precision. Our [29-inch display housing machining study](/machined-parts/machining-examples/29-inch-display-housing-cnc-machining/) shows a broad panel supported from above for machining. The 29 inches is the display size. For a similar panel, the shop still needs the blank size, finished geometry, supported regions and any faces the clamps must avoid. Compare the proposed clamp positions with the areas that must remain accessible to the cutter.
 
 A shop that suits two prototype housings may need a different fixture and inspection plan to repeat 80. List the [first batch and the forecast](/resources/ordering/prototype-vs-small-batch-cnc/) separately, and the workshop can say what changes when the forecast turns into a scheduled release. You then know, before you approve tooling, whether the later order stays with the same shop or needs a second source.
 
-Start by comparing the CNC machining services each shop includes in its price. If the part needs both turning and milling, check that both offers assume the same operations and the same datums. Our guide on how to [choose CNC milling or turning](/resources/technical-guides/cnc-process-selection/) shows where that split falls.
+Start by comparing the CNC machining services each shop includes in its price. If one shop proposes a turn-mill center and another plans separate operations, compare the finished dimensions, drawing datums and inspection requirements. The routes can differ even when both shops deliver the same part. Our guide on how to [choose CNC milling or turning](/resources/technical-guides/cnc-process-selection/) shows where that split falls.
 
 ## What makes the part an OEM supply item?
 
 For an OEM bracket, the dimensions that matter at assembly might be the mounting face, the position of two locating holes and the clearance around a screw head. Overall length tells you little about any of them. When you buy CNC machined parts for OEM equipment, include those interfaces in both the machining scope and the inspection plan. Otherwise the first sign of a problem may be a stalled assembly line.
 
-Contract CNC machining covers the made-to-drawing pieces, the secondary operations you approve and the inspection documents you agree. An assembly order also names bought-in items, their supplier and the tests. For a threaded housing, a component order ends with a clean machined body and an accepted thread. Leak testing the assembled product is a different job. It needs the fittings, seals, test medium, procedure and an owner, and the bill of materials is where the supplier prices those two jobs apart.
+Contract CNC machining covers the made-to-drawing pieces, the secondary operations you approve and the inspection documents you agree. An assembly order also names bought-in items, their supplier and the tests. For a threaded housing, a component order ends with a clean machined body and an accepted thread. Leak testing the assembled product is a different job. The shop needs the fittings, seals, test medium and procedure. Name the person responsible for the test and send the bill of materials so the supplier can quote the machined body and the assembly test separately.
 
 Consider an [indexing plunger](/resources/technical-guides/what-matters-when-ordering-a-custom-indexing-plunger/). If the thread, stroke and spring loads fit your fixture, [Elesa’s GN 617.1](https://www.elesa.com/siteassets/PDF/PDF_US/GN%20617.1.pdf) is a useful catalogue option. Version A comes without a locknut, AK with one. If the pin needs a different reach from the installed shoulder, send LZZ the mating dimensions for a [custom pin and threaded body](/machined-parts/gallery/precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier/). Compare prices only after both offers cover the same spring, retaining hardware, assembly and functional checks.
 
@@ -42,7 +42,7 @@ The engineering owner keeps control of anything that changes performance. A supp
 
 A repeat part has to fit the equipment the same way the first one did. We check the first article against the drawing before the run and, where agreed, against a real mating part. Every later release points to that accepted revision and states any change to material, finish or measurement method.
 
-A dedicated fixture can carry a large share of the first-order price and most of the shop's ability to repeat the job. Put it on the order as its own line, apart from ordinary setup, with who owns it, which quantities it serves and how storage or replacement works. Without that line, a second preparation charge on the repeat order is hard to challenge. Specify maintenance terms and whether you can transfer the fixture to another shop.
+A dedicated fixture can account for much of the first order’s cost. It also helps the shop reproduce the setup on later runs. Give the fixture its own line on the order, separate from routine setup. Who owns it, how many parts should it last and who pays for storage, maintenance or replacement? If you later move the job, can you take the fixture with you? A separate price also makes it easier to spot a tooling charge that has crept into a repeat order.
 
 ## What changes the total price of a CNC order?
 
@@ -64,11 +64,11 @@ Mark each item as included, separately priced, excluded or unconfirmed. An uncon
 
 If an offer leaves a line out, either get it priced or name the supplier on your side who will do that work. An assumed finishing allowance does not say who pays for a bore rejected after treatment. When the drawing changes, get an itemized quote against the new revision, with the first date the revised part can ship.
 
-Quantity alone can reverse the ranking. In a separate example, A charges $120 setup plus $32 per part, B charges $43 each including setup. At ten parts A costs $440 and B $430. At eleven, A costs $472 and B $473. Those rates are hypothetical and fixed for this calculation. Get fresh prices at each quantity you might buy.
+Quantity alone can reverse the ranking. Suppose A charges $120 for setup plus $32 per part. B charges $43 each including setup. At ten parts A costs $440 and B $430. At eleven, A costs $472 and B $473. Those rates are hypothetical and fixed for this calculation. Get fresh prices at each quantity you might buy.
 
-## How to qualify the workshop before you order
+## How to audit a CNC shop using one part
 
-If you run a CNC machining supplier quality audit, follow one part from the stock the shop receives to the measurements that release the shipment. Most factory tours include a coordinate measuring machine. Find out instead who checks your hole pattern, how the part is set up for it and whether the instrument is calibrated for that range.
+For a supplier quality audit, follow one CNC part from incoming stock to the inspection that clears it for shipment. A coordinate measuring machine on the tour tells you little about your bolt pattern. Who will measure it, how will they locate the part and is the instrument calibrated for the range you need?
 
 We are ISO 9001 certified, as our [LZZ factory and quality](/factory/) page shows. Before you approve any ISO 9001 CNC machining supplier, us included, request the current certificate and check the issuing body, certificate number, validity dates, certified activities and covered site. The standard, summarized in the [ISO 9001 overview](https://www.iso.org/standard/62085.html), covers the quality management system, not how your part will be measured, accepted and identified in the report. That still has to be agreed with the shop.
 
@@ -80,7 +80,7 @@ The first approved piece is your check on the part and the shop's release point.
 
 ## Which date belongs on your purchase order?
 
-Put the date the part must reach your facility on the purchase order, not the date it leaves ours. For production and finishing, our CNC machining lead time reference is 7–14 business days after drawing and order confirmation, as listed under [LZZ factory and production timing](/factory/). Your accepted quotation sets the actual schedule. Reconstructing an obsolete part, or a first article your design team wants to inspect, adds decision time before that clock starts. Transit comes on top. A workable schedule names the production release, the estimated dispatch and the arrival at the named place.
+Put the date the part must reach your facility on the purchase order, not the date it leaves ours. For production and finishing, our CNC machining lead time reference is 7–14 business days after drawing and order confirmation, as listed under [LZZ factory and production timing](/factory/). Your accepted quotation sets the actual schedule. Reconstructing an obsolete part can take extra time before the drawing is ready. If your team must approve a first article, agree when the shop will send it and which operations will wait for approval. Allow separately for the review and transit. A workable schedule names the production release, the estimated dispatch and the arrival at the named place.
 
 A dispatch date includes packing the finished parts and preparing transport paperwork. An arrival date adds carriage, border processing where it applies and the final delivery appointment. Planning around a shutdown? Give the shop and your forwarder the real receiving date and place. Then everyone sees whether there is room for a sample or a split shipment.
 
@@ -92,25 +92,25 @@ Your first-article approval, a material order and the forwarder's collection may
 
 ## What happens when a part fails inspection?
 
-Hold and tag the affected stock first, so the assembly team does not mix it with accepted parts. A CNC part nonconformance report names the drawing revision, batch or serial, quantity, feature, specified limit and measured result. With a photograph and a note on the gauge and setup, the supplier can reproduce the finding. "Doesn't fit" on its own costs days: nobody knows which part or interface to measure.
+Hold and tag the affected stock first, so the assembly team does not mix it with accepted parts. A CNC part nonconformance report identifies the part number, drawing revision, batch or serial, quantity, feature, specified limit and measured result. With a photograph and a note on the gauge and setup, the supplier can reproduce the finding. "Doesn't fit" on its own costs days: nobody knows which part or interface to measure.
 
 Measuring conditions deserve an early look. A supplier might measure a panel on three agreed supports while your receiving inspector lays it flat on a bench, and on a flexible panel the support alone can change the reading. Agree the revision and method first. Only then can anyone say whether the part or the measurement is wrong.
 
-What happens next follows the inspection result and the purchase terms. Approved rework needs a written instruction, protection of the neighboring features and a repeat check afterward, and those three points go into your CNC machining rework terms before the first lot ships. Replacement suits a part whose sealing face would change during correction. A use-as-is decision on a feature outside the drawing needs the design owner's signature and an identified lot. The order also sets who arranges replacement, return freight and credit, and we agree those points through our [drawing-to-delivery process](/about/how-we-work/).
+Settle the rework terms before the first lot ships. For machined parts, the written rework instructions should explain how to protect adjacent features and what to measure again after rework. Replacement suits a part whose sealing face would change during correction. A use-as-is decision on a feature outside the drawing needs the design owner's signature and an identified lot. The order also sets who arranges replacement, return freight and credit, and we agree those points through our [drawing-to-delivery process](/about/how-we-work/).
 
 A replacement gets your line moving again. The next order also needs the cause fixed, for example a revised fixture stop or a controlled drawing change. The supplier should say from which batch the correction applies, including lots in transit or half-machined. Without that, identical-looking parts from several releases land within a few days of each other and nobody knows which ones carry the fix.
 
 Our [CNC machining RFQ checklist](/resources/ordering/rfq-checklist/) puts the revision, quantity, working interfaces and delivery point on one page. Send the same sheet to every shop and you can compare CNC machining quotes from China line by line. Attach the features you cannot waive and name the report your receiving team will use. We will come back with what we can price now, what waits on a decision and what has to be reconciled before production.
 
-## Frequently Asked Questions
+## Questions buyers ask before placing a CNC order
 
 ### Where can I buy custom CNC machined parts from China?
 
-From a shop that will price your drawing as drawn and show how it will hold and check the critical features. LZZ Precision in Hangzhou reviews CNC machining inquiries for custom parts made to drawing, from 1 piece upward. A mating face, cross hole or tight bore fit can change the setup and the price. Send the current revision, quantity, named material and the feature your equipment depends on, and we review the work against that need.
+Look for a shop that can quote the part to your drawing and explain how it will hold and inspect the critical features. LZZ Precision in Hangzhou reviews CNC machining inquiries for custom parts made to drawing, from 1 piece upward. A mating face, cross hole or tight bore fit can change the setup and the price. Send the current revision, quantity, named material and the feature your equipment depends on, and we review the work against that need.
 
-### How much does a CNC machining quote depend on order quantity?
+### Will the setup charge disappear on a repeat order?
 
-A lot, mostly through setup. Programming, the first setup and any fixture are priced once for a defined batch, while cutting, handling and some checks recur on every part. The one-time charges per part therefore fall as quantity rises. Compare the order total for the quantity you will really buy. A repeat price only helps if it states which setup and inspection costs are still included in it.
+The shop may be able to reuse the program and fixture, but it still has to set up the machine for the new batch. Cutting, handling and some inspections recur on every part. If you double the order quantity, the fixed setup cost per part falls by half only if the same setup covers the whole run. Compare totals at the quantity you expect to buy and ask which setup and inspection charges carry over.
 
 ### Is an ISO 9001 certificate enough to approve a machine shop?
 
@@ -122,7 +122,7 @@ No. Our 7–14 business-day CNC production and finishing reference begins after 
 
 ### What should I send the supplier if a part fails incoming inspection?
 
-Send five things: the drawing revision, the batch, the feature limit, the actual reading and the affected quantity. A photo or a note on the measurement setup lets the supplier reproduce the finding. Hold the related stock while the decision is made, so none of it reaches the line. Approved rework should come back with a repeat check of the affected feature and of any surface the correction could change.
+Send the part number, the drawing revision, the batch, the feature limit, the actual reading and the affected quantity. A photo or a note on the measurement setup lets the supplier reproduce the finding. Hold the related stock while the decision is made, so none of it reaches the line. Approved rework should come back with a repeat check of the affected feature and of any surface the correction could change.
 
 ## Sources
 

@@ -3,8 +3,8 @@ sourceId: "G21-A2"
 category: "technical-guides"
 slug: "design-bushing-press-fits-and-running-clearance"
 title: "Designing bushing press fits and running clearance"
-seoTitle: "Bushing Press Fits, Running Clearance and Bore Finish"
-description: "Calculate bushing press fit and installed running clearance separately. See how the sleeve shape, support, bore finish and service temperature affect fit."
+seoTitle: "Bushing Press Fit and Running Clearance Calculations"
+description: "A press fit can close up a bushing bore. Calculate interference from the housing and sleeve limits, then check running clearance with the bushing installed."
 published: "2026-12-04"
 image: {"id":"g21-a2-cover","src":"/media/brand-photography-20261018/service-stainless-1120.webp","width":1120,"height":1400,"alt":"Flanged sleeve with a central bore and mounting holes","caption":"For a flanged sleeve, call out the locating diameter, seating face and working bore separately on the drawing.","origin":"image-reference","srcset":"/media/brand-photography-20261018/service-stainless-480.webp 480w, /media/brand-photography-20261018/service-stainless-800.webp 800w, /media/brand-photography-20261018/service-stainless-1120.webp 1120w"}
 sources: ["https://www.igus.com/company/plain-bearings-install-and-quality-test-ca"]
@@ -30,9 +30,15 @@ Diametral press interference is the free sleeve OD minus the housing bore, both 
 
 **Example, assumed limits:** A free sleeve OD of 30.026 to 30.040 mm and a housing bore of 30.000 to 30.016 mm give 0.010 mm minimum diametral interference (30.026 minus 30.016) and 0.040 mm maximum (30.040 minus 30.000). If the installed bore is 20.020 to 20.038 mm and the shaft is 19.990 to 20.002 mm at the same specified clearance-check condition, the diametral running clearance is 0.018 mm minimum (20.020 minus 20.002) and 0.048 mm maximum (20.038 minus 19.990). The installed bore limits are independent inputs; check form, alignment and load in the actual design.
 
+<figure class="fit-example"><img src="/media/drawing-notes/bushing-fits.svg" width="720" height="292" loading="lazy" decoding="async" alt="A compares the free sleeve OD to the housing bore. B compares the installed bore to the shaft."><figcaption>A · Interference before pressing, 0.010–0.040 mm. B · Diametral clearance after pressing, 0.018–0.048 mm. The arrows show one side only. Both values are diametral differences based on assumed limits. Gaps are exaggerated.</figcaption></figure>
+
+<a href="/downloads/bushing-fit-inspection.csv" download>Download the bushing fit inspection sheet (CSV, English and Spanish)</a>
+
 Before you change the bushing press fit tolerance to add interference, look at the load direction and what the fit will retain at temperature or after a long dwell. A flange or other positive retention can stop motion in a direction where friction alone isn't enough. Your engineer needs to check the installed stress, minimum housing and sleeve walls, surface condition and allowed installation force. The retention plan also has to leave a way to replace the sleeve at service.
 
 The first trial should use the specified housing, or a fixture that reproduces its size and support. In its [installed bearing quality check](https://www.igus.com/company/plain-bearings-install-and-quality-test-ca), igus uses a go/no-go pin after pressing its own bearings into the smallest specified housing bore. That's an example of a defined installation condition, not a pin or tolerance rule for your custom sleeve. Your check needs the housing material and dimensions, gage method and pass rule, time after pressing and measurement temperature. A pin check won't show how the shaft moves under load.
+
+When [ordering replacement bushings](/resources/ordering/order-custom-machined-bushings-and-sleeves/), record the housing bore and the shaft diameter separately. A worn sleeve alone cannot tell the shop how much interference or clearance the original design allowed.
 
 ## Control alignment and roundness on the correct surfaces
 

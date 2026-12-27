@@ -34,6 +34,8 @@ The bore or journals that locate the roller also give you a reference for its wo
 
 On a soft cover, measuring harder is not measuring better. A contact gauge that presses the surface in reads a smaller diameter. On a long roller, moving a support can also change the apparent profile. The gauge, contact force, support points, and part condition should travel with the result. Where your order calls for them, [ISO 6123-3:2026 dimensional and geometrical tolerances](https://www.iso.org/standard/89293.html) give classes and test methods for rubber- or plastics-covered roller diameter and shape. Your shop still needs to know which dimensions and methods go on this specific drawing.
 
+Before [ordering a roller core for a new cover](/resources/ordering/order-custom-covered-rollers-for-existing-equipment/), agree who measures the bare core and who signs off on the finished diameter. The two measurements describe different stages.
+
 ## Which compound suits the fluids and temperature at the roll?
 
 "Rubber" or "polyurethane" won't narrow your choice to a working grade. A compound that tolerates a quick wipe may behave differently if the roller sits wet under load. For roller covering chemical compatibility, your cover supplier needs the actual fluids, the cleaner and any residue that stays on between cycles, and the identity of any product the cover must not contaminate. Check whether liquid reaches a groove, the edge of the cover, or the core-to-cover bond. Swelling or softening at that edge can change fit or contact even when the face looks fine.

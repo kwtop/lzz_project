@@ -1,4 +1,5 @@
 ---
+import BuyerGuidance from './BuyerGuidance.astro';
 import FactoryReply from './FactoryReply.astro';
 import type {EngineeringCase} from '../data/cases';
 import {caseReading} from '../data/caseReading';
@@ -6,8 +7,7 @@ import {caseStories} from '../data/caseStories';
 import {studyReadingPolish} from '../data/readingPolish';
 import {studyChecks} from '../data/studyEditorial';
 import {studyNext} from '../data/productStudyRoutes';
-import {realStudyDetails} from '../data/productsRebuild';
-import {siteImage} from '../data/siteImages';
+import {photo} from '../data/evidence';
 import ProductsFigure from './ProductsFigure.astro';
 import '../styles/products-20261015.css';
 interface Props {item:EngineeringCase;quoteHref:string}
@@ -18,16 +18,19 @@ const reading=caseReading[item.slug],story=caseStories[item.slug],polish=studyRe
  <section id="component" data-core-section="First setup and locating faces">
   <span id="case-part-title" class="pd-anchor"/><span id="study-0" class="pd-anchor"/>
   <header class="ps-study-header"><h1>{story.title}</h1><p class="pd-lead">{polish.heroIntro||story.summary}</p></header>
-  <div class="ps-stage-opening"><ProductsFigure {...realStudyDetails['two-stage-first']} caption="Operation 1 · original workshop photograph." eager/><div><h2>Plan the first setup</h2><p>{polish.stepText![0]}</p></div></div>
+  <div class="ps-stage-opening"><ProductsFigure originalOnly origin="original-photo" {...photo('two-stage-first')} recordLabel="Milling operation A · Tool near the outer edge" eager/><div><h2>Plan the first setup</h2><p>{polish.stepText![0]}</p></div></div>
  </section>
  <section class="rd-section" id="machining-setup" data-core-section="Reposition without losing feature relationships">
   <span id="case-process-title" class="pd-anchor"/><span id="study-1" class="pd-anchor"/><span id="technical-points" class="pd-anchor"/><span id="study-2" class="pd-anchor"/><span id="case-technical-title" class="pd-anchor"/>
-  <div class="ps-stage-second"><div><h2>Locate the second setup</h2><p>{polish.stepText![1]}</p></div><ProductsFigure {...realStudyDetails['two-stage-second']} caption="Operation 2 · original workshop photograph."/></div>
+  <div class="ps-stage-second"><div><h2>Locate the second setup</h2><p>{polish.stepText![1]}</p></div><ProductsFigure originalOnly origin="original-photo" {...photo('two-stage-second')} recordLabel="Milling operation B · Same part, tool closer to the center"/></div>
  </section>
  <section class="rd-section ps-acceptance-evidence" id="inspection-planning" data-core-section="Acceptance after both setups">
   <span id="case-inspection-title" class="pd-anchor"/><span id="study-3" class="pd-anchor"/>
   <header><h2>Check that features line up after both setups</h2><p>{polish.stepText![2]}</p></header>
-  <div class="study-acceptance-layout"><ProductsFigure {...siteImage('two-stage-inspection')}/><div><table class="rd-table rd-stacked"><thead><tr><th scope="col">Acceptance stage</th><th scope="col">Drawing and inspection requirements</th></tr></thead><tbody>{studyChecks[item.slug].map(([feature],i)=><tr><th scope="row">{feature}</th><td><p>{polish.acceptanceText![i]}</p></td></tr>)}</tbody></table><p class="pd-small">Before production, we'll confirm how each feature is measured, how the part is supported, how many parts we check and what report you get.</p></div></div>
+  <div class="study-acceptance-layout"><ProductsFigure originalOnly {...photo('cmm-detail')} origin="original-photo"/><div><table class="rd-table rd-stacked"><thead><tr><th scope="col">Acceptance stage</th><th scope="col">Drawing and inspection requirements</th></tr></thead><tbody>{studyChecks[item.slug].map(([feature],i)=><tr><th scope="row">{feature}</th><td><p>{polish.acceptanceText![i]}</p></td></tr>)}</tbody></table><p class="pd-small">Before production, we'll confirm how each feature is measured, how the part is supported, how many parts we check and what report you get.</p></div></div>
  </section>
- <section class="rd-section pd-order-band" id="drawing-review" data-core-section="Drawing inputs and quotation"><span id="prepare-email" class="pd-anchor"/><div><span id="questions" class="pd-anchor"/><span id="case-faq-title" class="pd-anchor"/><h2>Have a similar part?</h2><ul>{reading.rfq.map(text=><li>{text}</li>)}</ul><div id="prepare-rfq"><a class="rd-button" href={quoteHref}>Request a quote</a><FactoryReply/></div></div><nav class="ps-two-reading" id="related-studies" aria-label="Related machining review"><a class="rd-link" href={'/machined-parts/machining-examples/'+next.slug+'/'}>{caseReading[next.slug].title}</a><p>{next.reason}</p><a class="rd-link" href="/capabilities/cnc-milling-service/">CNC milling</a></nav></section>
+ <section class="rd-section pd-order-band" id="drawing-review" data-core-section="Drawing inputs and quotation"><span id="prepare-email" class="pd-anchor"/><div><span id="questions" class="pd-anchor"/><span id="case-faq-title" class="pd-anchor"/><h2>Have a similar part?</h2><BuyerGuidance/><ul>{reading.rfq.map(text=><li>{text}</li>)}</ul><div id="prepare-rfq"><a class="rd-button" href={quoteHref}>Request a quote</a><FactoryReply/></div></div><nav class="ps-two-reading" id="related-studies" aria-label="Related machining review"><a class="rd-link" href={'/machined-parts/machining-examples/'+next.slug+'/'}>{caseReading[next.slug].title}</a><p>{next.reason}</p><a class="rd-link" href="/capabilities/cnc-milling-service/">CNC milling</a></nav></section>
 </div></article>
+<style>
+ .ps-stage-second :global(.pd-figure .workshop-record-label){color:#f6f3ee!important}
+</style>

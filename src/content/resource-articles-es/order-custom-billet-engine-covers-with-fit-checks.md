@@ -92,6 +92,6 @@ Sí, una vez que tengas un plano de repuesto con control de revisiones. La tapa 
 
 ## Fuentes
 
-- [LZZ CNC: Fabricante de tapas de motor a medida mecanizadas a partir de un bloque de aluminio y proveedor de prototipos de automoción](https://www.lzz-cnc.com/machined-parts/gallery/custom-billet-aluminum-engine-cover-manufacturer-and-automotive-prototype-supplier/)
+- [LZZ Precision · Tapas de motor mecanizadas a partir de un bloque de aluminio](https://www.lzz-cnc.com/machined-parts/gallery/custom-billet-aluminum-engine-cover-manufacturer-and-automotive-prototype-supplier/)
 - [LZZ CNC: Plano CNC de elementos críticos](https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/)
 - [LZZ CNC: Servicio de fresado CNC](https://www.lzz-cnc.com/capabilities/cnc-milling-service/)

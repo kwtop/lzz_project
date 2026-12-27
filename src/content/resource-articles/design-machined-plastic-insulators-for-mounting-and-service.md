@@ -114,4 +114,4 @@ Specify the working faces, protected edges and permitted finish or edge breaks, 
 - [ASTM International: ASTM D570 water absorption of plastics](https://store.astm.org/standards/d570)
 - [LZZ CNC: Why machined plastic parts need defined measurement conditions](https://www.lzz-cnc.com/resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/)
 - [IEC: IEC 60664-1 insulation coordination for equipment within low-voltage supply systems](https://webstore.iec.ch/en/publication/59671)
-- [LZZ CNC: Custom OEM CNC machined non-metallic components and insulating parts](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-machined-non-metallic-components-insulating-parts/)
+- [LZZ Precision · Machined plastic insulators and non-metallic components](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-machined-non-metallic-components-insulating-parts/)

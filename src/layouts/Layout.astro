@@ -1,4 +1,7 @@
 ---
+import type {InteriorImage} from '../data/pentaInteriors';
+import {heroImageSizes} from '../lib/heroImageSizing';
+import {siteImage} from '../data/siteImages';
 import RfqPanel from '../components/RfqPanel.astro';
 import {usesImmersiveInnerHero} from '../data/innerHeroScenes';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -45,6 +48,8 @@ const {
  locale='en', englishPath=Astro.url.pathname,
 }=Astro.props;
 const spanish=locale==='es';
+// Share the picture's sizing rule so the preload requests only the chosen crop.
+const homePhoto:InteriorImage|undefined=englishPath==='/'?siteImage('home-immersive-cnc'):undefined;
 const alternate=spanishPageFor(englishPath);
 const languageHref=spanish?englishPath:alternate?esHref(alternate.path):'/es/';
 const isQuotePage=englishPath==='/quote/';
@@ -59,6 +64,11 @@ function contextualQuote(href:string) {
 const contextualHeaderQuote=contextualQuote(headerQuoteHref);
 const contextualClosingQuote=contextualQuote(closingHref);
 const canonical=new URL(Astro.url.pathname,siteOrigin).href;
+// A quotation request is a buyer action, not technical evidence for an article.
+const citations=Astro.props.articleSources?.filter((source:string)=>{
+ const url=new URL(source, canonical);
+ return url.origin!==siteOrigin || !/^\/(quote|es\/cotizacion)\/?$/.test(url.pathname);
+});
 const seoTitle=pageTitles[Astro.url.pathname]||title;
 const entity=Astro.props.structuredEntity;
 const entityId=canonical+(entity?.type==='Product'?'#product':'#service');
@@ -88,7 +98,7 @@ const structured={'@context':'https://schema.org','@graph':[
  {'@type':'WebPage','@id':canonical+'#webpage',url:canonical,name:title,description,isPartOf:{'@id':siteOrigin+'/#website'},inLanguage:locale,...(crumbs.length>1?{breadcrumb:{'@id':canonical+'#breadcrumb'}}:{}),...(entity?{mainEntity:{'@id':entityId}}:Astro.props.article?{mainEntity:{'@id':canonical+'#article'}}:{})},
  ...(crumbs.length>1?[{'@type':'BreadcrumbList','@id':canonical+'#breadcrumb',itemListElement:crumbs.map((crumb,index)=>({'@type':'ListItem',position:index+1,...crumb}))}]:[]),
  ...(entity?[{'@type':entity.type,'@id':entityId,url:canonical,name:entity.name,description:entity.description,...(entity.image?{image:new URL(entity.image,siteOrigin).href}:{}),...(entity.type==='Service'?{provider:{'@id':siteOrigin+'/#organization'}}:{manufacturer:{'@id':siteOrigin+'/#organization'}})}]:[]),
- ...(Astro.props.article?[{'@type':'Article','@id':canonical+'#article',url:canonical,inLanguage:locale,headline:Astro.props.articleHeadline||title,description,mainEntityOfPage:{'@id':canonical+'#webpage'},publisher:{'@id':siteOrigin+'/#organization'},...(Astro.props.articleAuthor?{author:{'@id':siteOrigin+'/#organization'}}:{}),...(Astro.props.articlePublished?{datePublished:Astro.props.articlePublished}:{}),...(Astro.props.articleModified?{dateModified:Astro.props.articleModified}:{}),...(Astro.props.articleImage?{image:new URL(Astro.props.articleImage,siteOrigin).href}:{}),...(Astro.props.articleSection?{articleSection:Astro.props.articleSection}:{}),...(Astro.props.articleSources?.length?{citation:Astro.props.articleSources}:{})}]:[])
+ ...(Astro.props.article?[{'@type':'Article','@id':canonical+'#article',url:canonical,inLanguage:locale,headline:Astro.props.articleHeadline||title,description,mainEntityOfPage:{'@id':canonical+'#webpage'},publisher:{'@id':siteOrigin+'/#organization'},...(Astro.props.articleAuthor?{author:{'@id':siteOrigin+'/#organization'}}:{}),...(Astro.props.articlePublished?{datePublished:Astro.props.articlePublished}:{}),...(Astro.props.articleModified?{dateModified:Astro.props.articleModified}:{}),...(Astro.props.articleImage?{image:new URL(Astro.props.articleImage,siteOrigin).href}:{}),...(Astro.props.articleSection?{articleSection:Astro.props.articleSection}:{}),...(citations?.length?{citation:citations}:{})}]:[])
 ]};
 ---
 <!doctype html>
@@ -96,6 +106,10 @@ const structured={'@context':'https://schema.org','@graph':[
  <head>
   {!modern&&<style is:inline set:html={legacyStyles}/>}
   <meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+  {homePhoto && <>
+   {homePhoto.mobile && <link rel="preload" as="image" type="image/webp" media="(max-width:767px)" imagesrcset={homePhoto.mobile.srcset||homePhoto.mobile.src} imagesizes={heroImageSizes(homePhoto)} fetchpriority="high"/>}
+   <link rel="preload" as="image" type="image/webp" media={homePhoto.mobile?'not all and (max-width:767px)':undefined} imagesrcset={homePhoto.srcset||homePhoto.src} imagesizes={heroImageSizes(homePhoto)} fetchpriority="high"/>
+  </>}
   {pentaSample&&<link rel="preload" href={headingFont} as="font" type="font/woff2" crossorigin/>}
   <script is:inline>
    if (['localhost','127.0.0.1'].includes(location.hostname) && (location.pathname==='/' || /^\/machined-parts\/gallery\/[^/]+\/$/.test(location.pathname)) && new URLSearchParams(location.search).get('preview')==='palette-a') document.documentElement.dataset.palette='a';
@@ -124,7 +138,7 @@ const structured={'@context':'https://schema.org','@graph':[
     <a href={spanish?'/es/':'/'} class="brand" aria-label={spanish?'Inicio de LZZ Precision':'LZZ Precision home'}><img class="brand-logo" src={englishPath==='/'?'/media/lzz-logo.png':'/media/lzz-wordmark-432.png'} srcset={englishPath==='/'?'/media/lzz-logo.png 1x, /media/lzz-wordmark-432.png 2x':undefined} alt="LZZ" width="108" height="60"/></a>
     <MainNavigation centered={floatingNavigation} locale={locale} current={englishPath}/>
     {modern?<div class="header-actions">
-     {!noindex&&<a class="lzz-language-switch" style="display:inline-flex;align-items:center;justify-content:center;min-width:36px;min-height:44px;color:inherit;font-size:13px;font-weight:650;text-underline-offset:4px" href={languageHref} lang={spanish?'en':'es'} hreflang={spanish?'en':'es'} aria-label={spanish?'Read in English':'Leer en español'}>{spanish?'EN':'ES'}</a>}
+     {!noindex&&<a class="lzz-language-switch" style="display:inline-flex;align-items:center;justify-content:center;min-width:36px;min-height:44px;color:inherit;font-size:13px;font-weight:650;text-underline-offset:4px" href={languageHref} lang={spanish?'en':'es'} hreflang={spanish?'en':'es'} aria-label={spanish?'EN · Read in English':'ES · Leer en español'}>{spanish?'EN':'ES'}</a>}
      <a class="header-whatsapp" href="https://wa.me/8613858102479" target="_blank" rel="noopener noreferrer" aria-label={spanish?'WhatsApp +86 138 5810 2479 (se abre en otra pestaña)':'WhatsApp +86 138 5810 2479 (opens in a new tab)'}>
       <ContactIcon kind="whatsapp"/>
      </a>

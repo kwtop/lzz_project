@@ -1,10 +1,22 @@
 ---
 // Key buying facts shown at a glance on capability and part pages.
+interface Props {partForm?:string}
+const {partForm}=Astro.props;
+const partTolerance:Record<string,string>={
+ polymer:'Selected features only, subject to grade, temperature and support',
+ impeller:'Selected bore or hub dimensions after drawing review',
+ casting:'Selected machined features after checking the casting and stock allowance',
+ batch:'Selected features after drawing and sampling plan review',
+ enclosure:'Selected features after reviewing wall thickness and support',
+ cover:'Selected features after reviewing support and flatness requirements',
+ assembly:'Selected machined features, subject to a review of the mating parts',
+ finish:'Selected features after review of the coating and final dimensions',
+};
 const items=[
  {value:'1 piece',label:'Minimum order'},
- {value:'7–14 business days',label:'Production time from drawing and order approval, excluding transit'},
- {value:'±0.01 mm',label:'Tolerance on selected features after we review your drawing'},
- {value:'CMM',label:'Dimensional inspection',href:'/factory/#inspection-equipment'},
+ {value:'7–14 business days',label:partForm?'Typical production after drawing and order approval, excluding transit':'Production time from drawing and order approval, excluding transit'},
+ {value:'±0.01 mm',label:partForm?(partTolerance[partForm]||'Factory reference for selected features after drawing review'):'Tolerance on selected features after we review your drawing'},
+ {value:'CMM',label:partForm?'Dimensional inspection where specified':'Dimensional inspection',href:'/factory/#inspection-equipment'},
  {value:'ISO 9001',label:'Certified quality system',href:'/factory/#quality-management'},
 ];
 ---

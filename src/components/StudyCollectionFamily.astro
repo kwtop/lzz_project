@@ -3,25 +3,21 @@ import type {CollectionSection} from '../data/workshopCollections';
 import type {StudyReadingPolish} from '../data/readingPolish';
 import {collectionReading} from '../data/caseReading';
 import {photo} from '../data/evidence';
-import {siteImage,type SiteImageId} from '../data/siteImages';
-import media from '../data/additionalMedia.generated.json';
+import WorkshopFilm from './WorkshopFilm.astro';
 import ProductsFigure from './ProductsFigure.astro';
 
 interface Props {family:CollectionSection;title:string;polish:StudyReadingPolish;first?:boolean}
 const {family:f,title,polish,first=false}=Astro.props,info=collectionReading[f.id];
 const photos=polish.familyPhotos?.[f.id]||f.photos||[];
 const leadPhotos:Record<string,string>={'ptfe':'plastic-ptfe-batch','turned-parts':'metal-turned-shaft','aluminum-housings':'metal-aluminum-close','brass-fittings':'metal-brass-batch'};
-const clipImages:Record<string,SiteImageId>={pom:'pom-gear-reference',pe:'pe-guide-reference',acrylic:'acrylic-panel-reference','batch-handling':'cleaned-metal-reference'};
-const mainPhoto=leadPhotos[f.id]||photos[0],clipImage=clipImages[f.id];
-const primary=clipImage?siteImage(clipImage):photo(mainPhoto);
-const support=photos.filter(id=>id!==(!clipImage?mainPhoto:undefined));
-const originalClip=f.video?media.videos[f.video.id]:undefined;
+const mainPhoto=leadPhotos[f.id]||photos[0];
+const support=f.video?photos:photos.filter(id=>id!==mainPhoto);
 const paired=support.length===1;
 ---
 <section class="pc-family" id={f.id} data-core-section={title}>
  <header><h2>{title}</h2>{!polish.omitFamilyIntros?.includes(f.id)&&<p>{info.form}</p>}</header>
  <div class:list={['pc-layout',{'pc-layout--paired':paired}]}>
-  <div class="pc-primary"><ProductsFigure {...primary} eager={first} sizes="(max-width:900px) calc(100vw - 40px), (max-width:1200px) 48vw, 570px" sourceHref={clipImage?originalClip?.src:undefined} sourceLabel={clipImage?'View original clip':undefined} showSourceLink={Boolean(clipImage)}/>{paired&&<ProductsFigure {...photo(support[0])} sizes="(max-width:900px) calc(100vw - 40px), 555px"/>}</div>
+  <div class="pc-primary">{f.video?<WorkshopFilm clip={f.video.id}/>:<ProductsFigure originalOnly {...photo(mainPhoto)} origin="original-photo" eager={first} sizes="(max-width:900px) calc(100vw - 40px), 570px"/>}{paired&&<ProductsFigure originalOnly origin="original-photo" {...photo(support[0])} sizes="(max-width:900px) calc(100vw - 40px), 555px"/>}</div>
   <div class="pc-reading"><dl class="pc-fields">
    <div><dt>Material specification</dt><dd>{info.material}{f.id==='ptfe'&&' Tell us if you need solid PTFE, a PTFE coating or a PTFE cover. For coated or covered parts, also send the core material, thickness and bonding requirements.'}</dd></div>
    <div><dt>Drawing requirements</dt><dd>{info.drawing}</dd></div>
@@ -29,5 +25,11 @@ const paired=support.length===1;
 
   </dl></div>
  </div>
- {!paired&&support.length>0&&<div class="pc-support" data-views={support.length}>{support.map(id=><ProductsFigure {...photo(id)} sizes="(max-width:900px) calc(100vw - 40px), 555px"/>)}</div>}
+ {!paired&&support.length>0&&<div class="pc-support" data-views={support.length}>{support.map(id=><ProductsFigure originalOnly origin="original-photo" {...photo(id)} sizes="(max-width:900px) calc(100vw - 40px), 555px"/>)}</div>}
 </section>
+<style>
+ @media(min-width:768px){
+  .pc-family .pc-support[data-views="3"]{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  .pc-support[data-views="3"] :global(.pd-figure>img){aspect-ratio:3/4;max-height:360px}
+ }
+</style>

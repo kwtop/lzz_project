@@ -1,0 +1,43 @@
+---
+import WorkshopFilm from './WorkshopFilm.astro';
+import {visitEmail} from '../data/aboutEditorial';
+import {workshopPhoto} from '../data/workshopViews';
+import EditorialImage from './EditorialImage.astro';
+---
+<section class="visit-strip" id="shop-floor" aria-labelledby="floor-title" data-core-section="Hangzhou workshop visit">
+ <div class="visit-intro">
+  <h2 id="floor-title">On the shop floor in Hangzhou</h2>
+  <p>Watch us machine a display housing and see parts from other jobs, including PEEK components and POM gears.</p>
+  <div class="visit-image"><EditorialImage image={workshopPhoto('visitor-part-discussion')} sizes="(max-width:767px) 90vw, 570px"/></div>
+  <div class="visit-reports"><a href="/about/company-news/australian-customer-workshop-visit-january-2025/">A customer visits the workshop</a></div>
+ </div>
+ <div class="visit-film"><WorkshopFilm clip="on-the-floor"/><div class="visit-reports"><a href="/machined-parts/machining-examples/29-inch-display-housing-cnc-machining/">29-inch display housing</a></div></div>
+ <div class="visit-links">
+  <p>Planning a visit? Send a drawing or a sample photo ahead of time so we can discuss the setup and inspection points together.</p>
+  <a href={visitEmail}>Arrange a workshop visit</a>
+ </div>
+</section>
+<style>
+ #shop-floor #floor-title,#shop-floor :global(.shop-film figcaption),#shop-floor :global(.shop-film figcaption a){color:#fff!important}
+ #shop-floor :global(.shop-film figcaption a:hover),#shop-floor .visit-reports a:hover,#shop-floor .visit-links a:hover{color:#ffbc96!important}
+ .visit-film{min-width:0}
+ .visit-film .visit-reports{margin-top:14px}
+ .visit-reports{display:flex;flex-wrap:wrap;gap:8px 20px}
+ .visit-strip{display:grid;grid-template-columns:minmax(0,1fr) minmax(246px,33%);gap:28px 7%;align-items:start;margin-block:56px 10px;background:#232a27;color:#faf9f5;padding:clamp(24px,4vw,54px);border-radius:18px;scroll-margin-top:128px}
+ .visit-strip .visit-intro h2{color:inherit;margin:0;font-size:clamp(30px,3vw,44px);line-height:1.08}
+ .visit-strip p{color:#ebeeeb;max-width:50ch;margin:14px 0 22px;line-height:1.6}
+ .visit-strip a{color:inherit;font-size:16px;font-weight:500;text-decoration:underline;text-underline-offset:4px}
+ .visit-strip .visit-image{aspect-ratio:2/1;overflow:hidden;border-radius:10px;margin-bottom:12px}
+ .visit-image :global(img){width:100%;height:100%;object-fit:cover;object-position:50% 47%}
+ .visit-strip .visit-links{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:30px;border-top:1px solid #ffffff35;padding-top:24px}
+ .visit-links p{max-width:65ch;margin:0}
+ .visit-links a{flex-shrink:0}
+ .visit-strip :global(.shop-film video){max-height:510px}
+ @media(max-width:767px){
+  .visit-strip {grid-template-columns:1fr;gap:24px;margin-top:34px;padding:22px 18px}
+  .visit-strip .visit-links{display:block;padding-top:18px}
+  .visit-links p{margin-bottom:12px}
+  .visit-strip .visit-image{aspect-ratio:1.52}
+  .visit-strip :global(.shop-film video){max-height:58svh}
+ }
+</style>

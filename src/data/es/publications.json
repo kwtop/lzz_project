@@ -16,8 +16,8 @@
     "en": "/resources/technical-guides/milling-pocket-wall-datum-design/",
     "path": "/recursos/guias-tecnicas/fresado-de-cavidades-paredes-y-alojamientos/",
     "title": "Fresado CNC de cavidades, paredes delgadas y alojamientos de centrado",
-    "seoTitle": "Fresado CNC de cavidades y paredes delgadas",
-    "lead": "La profundidad y el radio interior limitan el acceso de la fresa. Aprende a dimensionar las paredes y a situar los alojamientos respecto a sus referencias.",
+    "seoTitle": "Fresado de cavidades CNC: radios y paredes delgadas",
+    "lead": "Un radio interior de 3 mm limita la fresa a 6 mm de diámetro. La profundidad de la cavidad y el apoyo de la pared influyen en el acabado y el centrado.",
     "alt": "Husillo CNC sobre una pieza metálica con una cavidad, sujeta en una hilera de mordazas",
     "caption": "En el taller de LZZ se aprecia el acceso de la herramienta a la cavidad y la sujeción de la pieza. Las medidas de los ejemplos son hipotéticas."
   },
@@ -126,7 +126,7 @@
     "en": "/resources/technical-guides/compare-stainless-grades-for-cnc-parts/",
     "path": "/recursos/guias-tecnicas/elegir-acero-inoxidable-y-ajustes/",
     "title": "Acero inoxidable para piezas CNC. Selección del grado y de los ajustes",
-    "seoTitle": "Grados de acero inoxidable y ajustes en servicio",
+    "seoTitle": "Acero inoxidable para CNC · 303, 304, 316L o 17-4 PH",
     "lead": "Compara grados de acero inoxidable según el entorno de servicio, el mecanizado y el contacto entre las superficies que deben deslizarse o permanecer fijas.",
     "alt": "Dos anillos mecanizados con interiores escalonados, taladros y marcas grabadas",
     "caption": "Piezas torneadas de la galería de LZZ con rebajes y grabados. La documentación del material identifica el grado y el estado de suministro de cada pedido."
@@ -148,7 +148,7 @@
     "en": "/resources/technical-guides/copper-alloy-machining-contacts-and-plating/",
     "path": "/recursos/guias-tecnicas/aleaciones-de-cobre-y-contactos-recubiertos/",
     "title": "Aleaciones de cobre para paredes finas y contactos recubiertos",
-    "seoTitle": "Mecanizado de cobre y ajuste de contactos recubiertos",
+    "seoTitle": "Mecanizado de cobre CNC · C11000, C10200 o C14500",
     "lead": "Compara aleaciones y estados de suministro. Deja margen para el espesor del recubrimiento en las zonas de contacto y limita la deformación de las paredes.",
     "alt": "Lote de racores de latón torneados con cabeza hexagonal y rosca exterior",
     "caption": "Racores de latón de LZZ con zonas torneadas y roscadas. En un contacto de cobre hay que especificar por separado la aleación, el estado metalúrgico y el recubrimiento."
@@ -159,8 +159,8 @@
     "en": "/resources/technical-guides/brass-alloy-plating-and-passage-design/",
     "path": "/recursos/guias-tecnicas/laton-para-cnc-conductos-y-recubrimientos/",
     "title": "Latón para mecanizado CNC. Selección de la aleación y cotas tras el acabado",
-    "seoTitle": "Latón para CNC, conductos y recubrimientos",
-    "lead": "Selecciona el latón según el uso de la pieza y define las roscas, los conductos internos y las cotas que deben cumplirse después del recubrimiento.",
+    "seoTitle": "Mecanizado de latón CNC: C36000, C26000 o C69300",
+    "lead": "Compara tres aleaciones de latón para mecanizado CNC. Un niquelado uniforme de 12 µm por lado reduce el diámetro del agujero en 24 µm.",
     "alt": "Racores de latón con cuerpo hexagonal y extremos roscados",
     "caption": "Racores roscados del archivo de LZZ. El certificado del material de partida identifica la aleación y el estado de suministro del pedido."
   },
@@ -313,8 +313,8 @@
     "en": "/resources/technical-guides/design-bushing-press-fits-and-running-clearance/",
     "path": "/recursos/guias-tecnicas/interferencia-y-holgura-de-casquillos/",
     "title": "Casquillos a presión. Cálculo de la interferencia y la holgura de funcionamiento",
-    "seoTitle": "Ajuste a presión y holgura de casquillos",
-    "lead": "El montaje a presión puede reducir el diámetro interior. Calcula los límites del ajuste y comprueba la holgura con el casquillo ya instalado.",
+    "seoTitle": "Casquillos a presión: cómo calcular la interferencia y la holgura",
+    "lead": "La interferencia se calcula con el alojamiento y el diámetro exterior. Para saber qué holgura queda con el eje, mide el casquillo ya montado.",
     "alt": "Casquillo con brida, agujero central y taladros de fijación",
     "caption": "En el plano de un casquillo con brida, acota por separado el diámetro de centrado, la cara de apoyo y el diámetro interior de trabajo."
   },
@@ -367,8 +367,8 @@
     "published": "2026-12-14",
     "en": "/resources/ordering/order-custom-cnc-throttle-body-housings/",
     "path": "/recursos/pedidos/carcasas-de-cuerpo-de-mariposa-a-medida/",
-    "title": "Carcasas de cuerpo de mariposa mecanizadas por CNC",
-    "seoTitle": "Carcasas de cuerpo de mariposa CNC a medida",
+    "title": "Cómo cotizar una carcasa de cuerpo de mariposa y verificar la primera pieza",
+    "seoTitle": "Cotizar y verificar una carcasa de cuerpo de mariposa CNC",
     "lead": "Indica el diámetro de paso, los apoyos del eje y la posición del actuador. Distingue la inspección de la carcasa de las pruebas del conjunto montado.",
     "alt": "Vista CAD de una carcasa de cuerpo de mariposa con el paso circular y el lado del actuador",
     "caption": "Modelo CAD de la galería de LZZ. Revisa en conjunto el diámetro de paso, los apoyos del eje y el acoplamiento del actuador."
@@ -401,8 +401,8 @@
     "en": "/resources/technical-guides/billet-engine-cover-pockets-seals-and-finish/",
     "path": "/recursos/guias-tecnicas/cavidades-juntas-y-acabado-de-tapas-de-motor/",
     "title": "Cavidades, juntas y caras visibles de una tapa de motor mecanizada",
-    "seoTitle": "Cavidades y sellado de tapas de motor mecanizadas",
-    "lead": "Aligera la tapa sin perder rigidez en el asiento de la junta. Indica qué marcas de fresado se admiten en las caras visibles y cómo se evaluará el acabado.",
+    "seoTitle": "Tapas de motor mecanizadas: cavidades, juntas y acabado",
+    "lead": "Una llave de vaso de 16 mm de diámetro exterior deja 1 mm por lado en una abertura de 18 mm. Aligera la tapa sin debilitar el asiento de la junta.",
     "alt": "Tapa metálica curva sostenida en una mano, con huellas de fresado visibles",
     "caption": "Las marcas de la fresa siguen la curvatura de la tapa. Una muestra de acabado permite acordar en qué zonas puede quedar visible ese patrón."
   },
@@ -423,8 +423,8 @@
     "en": "/resources/technical-guides/intercooler-end-tank-design-ports-walls-and-joints/",
     "path": "/recursos/guias-tecnicas/diseno-de-depositos-de-intercooler/",
     "title": "Conexiones, paredes y uniones de los depósitos laterales de intercooler",
-    "seoTitle": "Diseño de depósitos laterales de intercooler",
-    "lead": "Sitúa las bocas y los resaltes roscados respecto al núcleo. Deja espesor para mecanizar las paredes y acceso suficiente para unir los depósitos.",
+    "seoTitle": "Depósitos de intercooler: bocas, paredes y soldadura",
+    "lead": "Si la boca está a 140 mm del eje de giro, un giro de 1° la desplaza unos 2,4 mm. Así se definen la orientación, el espesor y el acceso para soldar.",
     "alt": "Intercooler de aluminio con núcleo de aletas, depósitos laterales y dos resaltes roscados",
     "caption": "Conjunto de intercooler de la galería de LZZ. Se distinguen el núcleo de aletas y las zonas de unión con los depósitos."
   },
@@ -478,8 +478,8 @@
     "en": "/resources/technical-guides/custom-gear-data-tooth-accuracy-and-mesh/",
     "path": "/recursos/guias-tecnicas/datos-y-control-del-dentado-de-engranajes/",
     "title": "Qué datos necesita un engranaje a medida y cómo comprobar el engrane",
-    "seoTitle": "Geometría, precisión y control del dentado de engranajes",
-    "lead": "Especifica la geometría de los dientes, las referencias y la clase de precisión. Distingue el control del dentado de la prueba con el engranaje compañero.",
+    "seoTitle": "Módulo y número de dientes: cómo comprobar el engrane",
+    "lead": "Un engranaje recto de módulo 2 y 20 dientes tiene un diámetro de referencia de 40 mm. Define en el plano la precisión del dentado y el juego entre flancos.",
     "alt": "Engranajes cilíndricos grandes con agujeros mecanizados y dentado visible en un taller",
     "caption": "Engranajes cilíndricos del archivo de LZZ. El plano y el informe de inspección indican la geometría y la precisión del dentado de cada pedido."
   },
@@ -555,17 +555,17 @@
     "path": "/recursos/pedidos/comparar-cotizaciones-cnc/",
     "title": "Cómo comparar cotizaciones de mecanizado CNC de China",
     "seoTitle": "Cómo comparar cotizaciones de mecanizado CNC de China",
-    "lead": "Compare el costo de la pieza terminada con la misma revisión de plano, el mismo acabado y el mismo punto de entrega. Separe los costos fijos del precio por pieza.",
+    "lead": "Compara cotizaciones de mecanizado CNC de China con el mismo plano y acabado. Calcula el costo total y acuerda la fecha de entrega y las condiciones de rechazo.",
     "alt": "Soporte mecanizado junto a dos documentos sobre una superficie de trabajo",
-    "caption": "Para este soporte, compare ambas ofertas con los mismos requisitos de acabado e inspección."
+    "caption": "Para este soporte, compara ambas ofertas con los mismos requisitos de acabado e inspección."
   },
   {
     "sourceId": "G01-A2",
     "en": "/resources/technical-guides/cnc-process-selection/",
     "path": "/recursos/guias-tecnicas/elegir-proceso-de-mecanizado/",
-    "title": "Fresado o torneado CNC de piezas a medida: ¿qué detalles deciden la elección?",
+    "title": "Fresado o torneado CNC: cómo elegir según la geometría de la pieza",
     "seoTitle": "Fresado o torneado CNC según la geometría de la pieza",
-    "lead": "Elija entre torneado y fresado CNC según las superficies de apoyo y los ajustes. Defina tolerancias, material y zonas que deben quedar sin recubrimiento.",
+    "lead": "Elija entre fresado y torneado CNC según los ajustes y las superficies de apoyo. Defina material, tolerancias, zonas de enmascarado y registros de inspección.",
     "alt": "Eje torneado y bloque con cavidades junto a las herramientas de corte correspondientes",
     "caption": "La herramienta de torneado perfila el eje. La fresa abre la cavidad del bloque."
   },
@@ -575,7 +575,7 @@
     "path": "/recursos/pedidos/aprobar-un-prototipo-mecanizado/",
     "title": "Qué debe demostrar un prototipo mecanizado por CNC antes de pasar a producción",
     "seoTitle": "Cómo aprobar un prototipo CNC antes de fabricar el lote",
-    "lead": "Separe las pruebas de ajuste, acabado y funcionamiento. Determine qué puede aprobar con la primera muestra y qué debe repetir en una pieza de serie.",
+    "lead": "Defina qué puede aprobar con una sola muestra CNC, qué ajustes comprobar tras el acabado y qué ensayos repetir antes de autorizar la serie.",
     "alt": "Soporte mecanizado comparado con la pieza con la que se monta",
     "caption": "La prueba de montaje permite evaluar esta unión. Por sí sola no garantiza el ajuste de las piezas del próximo lote."
   },
@@ -585,7 +585,7 @@
     "path": "/recursos/pedidos/prototipo-o-serie-corta/",
     "title": "Del prototipo CNC al lote piloto y a los pedidos sucesivos",
     "seoTitle": "Lotes piloto y pedidos recurrentes de mecanizado CNC",
-    "lead": "Calcule el coste de preparación por entrega y defina cómo aprobar la primera pieza, tomar muestras del lote y resolver los rechazos antes del siguiente pedido.",
+    "lead": "Calcule el costo de preparación por entrega y defina cómo aprobar la primera pieza, tomar muestras del lote y resolver los rechazos antes del siguiente pedido.",
     "alt": "Barras oscuras con filas de taladros dispuestas sobre una mesa",
     "caption": "En pedidos sucesivos de barras taladradas, el informe de inspección debe identificar la revisión del plano y el lote al que se aplica."
   },

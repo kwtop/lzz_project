@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 292" width="720" height="292">
+ <style>
+  text{fill:#243433;font:600 24px Arial,sans-serif}
+  .dim{stroke:#a5401f;stroke-width:2;fill:none}
+  .value{fill:#973615}
+  .axis{stroke:#687b77;stroke-width:1.5;stroke-dasharray:9 6;fill:none}
+  .work{stroke:#243433;stroke-width:2.5;fill:#dce3de}
+ </style>
+ <defs>
+  <pattern id="section" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="10" height="10" fill="#e2e8e4"/><path d="M0 0V10" stroke="#6f837d" stroke-width="2"/></pattern>
+  <marker id="tip" viewBox="0 0 8 8" refX="8" refY="4" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L8 4L0 8Z" fill="#a5401f"/></marker>
+ </defs>
+ <rect width="720" height="292" rx="12" fill="#f3f3ef"/>
+
+ <rect x="30" y="80" width="82" height="152" rx="5" class="work"/>
+ <path d="M90 150H580V204H90Z" fill="#dce3de" fill-opacity=".8" stroke="#243433" stroke-width="2.5"/>
+ <path class="axis" d="M43 177H675"/>
+ <path transform="rotate(-11 90 177)" d="M90 150H580V204H90Z" fill="#f4d7c6" fill-opacity=".68" stroke="#9c411e" stroke-width="2.3"/>
+ <path class="dim" stroke-dasharray="8 6" d="M90 177L571 83H681"/>
+ <circle cx="90" cy="177" r="7" fill="#243433"/>
+ <path class="dim" d="M90 208V253M580 208V253M290 177A200 200 0 0 0 286 139"/>
+ <path class="dim" marker-start="url(#tip)" marker-end="url(#tip)" d="M90 242H580M632 83V177"/>
+ <text class="value" x="303" y="161">1°</text><text class="value" x="556" y="59">≈ 2.4 mm</text>
+ <text x="289" y="274">140 mm</text>
+</svg>

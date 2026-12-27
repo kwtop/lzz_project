@@ -5,11 +5,15 @@ import {companyNews} from './companyNews';
 export const siteOrigin='https://www.lzz-cnc.com';
 // Search titles follow the current canonical page hierarchy.
 export const pageTitles:Record<string,string>={
+ '/capabilities/':'CNC Machining Services in Hangzhou, China',
+ '/capabilities/casting-machining/':'Casting Machining Services for Customer-Supplied Blanks',
+ '/capabilities/low-volume-production/':'Low-Volume CNC Production and Short-Run Machining',
+ '/capabilities/prototype-machining/':'Prototype CNC Machining in Metal and Plastic',
  '/capabilities/cnc-turning-service/':'CNC Turning Services for Custom Parts',
  '/':'Precision CNC Machining in China for Custom Parts',
  '/machined-parts/gallery/custom-billet-intake-manifold-manufacturer-and-automotive-performance-prototype-supplier/':'CNC machined intake-system components',
  '/machined-parts/gallery/custom-billet-aluminum-intake-manifold-manufacturer-and-automotive-prototype-supplier/':'Injector & fuel-rail intake manifolds: billet aluminum',
- '/machined-parts/gallery/precision-small-batch-cnc-milling-manufacturer-for-complex-aluminum-enclosures/':'Open CNC machined aluminum enclosures',
+ '/machined-parts/gallery/precision-small-batch-cnc-milling-manufacturer-for-complex-aluminum-enclosures/':'Custom CNC Machined Aluminum Enclosures with Open Tops',
  '/machined-parts/gallery/small-batch-cnc-machining-manufacturer-complex-aluminum-housings/':'Lid & gasket aluminum housings: sealing interfaces',
  '/about/':'About LZZ: CNC machining in Hangzhou',
  '/factory/quality/':'CNC part inspection & quality control',

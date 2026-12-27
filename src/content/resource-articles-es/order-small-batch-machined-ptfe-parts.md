@@ -22,7 +22,7 @@ En el mecanizado de PTFE en series cortas, buena parte del precio depende del ma
 
 El resto depende de las preparaciones y los apoyos. Las arandelas planas pueden fabricarse con un solo programa de torneado y una inspección sencilla. Una pieza con chavetero y un taladro bajo la banda de sellado requiere un apoyo a medida y un control por ambos lados. Más piezas permiten repartir el costo de preparación, pero de cada pieza en bruto comprada solo se puede obtener una cantidad limitada. Al solicitar una cotización de mecanizado de PTFE, da a todos los proveedores los mismos tamaños de lote para identificar qué supuesto explica cada variación del precio total o unitario.
 
-**Ejemplo ilustrativo, sin valor de cotización:** Con USD 144 por la pieza en bruto del grado especificado, USD 82 de preparación y USD 18 de mecanizado por unidad, ocho piezas cuestan USD 370, unos USD 46.25 cada una, sin contar transporte, impuestos ni cargos de inspección aparte. Si queda un sobrante identificado que permita repetir el pedido de ocho unidades con el mismo mecanizado e informe, ese pedido costará USD 82 más 8 × 18, es decir, USD 226. Si no hay un sobrante aprovechable, se vuelve a incluir el material en bruto en el precio.
+**Ejemplo ilustrativo, sin valor de cotización:** Con USD 144 por la pieza en bruto del grado especificado, USD 82 de preparación y USD 18 de mecanizado por unidad, ocho piezas cuestan USD 370, unos USD 46,25 cada una, sin contar transporte, impuestos ni cargos de inspección aparte. Si queda un sobrante identificado que permita repetir el pedido de ocho unidades con el mismo mecanizado e informe, ese pedido costará USD 82 más 8 × 18, es decir, USD 226. Si no hay un sobrante aprovechable, se vuelve a incluir el material en bruto en el precio.
 
 Las operaciones ajenas al ciclo de corte suelen explicar la diferencia entre dos cotizaciones de PTFE mecanizado en series cortas. La limpieza y el embalaje controlados tienen un costo que vale la pena asumir si las partículas pudieran llegar al flujo de proceso. Los controles ambientales y los calibres especiales suelen facturarse aparte. Si la compra depende de una parada programada, incluye en la cotización las fechas de presentación y aprobación de documentos. Junto a la fecha de finalización en el taller, indica el punto de envío y el tiempo de tránsito, porque la aduana y la inspección de recepción añaden días al calendario.
 
@@ -55,6 +55,8 @@ Los sólidos o las partículas abrasivas del fluido importan tanto como su compo
 | Controles de recepción y servicio | Estado de la pieza, criterios de ajuste, sellado o movimiento y responsables de revisarlos |
 
 Cada cambio de grado sustituye un riesgo por otro. Un grado con carga puede resistir mejor el desgaste y aun así requerir una comprobación de que la carga resiste el baño de limpieza. Quizá elijas PTFE virgen por las restricciones de formulación y después tengas que modificar la retención para soportar el esfuerzo. El informe debe enumerar las comprobaciones de la aplicación que quedarán a tu cargo. Si la aceptación depende de un ensayo externo, fija el método de laboratorio antes de pedir las piezas y reserva tiempo para revisar el resultado.
+
+En un casquillo de PTFE, una medición a temperatura ambiente no basta para evaluar la [deformación bajo carga sostenida](/resources/technical-guides/ptfe-part-fits-creep-and-seal-design/). Indica la carga y cuánto tiempo actúa.
 
 ## ¿Cómo se vincula la formulación del PTFE con las piezas entregadas?
 

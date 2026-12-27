@@ -104,7 +104,7 @@ Expect the specified revision, the actual dimensions in the required finished co
 
 ## Sources
 
-- [LZZ CNC: Custom OEM CNC turned fittings connectors and flanges manufacturer](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-turned-fittings-connectors-and-flanges-manufacturer/)
+- [LZZ Precision · Custom turned fittings, connectors and flanges](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-turned-fittings-connectors-and-flanges-manufacturer/)
 - [ASME: B16 Standards brochure, scope descriptions](https://www.asme.org/wwwasmeorg/media/resourcefiles/events/b16/b16_brochure-180323.pdf#page=5)
 - [LZZ CNC: Datums and hole position on circular machined parts](https://www.lzz-cnc.com/resources/technical-guides/datums-and-hole-position-on-circular-machined-parts/)
 - [LZZ CNC: CNC turning service](https://www.lzz-cnc.com/capabilities/cnc-turning-service/)

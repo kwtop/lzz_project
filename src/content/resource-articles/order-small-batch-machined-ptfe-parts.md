@@ -68,6 +68,8 @@ Solids or abrasive particles in the fluid count as much as its chemistry: the bo
 
 Any grade change trades one risk for another. A filled grade may wear better and still need a check that its filler survives the cleaning bath. Virgin PTFE may be chosen where formulation limits apply and then need a retention change to carry the load. The report should list the application checks you will own. If your acceptance depends on an outside test, fix the lab method before ordering the pieces and leave time to review the result.
 
+For a PTFE bushing, a room-temperature reading alone cannot settle a question about [deformation under sustained load](/resources/technical-guides/ptfe-part-fits-creep-and-seal-design/). Include the load and how long it acts.
+
 ## How do you trace the PTFE formulation to the delivered parts?
 
 Your quotation should carry the full stock description: producer or approved trade designation, filled or virgin, any agreed filler percentage range and the semi-finished form. A white chip or face doesn't prove virgin stock. What proves it is the purchased batch record plus the shop's link from remnant to job. If you have limits on additives, resin source or reprocessed content, give them to us before we buy the blanks.

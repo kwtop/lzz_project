@@ -104,6 +104,6 @@ Start with the actual alloy, stock condition and lot. If the order calls for tra
 
 ## Sources
 
-- [LZZ CNC: Custom OEM CNC turned fittings, connectors and flanges](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-turned-fittings-connectors-and-flanges-manufacturer/)
+- [LZZ Precision · Custom turned fittings, connectors and flanges](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-turned-fittings-connectors-and-flanges-manufacturer/)
 - [LZZ CNC: Choosing thread and seal requirements for machined fittings](https://www.lzz-cnc.com/resources/technical-guides/choosing-thread-and-seal-requirements-for-machined-fittings/)
 - [LZZ CNC: Copper and brass CNC machining](https://www.lzz-cnc.com/capabilities/copper-brass-cnc-parts/)

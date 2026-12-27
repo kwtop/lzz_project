@@ -1,0 +1,10 @@
+---
+import {buyerGuidance} from '../data/buyerGuidance';
+const passage = buyerGuidance[Astro.url.pathname];
+---
+{passage && <p class="buyer-guidance">{passage.map(piece => typeof piece === 'string' ? piece : <a href={piece.href}>{piece.label}</a>)}</p>}
+<style>
+ p.buyer-guidance {max-width:74ch;margin-block:1.15em;font-size:1rem;line-height:1.65;text-wrap:pretty}
+ p.buyer-guidance a {color:inherit;text-decoration:underline;text-decoration-color:var(--accent,#a64525);text-underline-offset:.2em}
+ p.buyer-guidance a:hover {color:#9e3c1f}
+</style>

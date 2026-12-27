@@ -76,6 +76,8 @@ Edges and acetal machining burrs need the same treatment. State where a lead-in 
 
 Where local finishing changes the geometry, the inspector needs to know which readings come after it; a polish pass can change a small feature or radius, so the drawing shows the final condition. If you approve by visual sample, write down its finish, light and viewing distance. Agree what your equipment and ours can measure, especially inside features, before you approve the first piece ([LZZ machined plastic service and inspection scope](https://www.lzz-cnc.com/capabilities/plastic-machined-parts/)). We inspect dimensions by CMM, which reaches open faces and bores well but not a burr hidden at a blind cross-hole.
 
+When [ordering acetal wear parts](/resources/ordering/order-machined-acetal-wear-parts/), mark the sliding surface on the drawing. A tool mark that is harmless on the back can matter on the loaded face.
+
 ## Does centerline porosity in acetal stock affect the part?
 
 Only if your finished part cuts into it where it matters. With some stock shapes and grades, acetal stock centerline porosity is more often detectable than with others. Your section view shows the finished part inside the proposed blank: on a rod, which bores or faces reach the center; on a plate, which recesses reach the layer the producer flags. Your supplier should say how it characterizes its stock and which inspection backs an appearance, seal or fluid requirement, and evidence from one grade or section size stays tied to that grade and size.

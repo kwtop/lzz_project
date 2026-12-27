@@ -81,6 +81,8 @@ The drawing package marks which dimensions came from measurement and which are e
 
 File control gets serious once two or three versions are circulating. The model and the drawing carry the same governing part number and approved revision. Write down which file wins in a conflict, and mark any extra drawing or report as reference only. The [LZZ RFQ checklist](https://www.lzz-cnc.com/resources/ordering/rfq-checklist/) shows how to tie the files to the revision, units and required inspection. Agree the stage at which the files are handed over.
 
+When [ordering a replacement from a worn sample](/resources/ordering/reproduce-obsolete-machined-parts-from-sample/), mark reconstructed dimensions separately from direct measurements. The buyer can then approve the intended fit before a blank is cut.
+
 ## Who owns the reconstructed requirements?
 
 You do, or whoever is authorized to approve design on your equipment. That person decides the working datums, the reverse engineered drawing tolerances and the permitted changes. We advise which surfaces can be held and checked and supply measured results. The toleranced drawing turns that discussion into a release instruction, and it shows who can approve a departure, which revision it affects and where the accepted test report is kept.

@@ -32,6 +32,8 @@ Los límites de recorrido establecidos por el diseñador definen qué zona del c
 
 El informe de ajuste debe indicar en qué puntos del recorrido se comprobó la holgura y qué representa el dispositivo. Si el banco apoya la carcasa de forma distinta a la brida real, registra esa condición junto al resultado. Anota los identificadores de los componentes, la temperatura especificada si la hay y los cambios realizados para la prueba. Un eje sustituto o un rodamiento provisional pueden facilitar el montaje de la muestra sin aclarar si encajarán los componentes de la lista de materiales definitiva.
 
+Si la mariposa se atasca solo al apretar los tornillos, compara la [alineación del conducto y del eje](/resources/technical-guides/design-throttle-housing-bore-shaft-and-flange/) antes y después del apriete. Anota las condiciones de montaje junto a las mediciones.
+
 ## ¿Cuándo debes autorizar el resto del lote?
 
 Si encargas carcasas de cuerpos de mariposa en series cortas, conviene dejar el resto en espera hasta que la primera pieza supere los controles que podrían cambiar el plano. Una muestra sin acabado basta para ver si cabe una llave de vaso junto al anclaje del actuador. Para aprobar un ajuste de rodamiento que depende del recubrimiento final necesitas la pieza recubierta. Acuerda quién aprobará las dimensiones finales del prototipo y cuándo se entregará el informe. Así sabremos qué trabajo podemos comenzar sin poner en riesgo todo el pedido.
@@ -94,6 +96,6 @@ Lo calibra la organización de control o ensayos designada por el responsable de
 
 ## Fuentes
 
-- [LZZ CNC: Fabricante de cuerpos de mariposa electrónicos a medida mecanizados por CNC y proveedor de prototipos de automoción](https://www.lzz-cnc.com/machined-parts/gallery/custom-cnc-machined-electronic-throttle-body-manufacturer-and-automotive-prototype-supplier/)
+- [LZZ Precision · Carcasas de cuerpo de mariposa mecanizadas por CNC](https://www.lzz-cnc.com/machined-parts/gallery/custom-cnc-machined-electronic-throttle-body-manufacturer-and-automotive-prototype-supplier/)
 - [LZZ CNC: Plano CNC de elementos críticos](https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/)
 - [Bosch Mobility: Válvula de mariposa electrónica](https://www.bosch-mobility.com/en/solutions/air-management/electronic-throttle-valve/)

@@ -42,6 +42,8 @@ El informe de dureza debe identificar el punto de ensayo y el lote. Una lectura 
 
 Cambiar el diámetro o el grado del material de partida puede afectar al mecanizado o al tratamiento. Si la pareja anterior se desgastó prematuramente, revisa el material y el estado del engranaje compañero y el lubricante antes de elegir un repuesto más duro. El diseñador necesita saber cómo ajusta y se comporta el material alternativo bajo las cargas previstas y en qué ensayos se basa esa evaluación. Guarda con los resultados de la prueba la identificación del material utilizado, el tratamiento y las condiciones del ensayo para no aprobar por error otro proceso.
 
+Si otro taller talla los dientes, indica las superficies de referencia y el sobremetal de rectificado en el [pedido de la preforma del engranaje](/resources/ordering/order-gears-made-to-drawing-or-from-a-sample/). Envía la misma revisión a ambos talleres.
+
 ## ¿Qué debe mostrar el informe de inspección del dentado terminado?
 
 El informe de inspección de un engranaje a medida debe explicar cómo se verificó la precisión exigida en los dientes ya acabados. Según la [ISO 1328-1](https://www.iso.org/standard/45309.html), la clasificación de los flancos de engranajes cilíndricos de evolvente contempla desviaciones especificadas para cada engranaje individual, entre ellas las de perfil, hélice y paso que correspondan. No se puede trasladar una clase de ese sistema a la ISO 17485 como si ambas normas midieran las mismas características. Indica en el plano la norma, la edición, la clase y las características aplicables al engranaje.

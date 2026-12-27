@@ -20,7 +20,7 @@ Para mecanizar una serie corta de piezas de plástico, el taller puede tener que
 
 Los accesorios de montaje también pueden explicar diferencias entre dos precios. Un inserto entregado suelto y uno instalado en una posición definida y verificado tras el montaje son partidas distintas. Si quieres los insertos instalados, indica a quien prepara la cotización el tipo de inserto, su posición y el resultado que esperas ver en el informe. Un cambio de inserto después de cotizar puede obligar a modificar tanto el agujero como el útil de instalación.
 
-**Ejemplo ilustrativo, sin valor de cotización:** Con USD 110 de preparación y USD 26 por guía, tres guías cuestan USD 188 y doce cuestan USD 422, unos USD 35.17 por unidad en la serie mayor. En ambas cantidades se usan el mismo material, acabado, herramientas e inspección, y se excluyen el transporte y los impuestos. Gastas USD 234 más para obtener las nueve guías adicionales. Si es probable que la prueba de ajuste obligue a modificar el plano, el menor precio unitario servirá de poco si hay que volver a fabricarlas todas.
+**Ejemplo ilustrativo, sin valor de cotización:** Con USD 110 de preparación y USD 26 por guía, tres guías cuestan USD 188 y doce cuestan USD 422, unos USD 35,17 por unidad en la serie mayor. En ambas cantidades se usan el mismo material, acabado, herramientas e inspección, y se excluyen el transporte y los impuestos. Gastas USD 234 más para obtener las nueve guías adicionales. Si es probable que la prueba de ajuste obligue a modificar el plano, el menor precio unitario servirá de poco si hay que volver a fabricarlas todas.
 
 | Qué cubre la cotización | Qué incluir en la solicitud |
 | --- | --- |

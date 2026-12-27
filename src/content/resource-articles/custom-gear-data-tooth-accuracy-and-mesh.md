@@ -3,8 +3,8 @@ sourceId: "G31-A2"
 category: "technical-guides"
 slug: "custom-gear-data-tooth-accuracy-and-mesh"
 title: "Custom gear data, tooth accuracy and mesh inspection"
-seoTitle: "Gear Module, Tooth Accuracy and Mesh Inspection"
-description: "Specify module, tooth count, pressure angle, mounting fit and the tooth accuracy standard. Define backlash and contact checks with the gear's actual mate."
+seoTitle: "Gear Module and Tooth Count: Pitch Diameter and Mesh"
+description: "A module 2 spur gear with 20 teeth has a 40 mm reference diameter. See what the gear drawing needs for tooth accuracy, backlash and mesh inspection."
 published: "2026-12-07"
 image: {"id":"g31-a2-cover","src":"/media/source-details/gear-cylindrical-examples-1200.webp","srcset":"/media/source-details/gear-cylindrical-examples-480.webp 480w, /media/source-details/gear-cylindrical-examples-800.webp 800w, /media/source-details/gear-cylindrical-examples-1200.webp 1080w","width":1080,"height":1440,"alt":"Large cylindrical gears with machined bores and visible teeth in a workshop","caption":"Cylindrical gear forms from the LZZ parts archive. The gear drawing and inspection report identify the tooth geometry and accuracy for each order.","origin":"original-photo"}
 sources: ["https://www.iso.org/standard/84949.html","https://www.iso.org/standard/45309.html","https://www.iso.org/standard/33094.html"]
@@ -53,6 +53,8 @@ If your gear heat treatment requirements include case hardening, specify the gra
 The hardness report should identify the test location and lot. A reading at an accessible hub surface does not, on its own, document the active flank or core. If a coupon stands in for the gear, the treatment provider needs to show how it represents the part and lot. Your drawing or test instructions should also say where a test mark is allowed, so you don't get a report at the cost of damaging a working surface.
 
 A different stock diameter or grade can change how the shop cuts or treats the part. If the old pair wore early, review the mate's material and condition and the lubricant before choosing a harder replacement. Your designer needs to see how the substitute fits and behaves under the intended loads, and which tests support it. For a trial, keep the actual stock, treatment, and test conditions with the results so you don't release a different route by mistake.
+
+If another shop cuts the teeth, put the locating surfaces and any grinding allowance on the [gear blank order](/resources/ordering/order-gears-made-to-drawing-or-from-a-sample/). Send the same revision to both shops.
 
 ## What should the finished tooth inspection report show?
 

@@ -46,6 +46,8 @@ Distingue en el plan de inspección entre la geometría de la cara en estado lib
 
 Cuando el proyecto requiera una prueba de estanqueidad o de presión con la unión montada, su plano o procedimiento aplicable debe definir el montaje de ensayo, el fluido de prueba, las condiciones y los límites de aceptación. El informe identifica la pieza complementaria, la junta, las fijaciones, el acabado y la configuración reales para vincular el resultado a la unión ensayada. El informe dimensional sirve para comprobar lo que se fabricó. Una prueba de la unión montada requiere sus propios resultados.
 
+Si la brida debe quedar plana después del recubrimiento, incluye el acabado y los puntos de apoyo en las [condiciones de compra de la brida](/resources/ordering/order-custom-machined-flanges-from-a-controlled-drawing/). Ambos datos permiten repetir el control en recepción.
+
 ## ¿Qué ajustes de la brida se comprueban después del recubrimiento o del anodizado?
 
 Un agujero de paso puede quedar recubierto si el tratamiento es apto para el servicio y conserva la holgura con las fijaciones. El plano de enmascarado durante el anodizado de la brida debe identificar el agujero de centrado, el asiento del tornillo o la cara de junta donde se requiera protección. Una superficie conductora quizá deba quedar desnuda. Nuestra [guía de enmascarado para anodizar aluminio](https://www.lzz-cnc.com/resources/technical-guides/which-aluminum-features-need-masking-before-anodizing/) explica por qué hay que acotar o delimitar el tratamiento en el chaflán, el hombro o el agujero que lo interseca. Una máscara puede conservar el diámetro del agujero y dejar un borde elevado que invada la cara de asiento. El diseño debe prever cómo proteger el área sin recubrir, sobre todo donde se acumule humedad.
@@ -103,4 +105,4 @@ Sí, si la separación mejora el acceso de la herramienta o del utillaje o permi
 - [ASME · Directrices PCC-1 para el montaje de uniones embridadas atornilladas que contienen presión](https://www.asme.org/codes-standards/find-codes-standards/pressure-boundary-bolted-flange-joint-assembly)
 - [LZZ CNC · Qué zonas de una pieza de aluminio conviene enmascarar antes de anodizar](https://www.lzz-cnc.com/resources/technical-guides/which-aluminum-features-need-masking-before-anodizing/)
 - [LZZ CNC · Servicio de torneado CNC](https://www.lzz-cnc.com/capabilities/cnc-turning-service/)
-- [LZZ CNC · Racores, conectores y bridas torneados por CNC a medida](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-turned-fittings-connectors-and-flanges-manufacturer/)
+- [LZZ Precision · Racores, conectores y bridas torneados a medida](https://www.lzz-cnc.com/machined-parts/gallery/custom-oem-cnc-turned-fittings-connectors-and-flanges-manufacturer/)

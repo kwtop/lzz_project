@@ -4,6 +4,7 @@ import ImmersiveInnerHero from './ImmersiveInnerHero.astro';
 import AboutRedesignClosing from './AboutRedesignClosing.astro';
 import PentaVisual from './PentaVisual.astro';
 import {siteImage} from '../data/siteImages';
+import {workshopPhoto,workshopCover} from '../data/workshopViews';
 import '../styles/about-approved.css';
 import '../styles/about-constitution.css';
 import '../styles/content-image-led.css';
@@ -17,14 +18,14 @@ const stages=[
 const stageImages=[
  siteImage('home-drawing-review'),
  siteImage('guide-quotations'),
- siteImage('guide-sample-approval'),
- siteImage('home-inspection'),
- siteImage('guide-packing'),
+ workshopPhoto('turn-mill-parts'),
+ workshopPhoto('cmm-room'),
+ workshopPhoto('shipment-2022-prepared-load'),
 ];
 ---
 <Layout title="How we work: drawing review to CNC parts delivery" description="Follow LZZ's order process: drawing review, quotation, sample approval, production, inspection, packing and delivery responsibilities." cta={false}>
  <article class="ar-page ar-workflow rd-wrap rd-page">
-  <ImmersiveInnerHero title="From drawing review to finished parts" secondaryHref="#quotation-scope" secondaryLabel="Explore the five stages"/>
+  <ImmersiveInnerHero image={workshopCover('floor')} title="From drawing review to finished parts" secondaryHref="#quotation-scope" secondaryLabel="Explore the five stages"/>
   <div class="ar-process-journey"><div class="ar-process-inner">
    <section class="ar-process-opening" data-core-section="Order basis and five stages">
     <dl class="ar-order-basis" id="ww-before-title"><div><dt>Minimum order</dt><dd>From 1 piece</dd></div><div><dt>Production</dt><dd>7–14 business days<p>Timing starts once we confirm your drawing and order. It includes finishing, but not shipping time.</p></dd></div><div><dt>Payment &amp; samples</dt><dd>Set out in your quote<a href="#commercial-terms">See charges and payment terms</a></dd></div></dl>

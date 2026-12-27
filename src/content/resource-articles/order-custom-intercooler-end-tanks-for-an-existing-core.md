@@ -106,6 +106,6 @@ A complete report covers the built configuration and the checks you ordered for 
 
 ## Sources
 
-- [LZZ CNC: Custom automotive performance parts manufacturer and aluminum intercooler prototype supplier](https://www.lzz-cnc.com/machined-parts/gallery/custom-automotive-performance-parts-manufacturer-and-aluminum-intercooler-prototype-supplier/)
+- [LZZ Precision · Aluminum intercooler prototypes](https://www.lzz-cnc.com/machined-parts/gallery/custom-automotive-performance-parts-manufacturer-and-aluminum-intercooler-prototype-supplier/)
 - [LZZ CNC: Critical features CNC drawing](https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/)
 - [Garrett Motion: Turbo system optimization](https://www.garrettmotion.com/racing-and-performance/choosing-a-turbocharger/turbo-system-optimization/)

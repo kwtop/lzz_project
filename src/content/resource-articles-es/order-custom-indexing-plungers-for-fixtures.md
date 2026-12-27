@@ -30,7 +30,7 @@ Si encargas un posicionador de muelle para un utillaje existente, usa el hombro 
 
 Un pasador desgastado nos da pistas para reconstruir el plano. El inspector mide el asiento y el orificio de acoplamiento en el utillaje previsto, incluidos la profundidad útil, el chaflán y cualquier control de redondez exigido por el diseño. Evita tomar como medidas nominales del repuesto las de un pasador acortado por el desgaste o doblado, o las de un buje agrandado por el uso. Si tienes las cotas aprobadas, compara la muestra con ellas y deja que el ingeniero de utillajes decida qué restaurar o revisar.
 
-**Ejemplo.** La cara más próxima de la pieza de acoplamiento está a 3.0 mm del hombro asentado. El pasador sobresale 7.0 mm al extenderse, lo que deja 7.0 − 3.0 = 4.0 mm de solapamiento axial nominal si el orificio tiene profundidad suficiente. Retraído sobresale 1.0 mm, por lo que la holgura nominal con la pieza móvil es de 3.0 − 1.0 = 2.0 mm. Son valores geométricos preliminares. La comprobación real aún debe tener en cuenta la entrada, la profundidad efectiva del orificio, las tolerancias y el movimiento.
+**Ejemplo.** La cara más próxima de la pieza de acoplamiento está a 3,0 mm del hombro asentado. El pasador sobresale 7,0 mm al extenderse, lo que deja 7,0 − 3,0 = 4,0 mm de solapamiento axial nominal si el orificio tiene profundidad suficiente. Retraído sobresale 1,0 mm, por lo que la holgura nominal con la pieza móvil es de 3,0 − 1,0 = 2,0 mm. Son valores geométricos preliminares. La comprobación real aún debe tener en cuenta la entrada, la profundidad efectiva del orificio, las tolerancias y el movimiento.
 
 La adaptación debe funcionar con la máquina en movimiento, además de con el carro descargado en un banco. Si el carro puede inclinarse bajo el peso de una pieza o pasar por varios orificios de posicionamiento, comprueba las posiciones extremas y cualquier orificio con profundidad o chaflán diferentes. Incluye en la prueba la arandela, el tope y el ajuste reales y la empuñadura instalada, con espacio para tirar de ella junto a paneles o herramientas. Si la prueba exige otro buje o empuñadura, describe el cambio en la revisión antes de mecanizar el siguiente lote.
 
@@ -94,6 +94,6 @@ Lo determina la lista de piezas acordada, que incluye pasador, cuerpo, muelle, e
 
 ## Fuentes
 
-- [LZZ CNC: Fabricante de posicionadores de muelle de precisión de acero inoxidable y proveedor de pasadores de bloqueo con muelle](https://www.lzz-cnc.com/machined-parts/gallery/precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier/)
+- [LZZ Precision · Posicionadores de muelle y pasadores de bloqueo](https://www.lzz-cnc.com/machined-parts/gallery/precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier/)
 - [LZZ CNC: Lista de comprobación de materiales y acabados](https://www.lzz-cnc.com/resources/technical-guides/material-and-finish-checklist/)
 - [LZZ CNC: Qué tener en cuenta al pedir un posicionador de muelle a medida](https://www.lzz-cnc.com/resources/technical-guides/what-matters-when-ordering-a-custom-indexing-plunger/)

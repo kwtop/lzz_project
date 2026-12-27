@@ -15,7 +15,7 @@ export type CapabilityDecisionGuide = {
 export const capabilityDecisions:Record<string,CapabilityDecisionGuide>={
  'cnc-milling-service':{
   lead:"We mill pockets, mounting faces and hole patterns in custom housings and brackets, using the assembly datums to locate them.",
-  description:'CNC milling for housings, brackets and pocketed parts. Understand tool access, internal radii and multiple setups, with material and inspection requirements.',
+  description:'Custom CNC milling services in China for housings, brackets and pocketed parts. Plan corner radii, tool access and inspection from your drawing.',
   heading:'How your part shape guides milling',
   intro:"Mating surfaces tell us where to locate the part and which faces need to stay accessible.",
   featureIntro:"Deep pockets and small corner radii affect the tools we can use. With thin walls, we also plan where to support the workpiece during CNC milling.",
@@ -43,7 +43,7 @@ export const capabilityDecisions:Record<string,CapabilityDecisionGuide>={
  },
  'cnc-turning-service':{
   lead:"We turn shafts, sleeves and fittings around a shared axis, with secondary milling for features such as flats, slots and cross-holes.",
-  description:'CNC turning for shafts, sleeves and fittings. Understand shared-axis geometry, deep bores, slender parts and secondary milling before preparing your drawing.',
+  description:'CNC turning services for shafts, bushings and fittings in Hangzhou, China. Review deep bores, shoulders and cross-holes before requesting a quote.',
   heading:'Choose the route around the axis',
   intro:'Tool reach and support decide which features we can cut in one setup.',
   featureIntro:"A shared axis ties fitted diameters, shoulders and bores to the same assembly reference.",
@@ -57,7 +57,7 @@ export const capabilityDecisions:Record<string,CapabilityDecisionGuide>={
  },
  '5-axis-cnc-machining':{
   lead:`LZZ operates ${manufacturingCapacity.fiveAxisMachines} five-axis machines in Hangzhou for multi-face components, angled features and curved geometries, from prototypes to small production runs.`,
-  description:`5-axis CNC machining at LZZ in Hangzhou: ${manufacturingCapacity.fiveAxisMachines} machines, workshop and finished-part records, and ${manufacturingCapacity.criticalFeatureTolerance} on reviewed critical features, subject to part evaluation.`,
+  description:`5-axis CNC machining in Hangzhou, China. We use ${manufacturingCapacity.fiveAxisMachines} machines for complex parts. Tolerances and inspection depend on the feature and setup.`,
   heading:'When changing the tool direction helps',
   intro:"Setups differ in tool reach, clearance and how well they carry datums from face to face.",
   featureIntro:'In five-axis machining, we choose between indexed positioning and simultaneous motion based on how the cutter must approach each surface.',
@@ -70,8 +70,8 @@ export const capabilityDecisions:Record<string,CapabilityDecisionGuide>={
   links:[{title:'CNC milling and additional setups',href:'/capabilities/cnc-milling-service/'},{title:'Aluminum parts and finishing',href:'/capabilities/aluminum-cnc-parts/'},{title:'Stainless material requirements',href:'/capabilities/stainless-steel-cnc-parts/'}],
  },
  'casting-machining':{
-  lead:"On cast housings and pump bodies, we machine the bores, seal seats and mounting faces to size while leaving the rest of the casting intact.",
-  description:'Finish machining for cast housings and pump bodies. Understand cast surfaces, machining allowance, locating datums and finished interfaces before quotation.',
+  lead:"We machine bores, seal seats and mounting faces on cast housings and pump bodies, leaving the other surfaces as cast. We can work with castings you supply after reviewing the blanks and drawings.",
+  description:'Finish machining for customer-supplied castings in Hangzhou, China. Send blank and part drawings for a review of bore fits, stock allowance and inspection.',
   heading:'Decide which surfaces need machining',
   intro:'Accepting the raw casting and checking the finished part are two different steps.',
   featureIntro:'Where the drawing allows, we leave ribs and outer surfaces as cast and machine only fitted interfaces.',
@@ -112,8 +112,8 @@ export const capabilityDecisions:Record<string,CapabilityDecisionGuide>={
   links:[{title:'CNC turning for connectors and fittings',href:'/capabilities/cnc-turning-service/'},{title:'CNC milling for blocks and passages',href:'/capabilities/cnc-milling-service/'}],
  },
  'plastic-machined-parts':{
-  lead:"We machine guides, insulators and housings from solid polymer stock without the need for a mold.",
-  description:'CNC machining for plastic guides, insulators and housings. Review polymer selection, loads, temperature, moisture and dimensional acceptance for your part.',
+  lead:"We mill and turn plastic guides, bushings, insulators and housings from solid stock in Hangzhou. No mold is needed for a prototype or a short run.",
+  description:'Plastic CNC machining in China for custom guides, bushings, housings and insulators. Compare PEEK and PTFE fits, working loads and inspection conditions.',
   heading:'Choose the polymer for the working conditions',
   intro:'Several polymers may machine to the same shape but behave differently in the assembly. Start with the job the part must do.',
   featureIntro:"We review mating surfaces and fits for the loads and environment the plastic part will see in service.",

@@ -1,0 +1,15 @@
+/* Leave room for both the machines and the translated heading on narrow screens. */
+@media (max-width:767px) {
+ body.redesign-site main#main :is(.fx-page,.ar-profile,.ar-overview) .ii-hero {
+  background:#121916;
+  padding-top:clamp(290px,39svh,352px);
+  min-height:min(760px,100svh);
+ }
+ body.redesign-site main#main :is(.fx-page,.ar-profile,.ar-overview) .ii-hero .ii-media {
+  height:clamp(346px,48svh,425px);
+  mask-image:linear-gradient(black 72%,transparent);
+ }
+ body.redesign-site main#main :is(.fx-page,.ar-profile,.ar-overview) .ii-hero::before {
+  background:linear-gradient(180deg,#101814e0 0,#10181499 122px,transparent 177px,transparent 235px,#121916b3 clamp(300px,40svh,360px),#121916 clamp(348px,48svh,425px));
+ }
+}

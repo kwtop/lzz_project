@@ -98,7 +98,7 @@ The priority is the working diameter and usable length, the sliding band, and th
 
 ## Sources
 
-- [LZZ CNC: Precision stainless steel indexing plunger manufacturer and spring loaded locking pin supplier](https://www.lzz-cnc.com/machined-parts/gallery/precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier/)
+- [LZZ Precision · Spring-loaded indexing plungers and locking pins](https://www.lzz-cnc.com/machined-parts/gallery/precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier/)
 - [JW Winco: GN 817 indexing plungers, dimensions and spring loads](https://live-catalog.jwwinco.com/pdf/winco/US/817.pdf?dispositiontype=attachment)
 - [Elesa+Ganter: GN 823 indexing plungers](https://www.elesa-ganter.com/siteassets/PDF/EN/GN%20823.pdf)
 - [Outokumpu: Supra range datasheet](https://otke-cdn.outokumpu.com/-/media/files/products/supra/outokumpu-supra-range-datasheet.pdf?modified=20251117111951&revision=7a909396-d1f3-4d36-9c1c-99606be41fd2#page=2)

@@ -2,7 +2,7 @@
 
 <div id="section-1" style="scroll-margin-top:120px"></div>
 
-La tapa encaja en el prototipo de la carcasa. ¿Encajará en las piezas del lote siguiente? Con un lote piloto se comprueba si el taller puede reproducir ese ajuste con el material, los útiles y el acabado previstos para los pedidos sucesivos. Si el diseño de la tapa sigue cambiando, autorice solo la primera carcasa e indique en qué operación debe detenerse el trabajo. Tanto para el lote piloto CNC como para los pedidos posteriores, incluya en la cotización la revisión del plano, la cantidad, el estado de entrega y el punto de aprobación. Separe los costes iniciales de los recurrentes. Asigne un registro de inspección a cada referencia y acuerde cómo identificar e inmovilizar un lote sospechoso en recepción.
+La tapa encaja en el prototipo de la carcasa. ¿Encajará en las piezas del lote siguiente? Con un lote piloto se comprueba si el taller puede reproducir ese ajuste con el material, los útiles y el acabado previstos para los pedidos sucesivos. Si el diseño de la tapa sigue cambiando, autorice solo la primera carcasa e indique en qué operación debe detenerse el trabajo. Tanto para el lote piloto CNC como para los pedidos posteriores, incluya en la cotización la revisión del plano, la cantidad, el estado de entrega y el punto de aprobación. Separe los costos iniciales de los recurrentes. Asigne un registro de inspección a cada referencia y acuerde cómo identificar e inmovilizar un lote sospechoso en recepción.
 
 <div id="batch-comparison" style="scroll-margin-top:120px"></div>
 
@@ -34,20 +34,20 @@ Si otro centro se encarga del acabado o de los ensayos, la cotización debe indi
 
 ## Cuánto se ahorra por pieza al ampliar el lote
 
-Una cotización de mecanizado CNC en serie corta puede repartir entre las piezas el coste de programación, las mordazas especiales y los archivos de inspección de la primera pieza, o desglosarlo aparte. Pregunte qué gastos se repiten. Aunque reutilice el programa, el taller puede tener que preparar la máquina en cada serie. El material, el mecanizado, la manipulación y el tratamiento suman costes por pieza. La inspección depende del muestreo y de los informes de cada lote.
+Una cotización de mecanizado CNC en serie corta puede repartir entre las piezas el costo de programación, las mordazas especiales y los archivos de inspección de la primera pieza, o desglosarlo aparte. Pregunte qué gastos se repiten. Aunque reutilice el programa, el taller puede tener que preparar la máquina en cada serie. El material, el mecanizado, la manipulación y el tratamiento suman costos por pieza. La inspección depende del muestreo y de los informes de cada lote.
 
-**Ejemplo con el mismo material y plan de inspección.** Supongamos un coste de preparación de USD 320 y un precio de USD 22 por pieza terminada. Las cifras son ilustrativas y excluyen transporte e impuestos. LZZ cotiza cada trabajo por separado.
+**Ejemplo con el mismo material y plan de inspección.** Supongamos un costo de preparación de USD 320 y un precio de USD 22 por pieza terminada. Las cifras son ilustrativas y excluyen transporte e impuestos. LZZ cotiza cada trabajo por separado.
 
-| Piezas pedidas | Preparación por pieza | Coste total | Coste por pieza terminada |
+| Piezas pedidas | Preparación por pieza | Costo total | Costo por pieza terminada |
 | --- | --- | --- | --- |
 | 10 | USD 32 | USD 540 | USD 54 |
-| 40 | USD 8 | USD 1,200 | USD 30 |
+| 40 | USD 8 | USD 1200 | USD 30 |
 
 La preparación baja USD 24 por pieza. Pero si solo puede utilizar 10 unidades de esta revisión, pedir 40 supone invertir USD 660 más en piezas que quizá haya que retocar o desechar. Pida precios para las cantidades reales del primer pedido y de los siguientes antes de elegir el útil.
 
-Compare también el coste por pieza aprovechable. Si las otras 30 unidades quedan obsoletas y carecen de valor residual, el pedido de USD 1,200 sale en la práctica a USD 120 por cada una de las 10 piezas utilizables. El cálculo cambia si el taller puede adaptar las sobrantes a la revisión siguiente. Pida una estimación del retrabajo antes de contar esas piezas como existencias disponibles.
+Compare también el costo por pieza aprovechable. Si las otras 30 unidades quedan obsoletas y carecen de valor residual, el pedido de USD 1200 sale en la práctica a USD 120 por cada una de las 10 piezas utilizables. El cálculo cambia si el taller puede adaptar las sobrantes a la revisión siguiente. Pida una estimación del retrabajo antes de contar esas piezas como existencias disponibles.
 
-Un útil específico puede acortar el tiempo de carga en series posteriores. ¿Quién lo paga, a quién pertenece y quién lo guarda entre pedidos? Si en el plano siguiente cambia de posición una cara de apoyo, quizá haga falta otro útil aunque el taller pueda adaptar el programa. Nuestra [guía de costes del mecanizado CNC](https://www.lzz-cnc.com/es/recursos/pedidos/factores-de-coste-del-mecanizado/) explica cómo influyen en el precio el material de partida y la sujeción.
+Un útil específico puede acortar el tiempo de carga en series posteriores. ¿Quién lo paga, a quién pertenece y quién lo guarda entre pedidos? Si en el plano siguiente cambia de posición una cara de apoyo, quizá haga falta otro útil aunque el taller pueda adaptar el programa. Nuestra [guía de costos del mecanizado CNC](https://www.lzz-cnc.com/es/recursos/pedidos/factores-de-coste-del-mecanizado/) explica cómo influyen en el precio el material de partida y la sujeción.
 
 Incluya el embalaje, el transporte y los registros que necesita el equipo de recepción. Documentar las medidas de cada pieza supone más trabajo que hacerlo solo para la primera. Nuestra [guía para comparar cotizaciones](https://www.lzz-cnc.com/es/recursos/pedidos/comparar-cotizaciones-cnc/) ayuda a contrastar ambas ofertas con la misma revisión y los mismos criterios de aceptación.
 
@@ -109,7 +109,7 @@ Pregunte cuántas piezas en bruto siguen sin mecanizar, cuántas piezas están a
 | --- | --- |
 | Pedidos independientes | Confirmar revisión, cantidad, precio y fecha en cada pedido. |
 | Un lote con entregas escalonadas | Indicar el total autorizado para fabricación y la cantidad y fecha de cada envío. |
-| Pedido abierto o previsión | Detallar las órdenes en firme, el material reservado, los compromisos de utillaje y los costes de cancelación. |
+| Pedido abierto o previsión | Detallar las órdenes en firme, el material reservado, los compromisos de utillaje y los costos de cancelación. |
 
 En [LZZ](https://www.lzz-cnc.com/es/empresa/como-trabajamos/) estimamos un plazo de producción de 7–14 días laborables tras confirmar el plano y el pedido. Incluye el acabado y excluye el transporte. Sume el tiempo de espera para aprobar la muestra. El pedido anterior no reserva máquina, turno de acabado ni transporte para el siguiente. Confirme con el proveedor la fecha de cada entrega.
 
@@ -125,7 +125,7 @@ Localice la hora de mecanizado, la herramienta y el útil de la pieza sospechosa
 
 Para facilitar la investigación, comunique al proveedor la cantidad afectada y envíe fotos de las marcas de identificación, el problema y el montaje de medición. Un primer plano de una arista dañada ayuda al taller a evaluar el defecto. Otra vista que muestre dónde se encuentra esa arista en la carcasa puede indicar al inspector qué superficie de acoplamiento debe comprobar.
 
-Las opciones incluyen revisar y clasificar todas las piezas, autorizar un retrabajo, sustituir las unidades afectadas o aceptarlas mediante una concesión firmada que precise las unidades y condiciones cubiertas. Tras el retrabajo, vuelva a comprobar la característica y las superficies próximas que la operación pueda afectar. Consulte nuestro [procedimiento de pedidos e incidencias](https://www.lzz-cnc.com/es/empresa/como-trabajamos/) para acordar la documentación, las autorizaciones y los costes de envío o sustitución. Revise en el pedido quién asume el retrabajo, los portes de devolución o el reembolso. Si el montaje no puede esperar, documente una entrega parcial y envíe solo las piezas aceptadas. Mantenga el resto identificado y separado.
+Las opciones incluyen revisar y clasificar todas las piezas, autorizar un retrabajo, sustituir las unidades afectadas o aceptarlas mediante una concesión firmada que precise las unidades y condiciones cubiertas. Tras el retrabajo, vuelva a comprobar la característica y las superficies próximas que la operación pueda afectar. Consulte nuestro [procedimiento de pedidos e incidencias](https://www.lzz-cnc.com/es/empresa/como-trabajamos/) para acordar la documentación, las autorizaciones y los costos de envío o sustitución. Revise en el pedido quién asume el retrabajo, los portes de devolución o el reembolso. Si el montaje no puede esperar, documente una entrega parcial y envíe solo las piezas aceptadas. Mantenga el resto identificado y separado.
 
 <div id="section-5" style="scroll-margin-top:120px"></div>
 
@@ -139,7 +139,7 @@ Sí. Indique por separado la cantidad del lote piloto y la demanda prevista, y e
 
 ### ¿Conviene comprar más para bajar el precio unitario?
 
-Solo si prevé utilizar las piezas adicionales con la misma revisión y los mismos requisitos de inspección. En el ejemplo, al pedir 40 piezas cada una cuesta USD 30, frente a USD 54 al pedir 10. Si cambia la pieza de acoplamiento, compare el desembolso total y el coste de modificar las unidades sobrantes antes de comprometerse.
+Solo si prevé utilizar las piezas adicionales con la misma revisión y los mismos requisitos de inspección. En el ejemplo, al pedir 40 piezas cada una cuesta USD 30, frente a USD 54 al pedir 10. Si cambia la pieza de acoplamiento, compare el desembolso total y el costo de modificar las unidades sobrantes antes de comprometerse.
 
 ### ¿Se pueden incluir distintas piezas en una orden de compra?
 
@@ -160,7 +160,7 @@ Inmovilice el lote afectado, registre la discrepancia y compare la medida con lo
 - [LZZ Precision: carcasas CNC para lotes piloto](https://www.lzz-cnc.com/es/piezas/galeria/carcasas-para-lotes-piloto/)
 - [LZZ Precision: condiciones de medición en plásticos mecanizados](https://www.lzz-cnc.com/es/recursos/guias-tecnicas/condiciones-de-medicion-en-plasticos/)
 - [LZZ Precision: lotes de piezas metálicas mecanizadas](https://www.lzz-cnc.com/es/piezas/ejemplos-de-mecanizado/lotes-de-piezas-metalicas/)
-- [LZZ Precision: factores de coste del mecanizado CNC](https://www.lzz-cnc.com/es/recursos/pedidos/factores-de-coste-del-mecanizado/)
+- [LZZ Precision: factores de costo del mecanizado CNC](https://www.lzz-cnc.com/es/recursos/pedidos/factores-de-coste-del-mecanizado/)
 - [LZZ Precision: comparar cotizaciones de mecanizado CNC de China](https://www.lzz-cnc.com/es/recursos/pedidos/comparar-cotizaciones-cnc/)
 - [LZZ Precision: datos para solicitar cotización de mecanizado CNC](https://www.lzz-cnc.com/es/recursos/pedidos/lista-de-datos-para-cotizar/)
 - [LZZ Precision: embalaje y envío de piezas CNC](https://www.lzz-cnc.com/es/recursos/pedidos/lista-de-envio-de-piezas/)

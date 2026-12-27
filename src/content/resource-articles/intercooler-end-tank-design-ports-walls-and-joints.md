@@ -3,8 +3,8 @@ sourceId: "G28-A2"
 category: "technical-guides"
 slug: "intercooler-end-tank-design-ports-walls-and-joints"
 title: "Intercooler end tank design for ports, walls and joints"
-seoTitle: "Design Intercooler End Tank Ports, Walls and Joints"
-description: "Specify end tank connections, mounting and alloy. Compare billet and fabricated routes and verify flow surfaces and finished dimensions after joining."
+seoTitle: "Intercooler End Tank Design: Ports, Walls and Weld Access"
+description: "A port 140 mm from its pivot shifts about 2.4 mm with a 1° rotation. Compare billet and fabricated tanks, wall thickness and clearance for welding."
 published: "2026-12-03"
 image: {"id": "g28-a2-cover", "src": "/media/source-details/intercooler-original-1200.webp", "width": 1200, "height": 1600, "alt": "Aluminum intercooler with a finned core, joined end tanks and two threaded bosses", "caption": "Intercooler assembly from the LZZ reference gallery, showing a finned core and tank interfaces.", "origin": "original-photo", "srcset": "/media/source-details/intercooler-original-480.webp 480w, /media/source-details/intercooler-original-800.webp 800w, /media/source-details/intercooler-original-1200.webp 1200w"}
 sources: ["https://www.garrettmotion.com/racing-and-performance/choosing-a-turbocharger/turbo-system-optimization/", "https://www.aluminum.org/sites/default/files/2021-09/DesigningAluminumStructuresFAQs20201012_0.pdf#page=3"]
@@ -30,9 +30,13 @@ We'd start with a repeatable core face and edge to locate the tank, then use a l
 
 **Example:** If the port end is 140 mm from the rotation point along its nominal axis, a 1.0° turn in the plane of the layout moves that end laterally by 140 mm × sin(1.0°), about 2.4 mm. That's a fit calculation. It doesn't include position or length tolerances, pipe stiffness or mount constraints, and it is not a pressure-drop result. Compare the shift with the room the installed hose and bracket have, not just the radius on the drawing.
 
+<figure class="fit-example"><img src="/media/drawing-notes/port-clock.svg" width="720" height="292" loading="lazy" decoding="async" alt="A port axis rotates about a fixed point. The outlet shifts sideways at the end of the 140 mm reach."><figcaption>A rotation of 1° over 140 mm moves the port end about 2.4 mm sideways. The angle is enlarged for clarity.</figcaption></figure>
+
 Brackets, fasteners and isolators determine where the cooler settles in service. Your model needs the intercooler mounting interface dimensions: pad heights, hole locations, installation direction and clearances during the allowed motion. [Garrett Motion's charge air cooler design notes](https://www.garrettmotion.com/racing-and-performance/choosing-a-turbocharger/turbo-system-optimization/) describe rubber isolation in air-to-air installations to accommodate vibration and thermal expansion. If your design uses it, the inspector needs the installed support condition so the port isn't signed off in a rigid fixture that places it somewhere else.
 
 We can use a trial fixture if it reproduces your specified hard points and leaves access to the face and end of the port. Its drawing needs to say what it represents and where an on-vehicle clearance check still applies. For a port that is finish machined after joining, the final inspection report should give the reading after that operation, with the mount condition identified. The angle before finish helps diagnose a shift; it's the final reading that shows where the pipe will sit.
+
+When [ordering end tanks for an existing intercooler core](/resources/ordering/order-custom-intercooler-end-tanks-for-an-existing-core/), dimension both ports from the same mounting points used on the vehicle. Include the space needed to tighten each clamp.
 
 ## Which alloy and temper go on the parts list?
 
@@ -106,7 +110,7 @@ Fabrication is the better candidate when a cutter or gauge can't reach an essent
 
 ## Sources
 
-- [LZZ CNC: Custom automotive performance parts manufacturer and aluminum intercooler prototype supplier](https://www.lzz-cnc.com/machined-parts/gallery/custom-automotive-performance-parts-manufacturer-and-aluminum-intercooler-prototype-supplier/)
+- [LZZ Precision · Aluminum intercooler prototypes](https://www.lzz-cnc.com/machined-parts/gallery/custom-automotive-performance-parts-manufacturer-and-aluminum-intercooler-prototype-supplier/)
 - [Garrett Motion: Turbo system optimization](https://www.garrettmotion.com/racing-and-performance/choosing-a-turbocharger/turbo-system-optimization/)
 - [LZZ CNC: Aluminum CNC parts](https://www.lzz-cnc.com/capabilities/aluminum-cnc-parts/)
 - [The Aluminum Association: Designing Aluminum Structures FAQs](https://www.aluminum.org/sites/default/files/2021-09/DesigningAluminumStructuresFAQs20201012_0.pdf#page=3)

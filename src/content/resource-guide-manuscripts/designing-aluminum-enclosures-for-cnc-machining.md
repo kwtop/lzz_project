@@ -38,6 +38,8 @@ For a static O-ring face seal, you size the groove from the maker's data for tha
 
 Before you rework a lid that fails its enclosure lid fit tolerance, look at the corners, lead-in, burrs, finished surface and bow; a measurement on a straight wall says little about a hang-up at one corner. If the cause is coating build-up or a raised mask edge, check the protection after the correction. When a separate test assesses ingress of water or solids, your test owner needs the gasket, assembly, connector and fastener configuration that will ship ([IEC 60529 scope for applicable electrical enclosures](https://webstore.iec.ch/en/publication/2447)).
 
+If a flush lid is part of the [custom aluminum enclosure order](/resources/ordering/order-custom-cnc-aluminum-enclosures/), send both drawings. Mark the allowed step between the finished faces and specify whether the gasket is fitted for that check.
+
 ## Where should connector cutouts be located from?
 
 From the surfaces that actually support and locate the board. The stack runs from those surfaces through fastener clearance and board outline to connector seating and the wall opening. If your enclosure screws into a panel, check whether that interface can shift the housing relative to the cable connector. The cutout is dimensioned from the most stable references for inspection, and the drawing shows both what locates the board and what has to be available outside the cutout for the mating plug or a tool.
