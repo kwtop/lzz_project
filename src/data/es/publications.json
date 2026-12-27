@@ -578,5 +578,36 @@
     "lead": "Separe las pruebas de ajuste, acabado y funcionamiento. Determine qué puede aprobar con la primera muestra y qué debe repetir en una pieza de serie.",
     "alt": "Soporte mecanizado comparado con la pieza con la que se monta",
     "caption": "La prueba de montaje permite evaluar esta unión. Por sí sola no garantiza el ajuste de las piezas del próximo lote."
+  },
+  {
+    "sourceId": "G06-A1",
+    "en": "/resources/ordering/prototype-vs-small-batch-cnc/",
+    "path": "/recursos/pedidos/prototipo-o-serie-corta/",
+    "title": "Del prototipo CNC al lote piloto y a los pedidos sucesivos",
+    "seoTitle": "Lotes piloto y pedidos recurrentes de mecanizado CNC",
+    "lead": "Calcule el coste de preparación por entrega y defina cómo aprobar la primera pieza, tomar muestras del lote y resolver los rechazos antes del siguiente pedido.",
+    "alt": "Barras oscuras con filas de taladros dispuestas sobre una mesa",
+    "caption": "En pedidos sucesivos de barras taladradas, el informe de inspección debe identificar la revisión del plano y el lote al que se aplica."
+  },
+  {
+    "sourceId": "G08-A2",
+    "en": "/resources/technical-guides/what-to-check-before-machining-a-cast-housing/",
+    "path": "/recursos/guias-tecnicas/revisar-carcasa-de-fundicion/",
+    "title": "Cómo mecanizar una carcasa de fundición sin perder el ajuste de los alojamientos",
+    "seoTitle": "Sobreespesor de mecanizado en carcasas de fundición",
+    "lead": "Evalúe el desplazamiento del macho y el metal disponible en el alojamiento. Defina la sujeción de la brida y cómo comprobar los ajustes tras soltar la pieza.",
+    "alt": "Carcasa de fundición con nervaduras y un orificio central escalonado",
+    "caption": "Si el macho se desplaza al fundir la carcasa, el espesor de metal disponible para mecanizar el alojamiento varía a lo largo de su contorno.",
+    "published": "2026-11-01"
+  },
+  {
+    "sourceId": "G09-A2",
+    "en": "/resources/technical-guides/6061-vs-7075-cnc-aluminum/",
+    "path": "/recursos/guias-tecnicas/aluminio-6061-o-7075/",
+    "title": "Aluminio 6061 o 7075 para mecanizado CNC y acabado superficial",
+    "seoTitle": "Aluminio 6061 o 7075 para mecanizado CNC y acabados",
+    "lead": "Compare resistencia, rigidez y estados de suministro del aluminio 6061 y 7075. Decida cómo limitar la deformación de paredes finas y proteger los ajustes.",
+    "alt": "Carcasas de aluminio con cavidades fresadas y taladros de montaje en el borde",
+    "caption": "La foto muestra las paredes y los taladros de montaje. La aleación y su estado de tratamiento se identifican en el certificado del material."
   }
 ]

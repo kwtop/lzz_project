@@ -48,9 +48,9 @@
       "reason": "Revised existing guide in place using full approved manuscript."
     },
     "/resources/ordering/prototype-vs-small-batch-cnc/": {
-      "lastmod": "2026-11-16",
-      "evidence": "docs/resource-language-cleanup-20261116.md",
-      "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
+      "lastmod": "2026-12-27",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Revised existing guide in place using full approved manuscript."
     },
     "/resources/ordering/custom-cnc-parts-shipping-checklist/": {
       "lastmod": "2026-11-16",
@@ -63,9 +63,9 @@
       "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
     },
     "/resources/technical-guides/6061-vs-7075-cnc-aluminum/": {
-      "lastmod": "2026-11-16",
-      "evidence": "docs/resource-language-cleanup-20261116.md",
-      "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
+      "lastmod": "2026-12-27",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Revised existing guide in place using full approved manuscript."
     },
     "/resources/technical-guides/material-and-finish-checklist/": {
       "lastmod": "2026-11-16",
@@ -83,9 +83,9 @@
       "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/what-to-check-before-machining-a-cast-housing/": {
-      "lastmod": "2026-11-16",
-      "evidence": "docs/resource-final-review-20261116.md",
-      "reason": "Second paragraph-level language and intent review; redundant phrasing clarified while preserving explicit core long-tail terms, conditions and examples."
+      "lastmod": "2026-12-27",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Revised existing guide in place using full approved manuscript."
     },
     "/resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/": {
       "lastmod": "2026-11-16",
@@ -1169,6 +1169,21 @@
     },
     "/es/recursos/pedidos/aprobar-un-prototipo-mecanizado/": {
       "lastmod": "2026-12-26",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Revised existing guide in place using full approved manuscript."
+    },
+    "/es/recursos/pedidos/prototipo-o-serie-corta/": {
+      "lastmod": "2026-12-27",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Revised existing guide in place using full approved manuscript."
+    },
+    "/es/recursos/guias-tecnicas/revisar-carcasa-de-fundicion/": {
+      "lastmod": "2026-12-27",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Revised existing guide in place using full approved manuscript."
+    },
+    "/es/recursos/guias-tecnicas/aluminio-6061-o-7075/": {
+      "lastmod": "2026-12-27",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Revised existing guide in place using full approved manuscript."
     }

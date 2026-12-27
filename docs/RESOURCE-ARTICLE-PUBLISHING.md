@@ -153,3 +153,11 @@ In-place bilingual revisions at the original URLs. Full manuscripts from the app
 - G01-A1 · /resources/ordering/compare-cnc-machining-quotations/ · /es/recursos/pedidos/comparar-cotizaciones-cnc/ · /media/brand-photography-20261018/guide-quotations-1440.webp · 2985 to 3134 words
 - G01-A2 · /resources/technical-guides/cnc-process-selection/ · /es/recursos/guias-tecnicas/elegir-proceso-de-mecanizado/ · /media/brand-photography-20261018/guide-process-selection-1440.webp · 3006 to 3221 words
 - G05-A2 · /resources/ordering/machined-prototype-approval-checklist/ · /es/recursos/pedidos/aprobar-un-prototipo-mecanizado/ · /media/brand-photography-20261018/guide-sample-approval-1440.webp · 2772 to 2691 words
+
+## 2026-12-27
+
+In-place bilingual revisions at the original URLs. Full manuscripts from the approved keyword library. Word counts exclude frontmatter, H1 and link destinations. Preserve the existing production API and withdrawn routes. For a fresh API bundle, run scripts/apply-withdrawn-routes.mjs on the staged Pages folder once.
+
+- G06-A1 · /resources/ordering/prototype-vs-small-batch-cnc/ · /es/recursos/pedidos/prototipo-o-serie-corta/ · /media/source-details/finish-coated-bars-1200.webp · 2748 to 2719 words
+- G08-A2 · /resources/technical-guides/what-to-check-before-machining-a-cast-housing/ · /es/recursos/guias-tecnicas/revisar-carcasa-de-fundicion/ · /media/product-sources-20261015/p18-800.webp · 2909 to 2940 words
+- G09-A2 · /resources/technical-guides/6061-vs-7075-cnc-aluminum/ · /es/recursos/guias-tecnicas/aluminio-6061-o-7075/ · /media/source-details/metal-aluminum-close-1200.webp · 2733 to 2761 words

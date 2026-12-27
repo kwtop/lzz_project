@@ -178,7 +178,7 @@
   },
   "what-to-check-before-machining-a-cast-housing": {
     "slug": "what-to-check-before-machining-a-cast-housing",
-    "seoTitle": "Machining Cast Housings: Stock, Core Shift and Datums",
+    "seoTitle": "Casting Machining Allowance for Housings and Bores",
     "heading": "Can the casting produce the finished housing?",
     "description": "Review a cast housing before machining: available stock, core shift, locating contacts, finished bores and the records needed to release the blank.",
     "intro": "Align the casting to the drawing datums before checking the machining stock. The cast housing needs enough material for the finished shape and enough wall thickness after cutting. Its outside dimensions can look adequate while a bore still runs short of material.",
@@ -331,7 +331,7 @@
   },
   "6061-vs-7075-cnc-aluminum": {
     "slug": "6061-vs-7075-cnc-aluminum",
-    "seoTitle": "6061 vs 7075 aluminum for CNC parts",
+    "seoTitle": "6061 vs 7075 for CNC Machining, Stock and Finishes",
     "heading": "6061 vs 7075 aluminum for CNC parts",
     "description": "Compare 6061 and 7075 by strength, stiffness, temper, stock form, joining and anodized fit, with product conditions beside the data.",
     "intro": "When you compare 6061 vs 7075 aluminum, start with whatever limits the finished part. 6061 in the right condition is a good starting point if it handles the loads, environment and finish. 7075 is worth a look where a tight section needs more strength. A thin cover that bends usually gains more from a shorter span or a rib than from a different alloy.",
@@ -922,7 +922,7 @@
   },
   "prototype-vs-small-batch-cnc": {
     "slug": "prototype-vs-small-batch-cnc",
-    "seoTitle": "From CNC Prototype to Small Batch: Cost and Release",
+    "seoTitle": "Pilot Batches and Repeat CNC Orders for OEM Buyers",
     "heading": "Moving from a CNC prototype to a small batch",
     "description": "Plan a small CNC batch after prototype approval. Review the production revision, workholding, sampling, release quantity and the cost of later design changes.",
     "intro": "A prototype answers a design question. A small CNC production batch commits material and machining time to a fixed design. Before you order one, check which sample results still apply, whether the production setup will change and how many parts you can use at the current revision.",
