@@ -37,7 +37,10 @@ const articles:PublishedArticle[]=drafts.map(draft=>{
  return {...draft,href};
 }).sort((a,b)=>(b.frontmatter.published||'').localeCompare(a.frontmatter.published||'')||a.frontmatter.sourceId.localeCompare(b.frontmatter.sourceId));
 
- // Revisions keep their original directory cards and URLs.
+// Revised technical guides keep their directory position and URL, but supply the current cover.
+export const revisedTechnicalCovers=Object.fromEntries(articles
+ .filter(({frontmatter})=>frontmatter.replacesGuide&&frontmatter.category==='technical-guides')
+ .map(({frontmatter})=>[frontmatter.slug,frontmatter.image]));
 export const publishedResourceArticles=articles.filter(item=>!item.frontmatter.replacesGuide);
 export function guidePublications(category:ResourceArticleCategory,guides:{slug:string}[]){
  const matches=articles.filter(item=>item.frontmatter.category===category);

@@ -29,7 +29,7 @@
     "title": "Piezas torneadas por CNC. Del pedido a la comprobación de los ajustes",
     "seoTitle": "Piezas torneadas por CNC con ajustes verificables",
     "lead": "Define qué diámetro centra la pieza, dónde apoya y qué medidas debe entregar el taller para que puedas comprobar el ajuste al recibir el lote.",
-    "alt": "Piezas torneadas con agujeros centrales y bridas taladradas en una caja azul",
+    "alt": "Dos bridas torneadas con agujeros escalonados y muescas en el borde",
     "caption": "Las bridas torneadas tienen un agujero central y varios taladros. El plano sitúa los taladros respecto al eje de trabajo."
   },
   {
@@ -73,8 +73,8 @@
     "title": "Repetibilidad dimensional entre lotes pequeños de piezas CNC",
     "seoTitle": "Repetibilidad en series cortas de mecanizado CNC",
     "lead": "Vincula cada lote a una revisión del plano, al material y a los criterios de inspección para detectar cambios entre entregas de una misma pieza.",
-    "alt": "Fila de piezas torneadas escalonadas sobre una superficie clara",
-    "caption": "Lote de piezas torneadas del archivo de LZZ. Los identificadores de pieza y de lote permiten relacionar el informe de inspección con las unidades enviadas."
+    "alt": "Seis pasadores torneados con extremos escalonados y anillos estrechos",
+    "caption": "El número de pieza y el de lote vinculan el informe de inspección con los pasadores del envío."
   },
   {
     "sourceId": "G07-A1",
@@ -106,8 +106,8 @@
     "title": "Mecanizado final de piezas fundidas del cliente. Qué incluir en la cotización",
     "seoTitle": "Mecanizado de piezas fundidas del cliente",
     "lead": "Define la sobremedida, las referencias de la fundición y los criterios de rechazo antes de pedir precio por el mecanizado de las superficies funcionales.",
-    "alt": "Carcasa fundida con agujero central, nervios radiales y orejetas de montaje",
-    "caption": "Carcasa de la galería de LZZ. El plano indica qué caras y alojamientos de la fundición hay que mecanizar."
+    "alt": "Carcasa de fundición con nervios radiales alrededor de un alojamiento central escalonado",
+    "caption": "En una pieza fundida con nervios, indique qué caras y alojamientos deben mecanizarse y qué superficies pueden quedar en bruto."
   },
   {
     "sourceId": "G09-A1",
@@ -117,7 +117,7 @@
     "title": "Cotización de piezas de aluminio según el material de partida y el ajuste final",
     "seoTitle": "Cotización de piezas de aluminio mecanizadas",
     "lead": "Especifica la aleación, el estado de suministro y las medidas después del acabado. Compara las ofertas teniendo en cuenta el material que se compra.",
-    "alt": "Soportes, anillos y carcasas oscuros con alojamientos y taladros de montaje",
+    "alt": "Anillo negro escalonado con taladros de fijación en la brida",
     "caption": "El plano de una pieza con recubrimiento indica qué agujeros hay que enmascarar y qué ajustes se exigen después del acabado."
   },
   {
@@ -128,8 +128,8 @@
     "title": "Acero inoxidable para piezas CNC. Selección del grado y de los ajustes",
     "seoTitle": "Acero inoxidable para CNC · 303, 304, 316L o 17-4 PH",
     "lead": "Compara grados de acero inoxidable según el entorno de servicio, el mecanizado y el contacto entre las superficies que deben deslizarse o permanecer fijas.",
-    "alt": "Dos anillos mecanizados con interiores escalonados, taladros y marcas grabadas",
-    "caption": "Piezas torneadas de la galería de LZZ con rebajes y grabados. La documentación del material identifica el grado y el estado de suministro de cada pedido."
+    "alt": "Brida mecanizada con cara de apoyo elevada y muescas en el orificio central",
+    "caption": "Dos aceros inoxidables de grados distintos pueden tener el mismo aspecto tras el torneado. El certificado del material identifica el grado y el estado de suministro."
   },
   {
     "sourceId": "G11-A1",
@@ -150,8 +150,8 @@
     "title": "Aleaciones de cobre para paredes finas y contactos recubiertos",
     "seoTitle": "Mecanizado de cobre CNC · C11000, C10200 o C14500",
     "lead": "Compara aleaciones y estados de suministro. Deja margen para el espesor del recubrimiento en las zonas de contacto y limita la deformación de las paredes.",
-    "alt": "Lote de racores de latón torneados con cabeza hexagonal y rosca exterior",
-    "caption": "Racores de latón de LZZ con zonas torneadas y roscadas. En un contacto de cobre hay que especificar por separado la aleación, el estado metalúrgico y el recubrimiento."
+    "alt": "Casquillo de cobre junto a un racor roscado de latón y una junta negra",
+    "caption": "Para un contacto de cobre, especifique por separado la aleación, el estado metalúrgico y el recubrimiento."
   },
   {
     "sourceId": "G12-A2",
@@ -161,8 +161,8 @@
     "title": "Latón para mecanizado CNC. Selección de la aleación y cotas tras el acabado",
     "seoTitle": "Mecanizado de latón CNC: C36000, C26000 o C69300",
     "lead": "Compara tres aleaciones de latón para mecanizado CNC. Un niquelado uniforme de 12 µm por lado reduce el diámetro del agujero en 24 µm.",
-    "alt": "Racores de latón con cuerpo hexagonal y extremos roscados",
-    "caption": "Racores roscados del archivo de LZZ. El certificado del material de partida identifica la aleación y el estado de suministro del pedido."
+    "alt": "Adaptadores hexagonales de latón con roscas interiores y exteriores",
+    "caption": "Una vista en sección muestra cómo se comunican los dos extremos roscados. El certificado del material identifica la aleación de latón y su estado."
   },
   {
     "sourceId": "G13-A1",
@@ -172,8 +172,8 @@
     "title": "Series cortas de piezas de plástico mecanizadas sin invertir en un molde",
     "seoTitle": "Piezas de plástico CNC en series cortas sin molde",
     "lead": "Compara el costo de mecanizar un lote pequeño, elige el formato de suministro del plástico y define cómo medir la pieza antes de repetir el pedido.",
-    "alt": "Piezas pequeñas de plástico blanco mecanizadas y taladradas",
-    "caption": "Lote de piezas de PTFE del archivo del taller de LZZ. Cada pieza tiene taladros y una cara plana de montaje."
+    "alt": "Placa de plástico naranja mecanizada con un rebaje central y taladros de fijación",
+    "caption": "Para una serie corta de placas de plástico, indique el grado del material y las condiciones de medición del orificio central."
   },
   {
     "sourceId": "G14-A1",
@@ -183,8 +183,8 @@
     "title": "Piezas de PEEK a medida para altas temperaturas o exposición química",
     "seoTitle": "Piezas de PEEK a medida para calor y agentes químicos",
     "lead": "Calcula el costo del prototipo, pide la trazabilidad del PEEK y define la temperatura, el fluido y la carga que debe soportar cada pieza del lote.",
-    "alt": "Placas de PEEK de color claro con ranuras estrechas y filas de taladros",
-    "caption": "Piezas ranuradas de PEEK del taller de LZZ. La documentación del material de partida identifica el grado y la resina empleados en el pedido."
+    "alt": "Placa de PEEK con ranuras y taladros de fijación en el perímetro",
+    "caption": "Para una placa ranurada, el registro del material vincula el grado de PEEK con el pedido."
   },
   {
     "sourceId": "G14-A2",
@@ -194,8 +194,8 @@
     "title": "Mecanizado de PEEK según el grado, las tolerancias y el acabado superficial",
     "seoTitle": "Grados de PEEK, tolerancias y acabado en mecanizado CNC",
     "lead": "El refuerzo del PEEK influye en la estabilidad dimensional y el acabado. Decide qué superficies medir y en qué condiciones comprobar los ajustes.",
-    "alt": "Piezas acabadas de PEEK con filas de taladros de montaje y ranuras estrechas",
-    "caption": "Piezas de PEEK ya mecanizadas. Fotograma de un video del taller de LZZ."
+    "alt": "Ranuras paralelas estrechas en la cara elevada de una placa de PEEK",
+    "caption": "En una placa ranurada, indique la anchura de cada ranura y el espesor mínimo de la pared entre ranuras."
   },
   {
     "sourceId": "G15-A1",
@@ -205,7 +205,7 @@
     "title": "Cómo encargar lotes pequeños de piezas mecanizadas de PTFE",
     "seoTitle": "Piezas mecanizadas de PTFE en lotes pequeños",
     "lead": "Define la formulación del PTFE, las condiciones de medición y la identificación del lote para comparar cotizaciones y repetir el pedido con el mismo material.",
-    "alt": "Piezas de PTFE blanco mecanizadas y taladradas en una caja de cartón",
+    "alt": "Seis patines blancos de PTFE con dos taladros avellanados en cada uno",
     "caption": "En pedidos sucesivos, el número de lote permite rastrear el grado y la formulación del PTFE utilizado en estas piezas."
   },
   {
@@ -216,8 +216,8 @@
     "title": "Piezas de PTFE. Ajuste, fluencia y sellado en servicio",
     "seoTitle": "Diseño de piezas de PTFE para ajustes y sellado",
     "lead": "Una junta de PTFE puede cambiar de forma bajo carga sostenida. Evalúa la temperatura, el tiempo y la sujeción al definir holguras y superficies de sellado.",
-    "alt": "Piezas pequeñas de PTFE blanco mecanizadas con filas de taladros",
-    "caption": "Componentes mecanizados del archivo fotográfico de piezas de PTFE de LZZ."
+    "alt": "Tiras planas de PTFE blanco con taladros rebajados para los tornillos",
+    "caption": "El espesor de una tira fina de PTFE puede variar bajo carga. Indique si la tolerancia se aplica antes del montaje o bajo compresión."
   },
   {
     "sourceId": "G16-A1",
@@ -227,7 +227,7 @@
     "title": "Piezas de desgaste mecanizadas en acetal. Qué especificar en el pedido",
     "seoTitle": "Piezas de desgaste de acetal mecanizadas por CNC",
     "lead": "Define el grado de POM y las condiciones de deslizamiento. Acuerda con el taller cómo medir las superficies de desgaste y evaluar la primera pieza.",
-    "alt": "Engranaje blanco de acetal con cubo saliente y agujero central",
+    "alt": "Engranaje recto de acetal blanco con cubo elevado y orificio central",
     "caption": "El agujero del cubo de este engranaje de acetal es una superficie funcional. Indica el grado del material y en qué condiciones medir el agujero."
   },
   {
@@ -238,7 +238,7 @@
     "title": "Ajustes a presión y superficies de trabajo en piezas de acetal",
     "seoTitle": "Mecanizado de acetal y ajustes a presión en POM",
     "lead": "Compara el POM-C y el POM-H, selecciona el formato del material y calcula cómo afecta el montaje a presión al diámetro interior de un casquillo.",
-    "alt": "Engranaje blanco de POM con cubo central saliente y taladrado",
+    "alt": "Detalle del orificio del cubo y los dientes rectos de un engranaje de POM",
     "caption": "El agujero del cubo de este engranaje de POM es una superficie de trabajo. Especifica su ajuste y las condiciones de medición por separado de la geometría del dentado."
   },
   {
@@ -260,7 +260,7 @@
     "title": "Carcasas de aluminio CNC. Del pedido al montaje de la primera pieza",
     "seoTitle": "Carcasas de aluminio CNC y montaje de la primera pieza",
     "lead": "Comprueba el asiento de la tapa, los taladros de fijación y el espacio para los componentes internos antes de autorizar la fabricación del lote.",
-    "alt": "Carcasas de aluminio mecanizadas con cavidades, taladros de montaje y bordes elevados",
+    "alt": "Carcasa fresada con ventanas laterales y borde plano para la tapa",
     "caption": "La tapa apoya en el borde. Con la primera pieza puedes probar la tapa y los componentes internos juntos antes de autorizar el lote."
   },
   {
@@ -271,8 +271,8 @@
     "title": "Soportes mecanizados de precisión para el montaje en máquina",
     "seoTitle": "Soportes de precisión CNC para maquinaria",
     "lead": "Indica dónde se apoya el soporte y cómo se fija a la máquina. Aclara qué posiciones, distancias y caras debe comprobar el taller antes del envío.",
-    "alt": "Soportes oscuros con taladros en los extremos junto a otras piezas mecanizadas",
-    "caption": "Soportes de la galería de piezas acabadas de LZZ. En el bastidor y las caras de los extremos se aprecia la posición de los taladros de montaje."
+    "alt": "Soporte negro ranurado junto a una brida circular de montaje",
+    "caption": "En el plano del soporte, distinga las ranuras de montaje de los vaciados que solo sirven para aligerar la pieza."
   },
   {
     "sourceId": "G19-A2",
@@ -282,8 +282,8 @@
     "title": "Referencias y ajustes estables para soportes mecanizados",
     "seoTitle": "Diseño de soportes mecanizados, referencias y ajustes",
     "lead": "Elige la cara de apoyo y los elementos de centrado según el montaje real. Controla la posición de los taladros sin forzar el soporte durante la inspección.",
-    "alt": "Soporte de acabado oscuro con bastidor nervado y taladros en ambos extremos",
-    "caption": "Soporte de montaje de la galería de piezas acabadas de LZZ."
+    "alt": "Soporte negro mecanizado con nervio diagonal y apoyos elevados",
+    "caption": "Acote los taladros de fijación desde las caras que posicionan el soporte en el conjunto."
   },
   {
     "sourceId": "G20-A1",
@@ -293,8 +293,8 @@
     "title": "Ejes escalonados de precisión. Del plano a la aprobación de la primera pieza",
     "seoTitle": "Ejes escalonados de precisión y control de montaje",
     "lead": "Identifica los asientos de los rodamientos y los hombros que fijan la posición axial. Define qué diámetros y desviaciones debe documentar el taller.",
-    "alt": "Eje escalonado con tramos lisos, una brida y un extremo roscado",
-    "caption": "Eje escalonado y roscado del archivo fotográfico del taller de LZZ."
+    "alt": "Eje torneado con dos resaltes y un casquillo aparte",
+    "caption": "El casquillo se apoya contra un resalte. Acote por separado el diámetro del muñón y la posición axial del resalte."
   },
   {
     "sourceId": "G21-A1",
@@ -304,7 +304,7 @@
     "title": "Cómo pedir casquillos y manguitos a medida para una máquina en servicio",
     "seoTitle": "Casquillos y manguitos mecanizados de repuesto",
     "lead": "Mide el eje y el alojamiento antes de copiar un casquillo gastado. Indica el material, el ajuste de montaje y la holgura que debe quedar en servicio.",
-    "alt": "Piezas metálicas con brida, diámetros interiores escalonados y taladros en una caja azul",
+    "alt": "Dos casquillos con brida y diámetros interiores escalonados",
     "caption": "Se distingue el escalón interior de cada brida. Para pedir un manguito de repuesto, incluye las medidas del eje y del alojamiento."
   },
   {
@@ -326,7 +326,7 @@
     "title": "Cómo pedir racores roscados a medida a partir de una conexión verificada",
     "seoTitle": "Racores y adaptadores roscados a medida",
     "lead": "Identifica la rosca y el asiento de la junta en la conexión existente. Especifica el espacio para la llave y las pruebas de estanqueidad que necesitas.",
-    "alt": "Racores de latón con hexágono para llave y extremos roscados",
+    "alt": "Tres adaptadores roscados con caras hexagonales para la llave",
     "caption": "El hexágono permite apretar el racor con una llave. El plano de la conexión muestra dónde se produce el sellado y cuánto espacio tiene la herramienta."
   },
   {
@@ -337,8 +337,8 @@
     "title": "Bridas mecanizadas bajo plano. Qué revisión debe indicar el pedido",
     "seoTitle": "Bridas mecanizadas a medida según plano",
     "lead": "Define cómo se centra la brida, qué cara apoya y dónde van los tornillos. Vincula las medidas de inspección con la revisión del plano que has aprobado.",
-    "alt": "Dos piezas metálicas circulares con caras escalonadas, aberturas centrales y taladros para tornillos",
-    "caption": "En la pieza de la izquierda se ven el escalón y la abertura central. Un corte del conjunto muestra dónde apoya la brida y qué elemento la centra."
+    "alt": "Brida circular con dos muescas opuestas en el orificio central y taladros de fijación",
+    "caption": "Una sección de las piezas acopladas muestra sobre qué cara se apoya la brida y qué diámetro la centra."
   },
   {
     "sourceId": "G24-A1",
@@ -359,8 +359,8 @@
     "title": "Cómo pedir un prototipo de colector de admisión mecanizado que encaje en el motor",
     "seoTitle": "Prototipos de colectores de admisión mecanizados",
     "lead": "Antes de mecanizar el colector a partir de un bloque, comprueba la brida de la culata, los conductos, la rampa de combustible y el espacio bajo el capó.",
-    "alt": "Modelo CAD de seis conductos curvos de admisión entre un tubo común y una brida",
-    "caption": "El modelo CAD muestra la disposición de los conductos. Comprueba en el conjunto montado la brida, la rampa de combustible y el espacio bajo el capó."
+    "alt": "Diseño de un colector de admisión con seis conductos curvos entre una brida y un tubo común",
+    "caption": "Los seis conductos comparten una brida. Compruebe la holgura con la rampa de combustible y el capó con el colector en su posición de montaje."
   },
   {
     "sourceId": "G26-A1",
@@ -370,8 +370,8 @@
     "title": "Cómo cotizar una carcasa de cuerpo de mariposa y verificar la primera pieza",
     "seoTitle": "Cotizar y verificar una carcasa de cuerpo de mariposa CNC",
     "lead": "Indica el diámetro de paso, los apoyos del eje y la posición del actuador. Distingue la inspección de la carcasa de las pruebas del conjunto montado.",
-    "alt": "Vista CAD de una carcasa de cuerpo de mariposa con el paso circular y el lado del actuador",
-    "caption": "Modelo CAD de la galería de LZZ. Revisa en conjunto el diámetro de paso, los apoyos del eje y el acoplamiento del actuador."
+    "alt": "Diseño del cuerpo de mariposa con entrada circular y carcasa lateral del actuador",
+    "caption": "Revise conjuntamente el diámetro interior, los apoyos del eje y la interfaz con el actuador en el modelo del cuerpo de mariposa."
   },
   {
     "sourceId": "G26-A2",
@@ -381,8 +381,8 @@
     "title": "Diámetro de paso, eje y brida en una carcasa de mariposa",
     "seoTitle": "Diseño de la carcasa del cuerpo de mariposa",
     "lead": "Define las referencias que relacionan el eje con el diámetro de paso y la brida para que la mariposa conserve la holgura prevista después del montaje.",
-    "alt": "Vista CAD de un cuerpo de mariposa con el conducto circular y el lado del actuador",
-    "caption": "Modelo CAD de una carcasa de cuerpo de mariposa de la galería de piezas de LZZ."
+    "alt": "Modelo del cuerpo de mariposa con la tapa del actuador junto a la entrada",
+    "caption": "El actuador está junto a la entrada. Su posición de montaje condiciona el espacio disponible para el conector y el cableado."
   },
   {
     "sourceId": "G27-A1",
@@ -392,8 +392,8 @@
     "title": "Cómo pedir tapas de motor mecanizadas a partir de un bloque y probar la primera pieza",
     "seoTitle": "Tapas de motor CNC y prueba de montaje",
     "lead": "Aporta las medidas de la superficie de apoyo, de la junta y de los elementos de fijación para probar la primera tapa antes de autorizar la serie.",
-    "alt": "Mano que sostiene una tapa metálica curva con marcas visibles de fresado",
-    "caption": "En esta tapa del archivo de LZZ se aprecian la cara curva y las marcas de la herramienta. El ajuste se verifica con los componentes especificados para el pedido."
+    "alt": "Tapa mecanizada de perfil curvo con pasadas finas y paralelas en la superficie",
+    "caption": "Las marcas de la herramienta siguen la curvatura de la tapa. Compruebe el ajuste con las piezas de montaje indicadas en el pedido."
   },
   {
     "sourceId": "G27-A2",
@@ -403,7 +403,7 @@
     "title": "Cavidades, juntas y caras visibles de una tapa de motor mecanizada",
     "seoTitle": "Tapas de motor mecanizadas: cavidades, juntas y acabado",
     "lead": "Una llave de vaso de 16 mm de diámetro exterior deja 1 mm por lado en una abertura de 18 mm. Aligera la tapa sin debilitar el asiento de la junta.",
-    "alt": "Tapa metálica curva sostenida en una mano, con huellas de fresado visibles",
+    "alt": "Líneas finas de mecanizado en la superficie curva de una tapa metálica",
     "caption": "Las marcas de la fresa siguen la curvatura de la tapa. Una muestra de acabado permite acordar en qué zonas puede quedar visible ese patrón."
   },
   {
@@ -414,7 +414,7 @@
     "title": "Cómo pedir depósitos laterales a medida para un núcleo de intercooler existente",
     "seoTitle": "Depósitos laterales de intercooler a medida",
     "lead": "Mide la zona de unión del núcleo y sitúa las conexiones y los soportes antes de encargar los depósitos. Define quién hará la unión y las pruebas.",
-    "alt": "Intercooler con núcleo de aletas, depósitos curvos y resaltes roscados",
+    "alt": "Núcleo de intercooler con aletas y depósitos laterales curvos",
     "caption": "El intercooler muestra las uniones entre el núcleo de aletas y los depósitos laterales. El núcleo real determina dónde debe asentar el depósito de repuesto."
   },
   {
@@ -425,8 +425,8 @@
     "title": "Conexiones, paredes y uniones de los depósitos laterales de intercooler",
     "seoTitle": "Depósitos de intercooler: bocas, paredes y soldadura",
     "lead": "Si la boca está a 140 mm del eje de giro, un giro de 1° la desplaza unos 2,4 mm. Así se definen la orientación, el espesor y el acceso para soldar.",
-    "alt": "Intercooler de aluminio con núcleo de aletas, depósitos laterales y dos resaltes roscados",
-    "caption": "Conjunto de intercooler de la galería de LZZ. Se distinguen el núcleo de aletas y las zonas de unión con los depósitos."
+    "alt": "Unión del depósito lateral del intercooler con el borde del núcleo de aletas",
+    "caption": "El depósito debe apoyar en el borde del núcleo. Facilite al taller las cotas de esa unión antes de mecanizar el depósito."
   },
   {
     "sourceId": "G29-A1",
@@ -436,7 +436,7 @@
     "title": "Cómo encargar un posicionador de muelle para un útil existente",
     "seoTitle": "Posicionadores de muelle a medida para utillajes",
     "lead": "Mide el alojamiento roscado y la posición de trabajo del pasador. Indica la carrera, la salida y la profundidad de encaje que necesita el útil.",
-    "alt": "Posicionador de muelle con cuerpo roscado, tuerca hexagonal y pasador saliente",
+    "alt": "Posicionador con cuerpo roscado, contratuerca y pasador saliente",
     "caption": "La tuerca fija la posición del dispositivo en el útil. Acota las dos posiciones del pasador desde el hombro de apoyo una vez montado."
   },
   {
@@ -447,8 +447,8 @@
     "title": "Aislantes de plástico mecanizados por CNC a medida",
     "seoTitle": "Aislantes de plástico mecanizados por CNC",
     "lead": "Especifica el polímero, las cotas de montaje y la documentación del lote. Distingue la inspección de la pieza de los ensayos eléctricos del conjunto.",
-    "alt": "Pieza circular de color claro con ranuras radiales, taladros y resalte central",
-    "caption": "Pieza de la galería de aislantes de LZZ. Se aprecian las ranuras y los elementos de montaje. El plano del pedido indica el polímero y los requisitos eléctricos."
+    "alt": "Disco aislante de color marfil con cubo escalonado y ranuras radiales",
+    "caption": "El plano identifica el polímero y los requisitos eléctricos del aislante una vez montado."
   },
   {
     "sourceId": "G30-A2",
@@ -458,7 +458,7 @@
     "title": "Aislantes de plástico mecanizados. Requisitos de montaje y servicio",
     "seoTitle": "Diseño y montaje de aislantes de plástico CNC",
     "lead": "Relaciona los apoyos, los tornillos y las distancias de aislamiento con las condiciones de uso. Define qué debe comprobarse en el conjunto montado.",
-    "alt": "Componente circular con ranuras radiales, taladros y resalte central",
+    "alt": "Disco de polímero ranurado con cubo elevado y grupos de taladros en el borde",
     "caption": "Las ranuras y los taladros definen la geometría de montaje. La aceptación eléctrica depende del material especificado y del conjunto instalado."
   },
   {
@@ -491,7 +491,7 @@
     "title": "Cómo pedir el mecanizado del núcleo de un rodillo nuevo o renovar el recubrimiento de uno usado",
     "seoTitle": "Núcleos mecanizados para rodillos recubiertos",
     "lead": "Indica qué partes del rodillo se reutilizan y quién prepara el núcleo, aplica el recubrimiento y verifica el diámetro y el perfil finales.",
-    "alt": "Tres rodillos de recubrimiento claro colocados uno junto a otro",
+    "alt": "Tres rodillos con recubrimiento verde claro y extremos de eje escalonados",
     "caption": "Los tres rodillos tienen un recubrimiento continuo. Acota en el plano el perfil final respecto al eje que posiciona el rodillo en la máquina."
   },
   {
@@ -502,8 +502,8 @@
     "title": "Dureza, diámetro, descentramiento y perfil de un rodillo recubierto",
     "seoTitle": "Dureza, diámetro y descentramiento de rodillos recubiertos",
     "lead": "Define el método de medida de la dureza y las condiciones de apoyo del rodillo para comprobar el diámetro acabado, el descentramiento o salto radial y el perfil de la superficie.",
-    "alt": "Tres rodillos de recubrimiento claro con los extremos metálicos del eje a la vista",
-    "caption": "Rodillos recubiertos del archivo de LZZ. El plano debe especificar el compuesto y la dureza del recubrimiento."
+    "alt": "Muñones escalonados en los extremos de tres rodillos recubiertos",
+    "caption": "Indique el compuesto y la dureza en el plano. Dos rodillos con compuestos distintos pueden tener el mismo aspecto."
   },
   {
     "sourceId": "G04-A2",
@@ -524,7 +524,7 @@
     "title": "Cómo solicitar una cotización de piezas de acero inoxidable mecanizadas por CNC según las condiciones de servicio",
     "seoTitle": "Piezas CNC de acero inoxidable, cotización y control final",
     "lead": "Cómo comparar ofertas para piezas de acero inoxidable según el entorno químico, el pasivado, el electropulido, la trazabilidad y el ajuste final.",
-    "alt": "Dos anillos mecanizados con interiores escalonados, taladros y marcas grabadas",
+    "alt": "Anillo torneado con un rebaje en el diámetro interior y dos muescas opuestas",
     "caption": "En un anillo escalonado, señale qué diámetro interior y qué cara de asiento deben cumplir el plano tras el tratamiento."
   },
   {
@@ -535,7 +535,7 @@
     "title": "Cómo pedir lotes pequeños de piezas de latón mecanizadas por CNC con inspección final",
     "seoTitle": "Cómo cotizar lotes pequeños de piezas de latón CNC",
     "lead": "Defina la aleación de latón, los límites de plomo y la aprobación del prototipo. Acuerde cómo verificar la rosca y la estanqueidad tras el niquelado.",
-    "alt": "Racores de latón con cuerpo hexagonal y extremos roscados",
+    "alt": "Tapón de latón con cabeza hexagonal y rosca exterior",
     "caption": "El calibre comprueba la rosca. La cara de sellado necesita su propio criterio de aceptación en el plano."
   },
   {
@@ -596,7 +596,7 @@
     "title": "Cómo mecanizar una carcasa de fundición sin perder el ajuste de los alojamientos",
     "seoTitle": "Sobreespesor de mecanizado en carcasas de fundición",
     "lead": "Evalúe el desplazamiento del macho y el metal disponible en el alojamiento. Defina la sujeción de la brida y cómo comprobar los ajustes tras soltar la pieza.",
-    "alt": "Carcasa de fundición con nervaduras y un orificio central escalonado",
+    "alt": "Alojamiento central y nervios de una carcasa de fundición",
     "caption": "Si el macho se desplaza al fundir la carcasa, el espesor de metal disponible para mecanizar el alojamiento varía a lo largo de su contorno.",
     "published": "2026-11-01"
   },
@@ -607,7 +607,7 @@
     "title": "Aluminio 6061 o 7075 para mecanizado CNC y acabado superficial",
     "seoTitle": "Aluminio 6061 o 7075 para mecanizado CNC y acabados",
     "lead": "Compare resistencia, rigidez y estados de suministro del aluminio 6061 y 7075. Decida cómo limitar la deformación de paredes finas y proteger los ajustes.",
-    "alt": "Carcasas de aluminio con cavidades fresadas y taladros de montaje en el borde",
+    "alt": "Dos carcasas de aluminio con cavidades fresadas y orejetas de fijación taladradas",
     "caption": "La foto muestra las paredes y los taladros de montaje. La aleación y su estado de tratamiento se identifican en el certificado del material."
   }
 ]

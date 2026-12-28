@@ -6,7 +6,7 @@ title: "Order precision CNC machined mounting brackets that fit the machine"
 seoTitle: "Order CNC Machined Mounting Brackets with Fit Checks"
 description: "Quote small batches of precision brackets, verify instrument alignment, and specify first-article, material, finish and service clearance requirements."
 published: "2026-12-09"
-image: {"id": "g19-a1-cover", "src": "/media/product-sources-20261015/p08-1200.webp", "width": 800, "height": 800, "alt": "Dark mounting brackets with end holes shown alongside other machined parts", "caption": "Mounting brackets from the LZZ finished-parts gallery. The frames and end faces show where the mounting holes sit.", "origin": "original-photo"}
+image: {"src": "/media/guide-industrial-20261228/black-parts-1200.webp", "width": 1200, "height": 900, "srcset": "/media/guide-industrial-20261228/black-parts-480.webp 480w, /media/guide-industrial-20261228/black-parts-800.webp 800w, /media/guide-industrial-20261228/black-parts-1200.webp 1200w", "alt": "A black slotted bracket alongside a circular mounting flange", "origin": "image-reference", "id": "g19-a1-cover", "caption": "On a bracket drawing, distinguish mounting slots from cutouts that simply reduce weight."}
 sources: ["https://www.lzz-cnc.com/capabilities/cnc-milling-service/", "https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/", "https://www.lzz-cnc.com/resources/technical-guides/material-and-finish-checklist/", "https://ntrs.nasa.gov/api/citations/19900009424/downloads/19900009424.pdf?attachment=true"]
 ---
 

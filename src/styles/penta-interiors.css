@@ -409,7 +409,7 @@ body.redesign-site[data-penta-sample][data-page-template][data-visual-system][da
   gap:0 clamp(26px,4vw,50px);
   > li.pi-guide-card {display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:24px;align-items:center;padding-block:22px;border-top:1px solid var(--border);margin:0}
   .pi-guide-card > div {min-width:0;padding:0}
-  .pi-guide-card .pi-visual img {aspect-ratio:4/3;object-fit:contain}
+  .pi-guide-card .pi-visual img {height:auto;aspect-ratio:auto;object-fit:contain}
   .pi-guide-card h3 {font-size:clamp(1.375rem,2vw,1.75rem)}
   .pi-guide-card p {font-size:var(--text-body)}
   @media(max-width:1000px){grid-template-columns:1fr}

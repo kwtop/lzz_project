@@ -6,7 +6,7 @@ title: "PEEK machining grades, tolerances and finished surfaces"
 seoTitle: "PEEK Machining Grades, Tolerances and Surface Finish"
 description: "Compare unfilled, glass-filled and carbon-filled PEEK for machined parts. Specify tolerances, stress relief, thin-wall threads, finish and cleanliness."
 published: "2026-12-02"
-image: {"id": "g14-a2-cover", "src": "/media/source-details/peek-parts-poster.webp", "width": 480, "height": 847, "alt": "Finished PEEK parts with rows of mounting holes and narrow slots", "caption": "Finished PEEK parts from the LZZ workshop video archive.", "origin": "original-video-frame"}
+image: {"src": "/media/guide-industrial-20261228/peek-plates-1200.webp", "width": 1200, "height": 900, "srcset": "/media/guide-industrial-20261228/peek-plates-480.webp 480w, /media/guide-industrial-20261228/peek-plates-800.webp 800w, /media/guide-industrial-20261228/peek-plates-1200.webp 1200w", "alt": "Narrow parallel slots in the raised face of a PEEK plate", "origin": "image-reference", "id": "g14-a2-cover", "caption": "On a slotted plate, specify the width of each opening and the minimum wall left between slots."}
 sources: ["https://www.ensingerplastics.com/en-gb/shapes/tecapeek-gf30-natural", "https://www.ensingerplastics.com/en/faq", "https://www.victrex.com/-/media/downloads/datasheets/victrex_tds_450ca30.pdf", "https://www.victrex.com/en/products/polymers/peek-polymers/450g"]
 ---
 

@@ -6,7 +6,7 @@ title: "Design a throttle housing around the bore, shaft and flange"
 seoTitle: "Design a Throttle Housing for Bore, Shaft and Flange Fit"
 description: "Define throttle bore and plate clearance, align shaft bearings and actuator mounts, and check flange and bore dimensions after the chosen finish."
 published: "2026-12-02"
-image: {"id": "g26-a2-cover", "src": "/media/product-sources-20261015/p15-framed-480.webp", "width": 480, "height": 480, "alt": "CAD view of a throttle body showing the round bore and actuator side", "caption": "Throttle housing CAD reference from the LZZ parts gallery.", "origin": "cad-reference"}
+image: {"src": "/media/product-photography-20261018/p15-1440.webp", "width": 1440, "height": 1080, "srcset": "/media/product-photography-20261018/p15-320.webp 320w, /media/product-photography-20261018/p15-480.webp 480w, /media/product-photography-20261018/p15-800.webp 800w, /media/product-photography-20261018/p15-1120.webp 1120w, /media/product-photography-20261018/p15-1440.webp 1440w", "alt": "Throttle housing model with the actuator cover beside the inlet", "origin": "image-reference", "id": "g26-a2-cover", "caption": "The actuator sits beside the inlet. Its mounting position affects clearance for the connector and wiring."}
 sources: ["https://www.bosch-mobility.com/en/solutions/air-management/electronic-throttle-valve/", "https://www.bosch-motorsport.com/content/downloads/Raceparts/Resources/pdf/Data%20sheet_68749835_Electronic_Throttle_Body.pdf"]
 ---
 

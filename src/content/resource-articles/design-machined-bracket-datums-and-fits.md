@@ -6,7 +6,7 @@ title: "Design machined mounting brackets with stable datums and fits"
 seoTitle: "Design CNC Mounting Brackets for Stable Datums and Fits"
 description: "Specify bracket materials, datums, hole and slot positions, pocket reach and workholding. Verify fitted bores and mounting faces after anodizing."
 published: "2026-12-02"
-image: {"id": "g19-a2-cover", "src": "/media/content-image-completion-20261018/p08-selected-348.webp", "width": 348, "height": 312, "alt": "A dark finished mounting bracket with holes on both ends and a ribbed frame", "caption": "Mounting bracket from the LZZ finished-parts gallery.", "origin": "source-retouch", "srcset": "/media/content-image-completion-20261018/p08-selected-160.webp 160w, /media/content-image-completion-20261018/p08-selected-320.webp 320w, /media/content-image-completion-20261018/p08-selected-348.webp 348w"}
+image: {"src": "/media/guide-industrial-20261228/mounting-bracket-1200.webp", "width": 1200, "height": 900, "srcset": "/media/guide-industrial-20261228/mounting-bracket-480.webp 480w, /media/guide-industrial-20261228/mounting-bracket-800.webp 800w, /media/guide-industrial-20261228/mounting-bracket-1200.webp 1200w", "alt": "Black machined bracket with a diagonal web and raised mounting pads", "origin": "image-reference", "id": "g19-a2-cover", "caption": "Dimension the mounting holes from the faces that locate the bracket in the assembly."}
 sources: ["https://www.asme.org/codes-standards/y14-standards"]
 ---
 

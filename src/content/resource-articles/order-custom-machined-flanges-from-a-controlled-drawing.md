@@ -6,7 +6,7 @@ title: "Order a custom machined flange from a controlled drawing"
 seoTitle: "Order Custom Machined Flanges From a Controlled Drawing"
 description: "Quote a nonstandard mounting flange from the actual mate. Set the prototype, dimensional report and first-article approval before committing to a production run."
 published: "2026-12-08"
-image: {"src":"/media/product-sources-20261015/p19-framed-1200.webp","width":800,"height":600,"alt":"Two circular metal parts with stepped faces, central openings and screw holes","caption":"The step and central opening are visible on the left-hand part. A section through the mating assembly shows where a flange seats and what centers it.","id":"g23-a1-cover","origin":"original-photo"}
+image: {"src": "/media/product-photography-20261018/p19-1440.webp", "width": 1440, "height": 1080, "srcset": "/media/product-photography-20261018/p19-320.webp 320w, /media/product-photography-20261018/p19-480.webp 480w, /media/product-photography-20261018/p19-800.webp 800w, /media/product-photography-20261018/p19-1120.webp 1120w, /media/product-photography-20261018/p19-1440.webp 1440w", "alt": "Circular flange with two opposing notches in the bore and drilled mounting holes", "origin": "image-reference", "id": "g23-a1-cover", "caption": "A section through the mating parts shows which face the flange seats on and which diameter centers it."}
 sources: ["https://www.asme.org/codes-standards/find-codes-standards/b16-5-pipe-flanges-flanged-fittings-nps-1-2-nps-24-metric-inch-standard/2025"]
 ---
 

@@ -6,7 +6,7 @@ title: "Choose copper grades, thin-wall limits and plated contact fits"
 seoTitle: "C11000, C10200 and C14500 Copper for CNC Machining"
 description: "Compare copper grades, thin-wall tolerances and contact finishes. Set burr limits, plating thickness and grade or temper verification before machining."
 published: "2026-12-02"
-image: {"id": "g11-a2-cover", "src": "/media/product-sources-20261015/p27-800.webp", "width": 800, "height": 800, "alt": "A batch of turned brass fittings with hex heads and external threads", "caption": "LZZ brass fittings showing turned features and threads. For a copper contact, specify the alloy, temper and plating separately.", "origin": "original-photo", "srcset": "/media/product-sources-20261015/p27-480.webp 480w, /media/product-sources-20261015/p27-800.webp 800w"}
+image: {"src": "/media/penta-rollout-20261017/brass-interface-1440.webp", "width": 1440, "height": 960, "srcset": "/media/penta-rollout-20261017/brass-interface-480.webp 480w, /media/penta-rollout-20261017/brass-interface-800.webp 800w, /media/penta-rollout-20261017/brass-interface-1440.webp 1440w", "alt": "Copper sleeve beside a brass threaded fitting and a black seal", "origin": "image-reference", "id": "g11-a2-cover", "caption": "For a copper contact, specify the alloy, temper and plating separately."}
 sources: ["https://alloys.copper.org/alloy/C11000", "https://alloys.copper.org/alloy/C14500", "https://store.astm.org/e1004-23.html", "https://www.asme.org/getmedia/f22128e5-acad-429d-bc75-0ac4bdffdf44/b46-1-2019-11x17-poster.pdf#page=1", "https://www.aurubis.com/en/finland/industrial-products/circles"]
 ---
 

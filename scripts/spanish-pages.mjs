@@ -11,6 +11,7 @@ import ts from 'typescript';
 import {annotateAnalytics} from './annotate-analytics.mjs';
 import {gallerySpanish} from '../src/lib/gallerySpanish.ts';
 import publications from '../src/data/es/publications.json' with {type:'json'};
+import manuscriptCovers from '../src/data/guideManuscriptCovers.json' with {type:'json'};
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const origin = 'https://www.lzz-cnc.com';
@@ -382,6 +383,7 @@ export function buildSpanish({input = path.join(root, 'dist'), output = input, m
  const routes = routePairs(input);
  const articleMap = new Map(publications.map(item=>[item.en,item]));
  const copy = new Map();
+ for (const {en, es} of Object.values(manuscriptCovers)) copy.set(escape(clean(en.alt)), escape(es.alt));
  for (const article of publications) {
   if (routes.get(article.en)!=='/es'+article.path) throw new Error('Missing Spanish route: '+article.en);
   const page=document(input,article.en);

@@ -6,7 +6,7 @@ title: "Ordering custom PEEK machined parts for heat or chemical duty"
 seoTitle: "Order Custom PEEK Parts with Traceable Stock and Fits"
 description: "Price a PEEK prototype, source documented stock, define hot or wet exposure and verify the material and dimensions of a machined small batch."
 published: "2026-12-14"
-image: {"id": "g14-a1-cover", "src": "/media/source-details/peek-parts-poster.webp", "width": 480, "height": 847, "alt": "Light-colored PEEK plates with narrow slots and rows of holes", "caption": "Slotted PEEK parts from the LZZ workshop. The stock record identifies the grade and resin used for an order.", "origin": "original-video-frame"}
+image: {"src": "/media/guide-industrial-20261228/peek-plates-1200.webp", "width": 1200, "height": 900, "srcset": "/media/guide-industrial-20261228/peek-plates-480.webp 480w, /media/guide-industrial-20261228/peek-plates-800.webp 800w, /media/guide-industrial-20261228/peek-plates-1200.webp 1200w", "alt": "Slotted PEEK plate with mounting holes along the perimeter", "origin": "image-reference", "id": "g14-a1-cover", "caption": "For a slotted plate, the stock record ties the material grade to the order."}
 sources: ["https://www.lzz-cnc.com/capabilities/plastic-machined-parts/", "https://www.ensingerplastics.com/en/shapes/tecapeek-natural", "https://www.victrex.com/en/products/polymers/peek-polymers", "https://www.lzz-cnc.com/resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/", "https://www.lzz-cnc.com/about/how-we-work/"]
 ---
 

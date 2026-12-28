@@ -6,7 +6,7 @@ title: "How to order a precision stepped shaft and approve the first article"
 seoTitle: "Order Precision Stepped Shafts and Check the First Part"
 description: "Quote stepped shafts from the finished drawing. Set prototype fit checks, bearing-seat and runout reporting, material, hardness and first-article approval."
 published: "2026-12-03"
-image: {"id": "g20-a1-cover", "src": "/media/source-details/metal-turned-shaft-1200.webp", "width": 1080, "height": 1080, "alt": "Stepped machined shaft with smooth diameters, a flange and a threaded section", "caption": "Stepped and threaded shaft from the LZZ workshop photo archive.", "origin": "original-photo", "srcset": "/media/source-details/metal-turned-shaft-480.webp 480w, /media/source-details/metal-turned-shaft-800.webp 800w, /media/source-details/metal-turned-shaft-1200.webp 1080w"}
+image: {"src": "/media/penta-rollout-20261017/steel-datums-1440.webp", "width": 1440, "height": 960, "srcset": "/media/penta-rollout-20261017/steel-datums-480.webp 480w, /media/penta-rollout-20261017/steel-datums-800.webp 800w, /media/penta-rollout-20261017/steel-datums-1440.webp 1440w", "alt": "Turned shaft with two shoulders and a separate sleeve", "origin": "image-reference", "id": "g20-a1-cover", "caption": "The sleeve seats against a shoulder. Specify the journal diameter and the axial position of that shoulder separately."}
 sources: ["https://www.asme.org/codes-standards/find-codes-standards/y14-5-dimensioning-tolerancing"]
 ---
 

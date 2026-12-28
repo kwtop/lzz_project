@@ -6,7 +6,7 @@ title: "Intercooler end tank design for ports, walls and joints"
 seoTitle: "Intercooler End Tank Design: Ports, Walls and Weld Access"
 description: "A port 140 mm from its pivot shifts about 2.4 mm with a 1° rotation. Compare billet and fabricated tanks, wall thickness and clearance for welding."
 published: "2026-12-03"
-image: {"id": "g28-a2-cover", "src": "/media/source-details/intercooler-original-1200.webp", "width": 1200, "height": 1600, "alt": "Aluminum intercooler with a finned core, joined end tanks and two threaded bosses", "caption": "Intercooler assembly from the LZZ reference gallery, showing a finned core and tank interfaces.", "origin": "original-photo", "srcset": "/media/source-details/intercooler-original-480.webp 480w, /media/source-details/intercooler-original-800.webp 800w, /media/source-details/intercooler-original-1200.webp 1200w"}
+image: {"src": "/media/product-photography-20261018/p12-1440.webp", "width": 1440, "height": 1080, "srcset": "/media/product-photography-20261018/p12-320.webp 320w, /media/product-photography-20261018/p12-480.webp 480w, /media/product-photography-20261018/p12-800.webp 800w, /media/product-photography-20261018/p12-1120.webp 1120w, /media/product-photography-20261018/p12-1440.webp 1440w", "alt": "Intercooler end tank meeting the edge of the finned core", "origin": "image-reference", "id": "g28-a2-cover", "caption": "The tank has to seat against the edge of the core. Give the shop the dimensions of that joint before it machines the tank."}
 sources: ["https://www.garrettmotion.com/racing-and-performance/choosing-a-turbocharger/turbo-system-optimization/", "https://www.aluminum.org/sites/default/files/2021-09/DesigningAluminumStructuresFAQs20201012_0.pdf#page=3"]
 ---
 

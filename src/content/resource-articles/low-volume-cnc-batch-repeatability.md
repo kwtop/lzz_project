@@ -6,7 +6,7 @@ title: "Keep a low-volume CNC batch consistent across releases"
 seoTitle: "CNC Batch Repeatability, Inspection and Traceability"
 description: "Keep low-volume CNC batches consistent through fixture and tool changes. Define in-process readings, lot traceability, matched sets and repeat-order approval."
 published: "2026-12-06"
-image: {"id":"g06-a2-cover","src":"/media/source-details/metal-turned-batch-1200.webp","srcset":"/media/source-details/metal-turned-batch-480.webp 480w, /media/source-details/metal-turned-batch-800.webp 800w, /media/source-details/metal-turned-batch-1200.webp 1080w","width":1080,"height":1440,"alt":"Row of repeated stepped turned parts on a light work surface","caption":"Turned-part batch from the LZZ photo archive. Part and lot IDs on an order tie the inspection record to the pieces shipped.","origin":"original-photo"}
+image: {"src": "/media/guide-industrial-20261228/production-pins-1200.webp", "width": 1200, "height": 900, "srcset": "/media/guide-industrial-20261228/production-pins-480.webp 480w, /media/guide-industrial-20261228/production-pins-800.webp 800w, /media/guide-industrial-20261228/production-pins-1200.webp 1200w", "alt": "Six matching turned pins with stepped ends and narrow collars", "origin": "image-reference", "id": "g06-a2-cover", "caption": "Part and lot numbers link the inspection report to the pins in a shipment."}
 sources: ["https://www.itl.nist.gov/div898/handbook/pmc/section2/pmc21.htm"]
 ---
 

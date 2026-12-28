@@ -6,7 +6,7 @@ title: "Design machined acetal parts for press fits and working surfaces"
 seoTitle: "Acetal Machining, Stock Selection and Press Fits"
 description: "Compare POM-C and POM-H stock, calculate a sleeve’s press-fit range, and specify inspection, thread engagement and burr limits for machined acetal parts."
 published: "2026-12-08"
-image: {"src":"/media/source-details/plastic-pom-gears-poster.webp","width":480,"height":853,"alt":"White POM gear with a raised central hub and bore","caption":"The hub bore is a working surface on this POM gear. Specify its fit and measurement condition separately from the tooth geometry.","id":"g16-a2-cover","origin":"original-photo"}
+image: {"src": "/media/guide-industrial-20261228/acetal-gear-1200.webp", "width": 1200, "height": 900, "srcset": "/media/guide-industrial-20261228/acetal-gear-480.webp 480w, /media/guide-industrial-20261228/acetal-gear-800.webp 800w, /media/guide-industrial-20261228/acetal-gear-1200.webp 1200w", "alt": "Close view of the hub bore and straight teeth of a POM gear", "origin": "image-reference", "id": "g16-a2-cover", "caption": "The hub bore is a working surface on this POM gear. Specify its fit and measurement condition separately from the tooth geometry."}
 sources: ["https://www.ensingerplastics.com/en-us/shapes/acetal-tecaform-ah-natural","https://www.ensingerplastics.com/en-us/shapes/high-strength-acetal-tecaform-ad-hm-natural","https://www.delrin.com/discover-how-to-select-the-ideal-grade-of-delrin-for-your-engineering-components/","https://www.iso.org/standard/80702.html"]
 ---
 

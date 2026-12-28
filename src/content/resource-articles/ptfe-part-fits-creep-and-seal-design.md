@@ -6,7 +6,7 @@ title: "PTFE part design for fits, creep and seals"
 seoTitle: "PTFE Part Design for Machined Fits, Creep and Seals"
 description: "Compare virgin and filled PTFE, account for temperature and creep in fitted parts, and choose measurable specifications for seals, lips and coatings."
 published: "2026-12-03"
-image: {"id": "g15-a2-cover", "src": "/media/source-details/plastic-ptfe-batch-1200.webp", "width": 1200, "height": 1601, "alt": "Small white machined PTFE components with rows of holes", "caption": "Machined components from the LZZ PTFE photo archive.", "origin": "original-photo", "srcset": "/media/source-details/plastic-ptfe-batch-480.webp 480w, /media/source-details/plastic-ptfe-batch-800.webp 800w, /media/source-details/plastic-ptfe-batch-1200.webp 1200w"}
+image: {"src": "/media/guide-industrial-20261228/ptfe-pads-1200.webp", "width": 1200, "height": 900, "srcset": "/media/guide-industrial-20261228/ptfe-pads-480.webp 480w, /media/guide-industrial-20261228/ptfe-pads-800.webp 800w, /media/guide-industrial-20261228/ptfe-pads-1200.webp 1200w", "alt": "Flat white PTFE strips with recessed holes for fasteners", "origin": "image-reference", "id": "g15-a2-cover", "caption": "A thin PTFE strip can change thickness under load. Specify whether the thickness limit applies before installation or under compression."}
 sources: ["https://www.ensingerplastics.com/en-gb/thermoplastic-materials/ptfe-material", "https://www.iso.org/standard/80702.html"]
 ---
 

@@ -1,5 +1,6 @@
 import {photo} from './evidence';
 import {productGuideCovers} from './productTechnicalGuides';
+import manuscriptCovers from './guideManuscriptCovers.json';
 import {siteImage,type SiteImageId} from './siteImages';
 import {processDisplay} from './processImageDisplays';
 
@@ -42,6 +43,10 @@ export function capabilityScene(slug:string):InteriorImage {
 
 export const resourceCovers:Record<string,InteriorImage>={
  ...productGuideCovers,
+ ...Object.fromEntries(Object.entries(manuscriptCovers).map(([slug, cover]) => [slug, {
+  id:cover.sourceId+'-cover', src:cover.src, srcset:cover.srcset, width:cover.width, height:cover.height,
+  origin:cover.origin, alt:cover.en.alt, caption:cover.en.caption,
+ }])),
  'cnc-machining-cost-factors':{...siteImage('guide-quotations'),caption:'Machining cost review · illustration'},
  'rfq-checklist':siteImage('guide-rfq'),
  'critical-features-cnc-drawing':siteImage('guide-critical-features'),

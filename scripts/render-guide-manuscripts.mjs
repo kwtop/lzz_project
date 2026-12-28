@@ -198,13 +198,13 @@ async function renderGuide({title,fragment}, route, positions, lang, cover) {
     const {sourceId,src,srcset,width,height} = cover;
     const {alt,caption,lead} = cover[lang];
     const figure = $('.rs-guide-head .pi-guide-cover');
-    if (figure.length !== 1 || figure.find('img').length !== 1 || !caption || !alt || !lead) {
+    if (figure.length !== 1 || figure.find('img').length !== 1 || !caption || !alt || !lead || !cover.origin) {
       throw new Error('Incomplete manuscript cover: '+route);
     }
     $('article.rs-guide').attr('data-article-source',sourceId);
     $('.rs-head-copy > p').first().text(lead);
     figure.find('source,figcaption').remove();
-    figure.add(figure.find('picture,img')).attr('data-image-origin','original-photo');
+    figure.add(figure.find('picture,img')).attr('data-image-origin',cover.origin);
     figure.find('picture').attr('data-visual-id',sourceId+'-cover');
     figure.find('img').attr({src,srcset,width,height,alt});
     figure.append($('<figcaption></figcaption>').text(caption));

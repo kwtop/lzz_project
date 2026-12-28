@@ -6,7 +6,7 @@ title: "Order custom indexing plungers for an existing fixture"
 seoTitle: "Order Custom Indexing Plungers for Existing Fixtures"
 description: "Quote a custom indexing plunger with the mating fixture, pin and spring scope. Check installed positions and specify first-article and cycle evidence."
 published: "2026-12-12"
-image: {"src": "/media/product-sources-20261015/p32-framed-800.webp", "srcset": "/media/product-sources-20261015/p32-framed-480.webp 480w, /media/product-sources-20261015/p32-framed-800.webp 630w", "width": 630, "height": 420, "origin": "original-photo", "id": "g29-a1-cover", "alt": "Indexing plunger with a threaded body, hex nut and projecting pin", "caption": "The nut locates the plunger on the fixture. Dimension both pin positions from the installed shoulder."}
+image: {"src": "/media/product-photography-20261018/p32-1440.webp", "width": 1440, "height": 1080, "srcset": "/media/product-photography-20261018/p32-320.webp 320w, /media/product-photography-20261018/p32-480.webp 480w, /media/product-photography-20261018/p32-800.webp 800w, /media/product-photography-20261018/p32-1120.webp 1120w, /media/product-photography-20261018/p32-1440.webp 1440w", "alt": "Indexing plunger with a threaded body, locknut and projecting pin", "origin": "image-reference", "id": "g29-a1-cover", "caption": "The nut locates the plunger on the fixture. Dimension both pin positions from the installed shoulder."}
 sources: ["https://www.lzz-cnc.com/machined-parts/gallery/precision-stainless-steel-indexing-plunger-manufacturer-and-spring-loaded-locking-pin-supplier/", "https://www.lzz-cnc.com/resources/technical-guides/material-and-finish-checklist/", "https://www.lzz-cnc.com/resources/technical-guides/what-matters-when-ordering-a-custom-indexing-plunger/"]
 ---
 

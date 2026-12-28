@@ -6,7 +6,7 @@ title: "Ordering custom CNC throttle-body housings"
 seoTitle: "Order Custom CNC Throttle-Body Housings and Check Fit"
 description: "Quote a billet throttle housing from approved CAD. Verify shaft alignment and the first article, and separate housing supply from calibration and testing."
 published: "2026-12-11"
-image: {"id": "g26-a1-cover", "src": "/media/product-sources-20261015/p15-framed-480.webp", "width": 480, "height": 480, "alt": "Throttle housing CAD view showing a circular bore and the actuator side", "caption": "Throttle housing CAD reference from the LZZ gallery. Review the bore, shaft supports and actuator interface together.", "origin": "cad-reference"}
+image: {"src": "/media/product-photography-20261018/p15-1440.webp", "width": 1440, "height": 1080, "srcset": "/media/product-photography-20261018/p15-320.webp 320w, /media/product-photography-20261018/p15-480.webp 480w, /media/product-photography-20261018/p15-800.webp 800w, /media/product-photography-20261018/p15-1120.webp 1120w, /media/product-photography-20261018/p15-1440.webp 1440w", "alt": "Throttle body design showing the circular inlet and side actuator housing", "origin": "image-reference", "id": "g26-a1-cover", "caption": "Review the bore, shaft supports and actuator interface together in the throttle body model."}
 sources: ["https://www.lzz-cnc.com/machined-parts/gallery/custom-cnc-machined-electronic-throttle-body-manufacturer-and-automotive-prototype-supplier/", "https://www.lzz-cnc.com/resources/technical-guides/critical-features-cnc-drawing/", "https://www.bosch-mobility.com/en/solutions/air-management/electronic-throttle-valve/"]
 ---
 

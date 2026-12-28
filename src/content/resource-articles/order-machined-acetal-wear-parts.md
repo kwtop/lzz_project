@@ -6,7 +6,7 @@ title: "How to order machined acetal wear parts"
 seoTitle: "Order Machined Acetal Wear Parts, Guides and Bushings"
 description: "Source small batches of machined acetal and Delrin. Compare prototype costs, qualify the sliding pair and verify stock and turned dimensions on delivery."
 published: "2026-12-11"
-image: {"id": "g16-a1-cover", "src": "/media/source-details/plastic-pom-gears-poster.webp", "width": 480, "height": 853, "alt": "White acetal gear with a raised hub and central bore", "caption": "This acetal gear has a raised hub and a working bore. Specify the stock grade and the condition for measuring that bore.", "origin": "original-photo"}
+image: {"src": "/media/guide-industrial-20261228/acetal-gear-1200.webp", "width": 1200, "height": 900, "srcset": "/media/guide-industrial-20261228/acetal-gear-480.webp 480w, /media/guide-industrial-20261228/acetal-gear-800.webp 800w, /media/guide-industrial-20261228/acetal-gear-1200.webp 1200w", "alt": "White acetal spur gear with a raised hub and a central bore", "origin": "image-reference", "id": "g16-a1-cover", "caption": "This acetal gear has a raised hub and a working bore. Specify the stock grade and the condition for measuring that bore."}
 sources: ["https://www.lzz-cnc.com/capabilities/plastic-machined-parts/", "https://store.astm.org/standards/d6100", "https://www.delrin.com/discover-how-to-select-the-ideal-grade-of-delrin-for-your-engineering-components/", "https://www.lzz-cnc.com/resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/"]
 ---
 

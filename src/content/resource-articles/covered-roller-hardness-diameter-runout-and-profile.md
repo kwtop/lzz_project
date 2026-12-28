@@ -6,7 +6,7 @@ title: "Covered roller hardness, finished diameter, runout and profile"
 seoTitle: "Covered Roller Hardness, Diameter, Runout and Profiles"
 description: "Specify cover hardness, finished diameter, chemical and load duty, bore-referenced runout and smooth or grooved profiles for covered rollers."
 published: "2026-12-03"
-image: {"id": "g32-a2-cover", "src": "/media/source-details/covered-rollers-1200.webp", "width": 1200, "height": 1200, "alt": "Three pale covered rollers with exposed metal shaft ends", "caption": "Covered rollers from the LZZ parts archive. The specified compound and hardness must come from the drawing.", "origin": "original-photo", "srcset": "/media/source-details/covered-rollers-480.webp 480w, /media/source-details/covered-rollers-800.webp 800w, /media/source-details/covered-rollers-1200.webp 1200w"}
+image: {"src": "/media/guide-industrial-20261228/covered-rollers-1200.webp", "width": 1200, "height": 900, "srcset": "/media/guide-industrial-20261228/covered-rollers-480.webp 480w, /media/guide-industrial-20261228/covered-rollers-800.webp 800w, /media/guide-industrial-20261228/covered-rollers-1200.webp 1200w", "alt": "Stepped journals projecting from the ends of three covered rollers", "origin": "image-reference", "id": "g32-a2-cover", "caption": "Specify the compound and hardness on the drawing. Rollers with different compounds can look alike."}
 sources: ["https://store.astm.org/standards/d2240", "https://www.iso.org/standard/67997.html", "https://www.iso.org/standard/89293.html"]
 ---
 

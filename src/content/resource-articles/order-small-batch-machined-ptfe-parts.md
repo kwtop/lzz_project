@@ -6,7 +6,7 @@ title: "Order small batches of machined PTFE parts"
 seoTitle: "Order Machined PTFE Parts with Traceable Formulations"
 description: "Quote turned and milled PTFE parts in small batches. Define the grade, temperature, chemical exposure, prototype checks and conditions for inspection."
 published: "2026-12-12"
-image: {"id": "g15-a1-cover", "src": "/media/source-details/plastic-ptfe-batch-1200.webp", "width": 1200, "height": 1601, "alt": "White machined PTFE parts with drilled holes packed in a carton", "caption": "For a repeat order, the batch number links these PTFE parts to the stock grade and formulation.", "origin": "original-photo", "srcset": "/media/source-details/plastic-ptfe-batch-480.webp 480w, /media/source-details/plastic-ptfe-batch-800.webp 800w, /media/source-details/plastic-ptfe-batch-1200.webp 1200w"}
+image: {"src": "/media/guide-industrial-20261228/ptfe-pads-1200.webp", "width": 1200, "height": 900, "srcset": "/media/guide-industrial-20261228/ptfe-pads-480.webp 480w, /media/guide-industrial-20261228/ptfe-pads-800.webp 800w, /media/guide-industrial-20261228/ptfe-pads-1200.webp 1200w", "alt": "Six white PTFE pads with two countersunk mounting holes apiece", "origin": "image-reference", "id": "g15-a1-cover", "caption": "For a repeat order, the batch number links these PTFE parts to the stock grade and formulation."}
 sources: ["https://www.lzz-cnc.com/capabilities/plastic-machined-parts/", "https://www.ensingerplastics.com/en-gb/thermoplastic-materials/ptfe-material", "https://store.astm.org/standards/d4894", "https://www.lzz-cnc.com/resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/"]
 ---
 

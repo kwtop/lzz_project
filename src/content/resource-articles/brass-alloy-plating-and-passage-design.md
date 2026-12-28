@@ -6,7 +6,7 @@ title: "Choose a CNC brass grade and specify the finished interfaces"
 seoTitle: "C36000 vs C26000 vs C69300 Brass for CNC Machining"
 description: "Which brass grade fits your part? Compare C36000, C26000 and C69300, calculate how nickel plating changes a bore and control burrs in intersecting passages."
 published: "2026-12-05"
-image: {"id":"g12-a2-cover","src":"/media/source-details/metal-brass-batch-1200.webp","srcset":"/media/source-details/metal-brass-batch-480.webp 480w, /media/source-details/metal-brass-batch-800.webp 800w, /media/source-details/metal-brass-batch-1200.webp 1200w","width":1200,"height":1200,"alt":"Batch of brass fittings with hexagonal bodies and threaded ends","caption":"Threaded fittings from the LZZ brass photo archive. The stock certificate identifies the alloy and condition on an order.","origin":"original-photo"}
+image: {"src": "/media/guide-industrial-20261228/brass-adapters-1200.webp", "width": 1200, "height": 900, "srcset": "/media/guide-industrial-20261228/brass-adapters-480.webp 480w, /media/guide-industrial-20261228/brass-adapters-800.webp 800w, /media/guide-industrial-20261228/brass-adapters-1200.webp 1200w", "alt": "Brass hex adapters showing the internal and external threads", "origin": "image-reference", "id": "g12-a2-cover", "caption": "A section view shows how the two threaded ends connect. The stock certificate identifies the brass alloy and condition."}
 sources: ["https://alloys.copper.org/alloy/C36000","https://alloys.copper.org/alloy/C26000","https://alloys.copper.org/alloy/C69300","https://www.asme.org/getmedia/f22128e5-acad-429d-bc75-0ac4bdffdf44/b46-1-2019-11x17-poster.pdf#page=1"]
 ---
 

@@ -4,15 +4,16 @@ import {guidePath} from '../data/guidePaths';
 import Layout from '../layouts/Layout.astro';
 import PentaVisual from './PentaVisual.astro';
 import ImmersiveInnerHero from './ImmersiveInnerHero.astro';
-import {resourceCovers} from '../data/pentaInteriors';
+import {resourceCovers as defaultCovers} from '../data/pentaInteriors';
 import {resourceGroups,resourceLibrary,libraryGuide,orderingStages} from '../data/resourceLibrary';
 import {productTechnicalGuides} from '../data/productTechnicalGuides';
-import {publishedResourceArticles} from '../data/publishedResourceArticles';
+import {publishedResourceArticles,revisedTechnicalCovers} from '../data/publishedResourceArticles';
 import {siteOrigin} from '../data/seo';
 import '../styles/resources-hierarchy.css';
 import '../styles/product-guides.css';
 interface Props {kind:'hub'|'ordering'|'machining'}
 const {kind}=Astro.props;
+const resourceCovers={...defaultCovers,...revisedTechnicalCovers};
 const metadata={
  hub:{title:'CNC Machining Resources: Design, Cost and Ordering Guides',description:'CNC machining resources for buyers and engineers: design drawings, tolerances, materials, cost comparisons, RFQ preparation, inspection and shipping.',heading:'Resources for CNC machining'},
  ordering:{title:'CNC Machining RFQ, Quotation and Ordering Guides',description:'CNC machining purchasing guides for RFQs, quotation comparisons, first article inspection, small batch release, packaging and international shipping.',heading:'RFQ & ordering'},

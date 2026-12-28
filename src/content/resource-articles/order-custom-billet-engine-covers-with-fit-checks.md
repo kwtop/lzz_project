@@ -6,7 +6,7 @@ title: "Order billet engine covers with a first-article fit check"
 seoTitle: "Order Billet Engine Covers and Check the First Article"
 description: "Quote a billet engine cover from the actual engine and mounting section. Check hardware clearance, seal fit and finish on one cover before releasing the batch."
 published: "2026-12-06"
-image: {"id":"g27-a1-cover","src":"/media/source-details/engine-cover-original-1200.webp","srcset":"/media/source-details/engine-cover-original-480.webp 480w, /media/source-details/engine-cover-original-800.webp 800w, /media/source-details/engine-cover-original-1200.webp 1080w","width":1080,"height":814,"alt":"Curved machined metal cover held in a hand, with visible lines from the cutter","caption":"Original cover reference from the LZZ archive, showing the curved face and tool marks. Fit is checked on the hardware specified for the order.","origin":"reference-photo"}
+image: {"src": "/media/product-photography-20261018/p13-1440.webp", "width": 1440, "height": 1080, "srcset": "/media/product-photography-20261018/p13-320.webp 320w, /media/product-photography-20261018/p13-480.webp 480w, /media/product-photography-20261018/p13-800.webp 800w, /media/product-photography-20261018/p13-1120.webp 1120w, /media/product-photography-20261018/p13-1440.webp 1440w", "alt": "Curved machined cover with fine parallel passes across the face", "origin": "image-reference", "id": "g27-a1-cover", "caption": "The tool marks follow the curved face. Check the fit on the mating hardware specified for the order."}
 sources: ["https://www.asme.org/getmedia/f22128e5-acad-429d-bc75-0ac4bdffdf44/b46-1-2019-11x17-poster.pdf#page=1"]
 ---
 

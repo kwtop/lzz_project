@@ -6,7 +6,7 @@ title: "Order a machined roller core for a new or recovered cover"
 seoTitle: "Machined Roller Cores and Covered Roller Quotes"
 description: "Price a machined core, recovery job or covered roller. Specify the running axis, the cover and bond evidence, then verify fit on the first piece."
 published: "2026-12-08"
-image: {"src":"/media/source-details/covered-rollers-1200.webp","width":1200,"height":1200,"alt":"Three pale covered rollers laid side by side","caption":"The three rollers have a continuous cover. On the drawing, relate the finished cover profile to the axis that locates the roller in the machine.","srcset":"/media/source-details/covered-rollers-480.webp 480w, /media/source-details/covered-rollers-800.webp 800w, /media/source-details/covered-rollers-1200.webp 1200w","id":"g32-a1-cover","origin":"original-photo"}
+image: {"src": "/media/guide-industrial-20261228/covered-rollers-1200.webp", "width": 1200, "height": 900, "srcset": "/media/guide-industrial-20261228/covered-rollers-480.webp 480w, /media/guide-industrial-20261228/covered-rollers-800.webp 800w, /media/guide-industrial-20261228/covered-rollers-1200.webp 1200w", "alt": "Three pale green covered rollers with stepped shaft ends", "origin": "image-reference", "id": "g32-a1-cover", "caption": "The three rollers have a continuous cover. On the drawing, relate the finished cover profile to the axis that locates the roller in the machine."}
 sources: ["https://store.astm.org/standards/d429","https://store.astm.org/standards/d2240"]
 ---
 

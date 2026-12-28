@@ -1,4 +1,7 @@
 /* Long-form additions keep the established resource layout and type system. */
+/* Keep the full part visible, including both ends of shafts and guide strips. */
+main#main .rs-guide-head .pi-guide-cover[data-image-origin="image-reference"] .editorial-picture{height:auto;background:transparent}
+main#main .rs-guide-head .pi-guide-cover[data-image-origin="image-reference"] img{display:block;width:100%;height:auto;max-height:none;aspect-ratio:auto;object-fit:contain}
 .redesign-site .rs-long-guide .rs-head-copy .rs-editorial-meta{display:flex;flex-wrap:wrap;gap:8px 24px;margin-top:24px;font-size:14px;line-height:1.6;color:var(--muted)}
 .redesign-site .rs-long-guide .rs-editorial-meta a{text-decoration:underline;text-underline-offset:4px}
 .redesign-site .rs-long-guide .rs-prose-content>h3{margin-top:30px;margin-bottom:12px;font-size:24px;line-height:1.3}

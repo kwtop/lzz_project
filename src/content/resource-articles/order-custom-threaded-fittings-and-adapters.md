@@ -6,7 +6,7 @@ title: "Order custom threaded fittings from verified mating connections"
 seoTitle: "Order Custom Threaded Fittings and Adapters"
 description: "Give suppliers both mating ports, seals and wrench clearance. Price CNC-machined fittings and set first-article, thread inspection and leak test requirements."
 published: "2026-12-08"
-image: {"src":"/media/source-details/metal-brass-batch-1200.webp","width":1200,"height":1200,"alt":"Batch of brass fittings with hex flats and threaded ends","caption":"Hex flats provide a place for a wrench. The mating-port drawing tells you which surface seals and how much room the tool has.","srcset":"/media/source-details/metal-brass-batch-480.webp 480w, /media/source-details/metal-brass-batch-800.webp 800w, /media/source-details/metal-brass-batch-1200.webp 1200w","id":"g22-a1-cover","origin":"original-photo"}
+image: {"src": "/media/guide-industrial-20261228/brass-adapters-1200.webp", "width": 1200, "height": 900, "srcset": "/media/guide-industrial-20261228/brass-adapters-480.webp 480w, /media/guide-industrial-20261228/brass-adapters-800.webp 800w, /media/guide-industrial-20261228/brass-adapters-1200.webp 1200w", "alt": "Three threaded adapters with hex flats for a wrench", "origin": "image-reference", "id": "g22-a1-cover", "caption": "Hex flats provide a place for a wrench. The mating-port drawing tells you which surface seals and how much room the tool has."}
 sources: ["https://www.asme.org/codes-standards/find-codes-standards/b1201-pipe-threads-general-purpose-inch","https://www.parker.com/content/dam/Parker-com/Literature/Quick-Coupling/Support-files/Port_End_Assembly_Guide.pdf"]
 ---
 

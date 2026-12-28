@@ -6,7 +6,7 @@ title: "Quote finish machining for customer-supplied castings"
 seoTitle: "Quote Casting Finish Machining from Customer Blanks"
 description: "Compare quotes for machining supplied castings. Define usable stock, foundry responsibilities, finished datums, porosity criteria and separate leak tests."
 published: "2026-12-03"
-image: {"id": "g08-a1-cover", "src": "/media/product-sources-20261015/p18-framed-800.webp", "width": 640, "height": 640, "alt": "Cast housing with a central bore, radial ribs and mounting lugs", "caption": "Cast housing from the LZZ parts gallery. The drawing establishes which faces and bores need machining.", "origin": "original-photo", "srcset": "/media/product-sources-20261015/p18-framed-480.webp 480w, /media/product-sources-20261015/p18-framed-800.webp 640w"}
+image: {"src": "/media/product-photography-20261018/p18-1440.webp", "width": 1440, "height": 1080, "srcset": "/media/product-photography-20261018/p18-320.webp 320w, /media/product-photography-20261018/p18-480.webp 480w, /media/product-photography-20261018/p18-800.webp 800w, /media/product-photography-20261018/p18-1120.webp 1120w, /media/product-photography-20261018/p18-1440.webp 1440w", "alt": "Cast housing with radial ribs around a stepped central bore", "origin": "image-reference", "id": "g08-a1-cover", "caption": "On a ribbed casting, mark the faces and bores that need machining and the surfaces that can stay as cast."}
 sources: ["https://store.astm.org/e0155-20r26.html"]
 ---
 

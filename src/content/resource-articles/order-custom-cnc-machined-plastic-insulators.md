@@ -6,7 +6,7 @@ title: "Order custom CNC-machined plastic insulators"
 seoTitle: "Order CNC Machined Plastic Insulators and Prototypes"
 description: "Prepare a quote for machined plastic insulators. Specify grade, lot traceability, mounted fit, dimensional checks and any separate electrical test."
 published: "2026-12-05"
-image: {"id":"g30-a1-cover","src":"/media/Custom-OEM-CNC-Machined-Non-Metallic-Components-Insulating-Parts-1764557225251--5ba2c574ee.webp","width":800,"height":800,"alt":"Pale circular machined component with radial slots, holes and a raised central boss","caption":"Component reference from the LZZ insulating-parts gallery, showing slots and mounting features. The order drawing identifies the polymer and electrical requirements.","origin":"image-reference"}
+image: {"src": "/media/product-photography-20261018/p20-1440.webp", "width": 1440, "height": 1080, "srcset": "/media/product-photography-20261018/p20-320.webp 320w, /media/product-photography-20261018/p20-480.webp 480w, /media/product-photography-20261018/p20-800.webp 800w, /media/product-photography-20261018/p20-1120.webp 1120w, /media/product-photography-20261018/p20-1440.webp 1440w", "alt": "Ivory insulating disc with a stepped hub and radial slots", "origin": "image-reference", "id": "g30-a1-cover", "caption": "The drawing identifies the polymer and the electrical requirements for the installed insulator."}
 sources: ["https://webstore.iec.ch/en/publication/1101"]
 ---
 
