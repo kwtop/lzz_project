@@ -4,6 +4,7 @@ import {fileURLToPath} from 'node:url';
 import {createSatteriMarkdownProcessor} from '@astrojs/markdown-satteri';
 import {load} from 'cheerio';
 import lastModified from '../src/data/pageLastModified.json' with {type:'json'};
+import covers from '../src/data/guideManuscriptCovers.json' with {type:'json'};
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const source = path.join(root, 'src/content/resource-guide-manuscripts');
@@ -11,6 +12,18 @@ const spanishSource = path.join(root, 'src/content/resource-guide-manuscripts-es
 const dist = path.join(root, 'dist');
 const site = 'https://www.lzz-cnc.com';
 const sectionPositions = {
+  'why-machined-plastic-parts-need-defined-measurement-conditions': {
+    'measurement-state': 0, 'grade-and-stock': 1, 'temperature-and-clearance': 1,
+    'clamping-and-contact': 2, 'machining-and-acceptance': 3, 'receiving-checklist': 7,
+  },
+  'how-to-specify-fits-and-runout-on-turned-parts': {
+    'identify-interfaces': 0, 'size-location-runout': 3, 'selecting-a-fit': 1,
+    'holding-and-secondary-work': 5, 'measurement-and-finish': 6, 'turned-checklist': 7,
+  },
+  'choosing-thread-and-seal-requirements-for-machined-fittings': {
+    'connection-definition': 0, 'sealing-interface': 4, 'connection-families': 1,
+    'passages-and-edges': 6, 'separate-checks': 4, 'fitting-checklist': 7,
+  },
   'designing-aluminum-enclosures-for-cnc-machining': {
     'working-surfaces': 3, 'pockets-and-walls': 1, 'cutting-access': 2,
     'final-condition': 5, 'release-checklist': 7,
@@ -88,11 +101,11 @@ for (const file of files) {
     spanish.fragment(el).attr('id',english.fragment(originalHeadings[index]).attr('id'));
   });
   await localizeLinks(spanish.fragment, route);
-  await renderGuide(english,route,positions,'en');
-  await renderGuide(spanish,spanishPath,positions,'es');
+  await renderGuide(english,route,positions,'en',covers[slug]);
+  await renderGuide(spanish,spanishPath,positions,'es',covers[slug]);
 }
 
-async function renderGuide({title,fragment}, route, positions, lang) {
+async function renderGuide({title,fragment}, route, positions, lang, cover) {
   const output = outputFor(route);
   const $ = load(await fs.readFile(output, 'utf8'));
   const body = $('.rs-guide-body');
@@ -181,6 +194,23 @@ async function renderGuide({title,fragment}, route, positions, lang) {
   const dateLabel = new Intl.DateTimeFormat(lang==='es'?'es':'en-US',{month:'long',day:'numeric',timeZone:'UTC',year:'numeric'})
     .format(new Date(updated+'T00:00:00Z'));
   $('.rs-head-copy h1').text(title);
+  if (cover) {
+    const {sourceId,src,srcset,width,height} = cover;
+    const {alt,caption,lead} = cover[lang];
+    const figure = $('.rs-guide-head .pi-guide-cover');
+    if (figure.length !== 1 || figure.find('img').length !== 1 || !caption || !alt || !lead) {
+      throw new Error('Incomplete manuscript cover: '+route);
+    }
+    $('article.rs-guide').attr('data-article-source',sourceId);
+    $('.rs-head-copy > p').first().text(lead);
+    figure.find('source,figcaption').remove();
+    figure.add(figure.find('picture,img')).attr('data-image-origin','original-photo');
+    figure.find('picture').attr('data-visual-id',sourceId+'-cover');
+    figure.find('img').attr({src,srcset,width,height,alt});
+    figure.append($('<figcaption></figcaption>').text(caption));
+    $('meta[property="og:image"],meta[name="twitter:image"]').attr('content',site+src);
+    $('meta[property="og:image:alt"],meta[name="twitter:image:alt"]').attr('content',alt);
+  }
   $('.rs-editorial-meta time').attr('datetime',updated).text(dateLabel);
   $('script[type="application/ld+json"]').each((_, element) => {
     const data = JSON.parse($(element).text());
@@ -188,6 +218,11 @@ async function renderGuide({title,fragment}, route, positions, lang) {
     if (article) {
       article.headline = title;
       article.dateModified = updated;
+      if (cover) {
+        article.image = site + cover.src;
+        const citations = [...existingLinks].filter(link => new URL(link).origin !== site);
+        article.citation = [...new Set([...(article.citation || []), ...citations])];
+      }
       $(element).text(JSON.stringify(data).replaceAll('<','\\u003c'));
     }
   });

@@ -161,3 +161,11 @@ In-place bilingual revisions at the original URLs. Full manuscripts from the app
 - G06-A1 · /resources/ordering/prototype-vs-small-batch-cnc/ · /es/recursos/pedidos/prototipo-o-serie-corta/ · /media/source-details/finish-coated-bars-1200.webp · 2748 to 2719 words
 - G08-A2 · /resources/technical-guides/what-to-check-before-machining-a-cast-housing/ · /es/recursos/guias-tecnicas/revisar-carcasa-de-fundicion/ · /media/product-sources-20261015/p18-800.webp · 2909 to 2940 words
 - G09-A2 · /resources/technical-guides/6061-vs-7075-cnc-aluminum/ · /es/recursos/guias-tecnicas/aluminio-6061-o-7075/ · /media/source-details/metal-aluminum-close-1200.webp · 2733 to 2761 words
+
+## 2026-12-28
+
+Bilingual revisions to existing illustrated guides. The paired files in src/content/resource-guide-manuscripts and src/content/resource-guide-manuscripts-es retain the original section links, diagrams, directory cards and publication dates. See src/data/guideManuscriptCovers.json for the original photographs. English word counts exclude frontmatter, H1 and link destinations.
+
+- G13-A2 · /resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/ · /es/recursos/guias-tecnicas/condiciones-de-medicion-en-plasticos/ · /media/product-sources-20261015/p26-800.webp · 2819 to 2855 words
+- G20-A2 · /resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/ · /es/recursos/guias-tecnicas/ajustes-y-salto-en-piezas-torneadas/ · /media/source-details/metal-turned-shaft-1200.webp · 2732 to 2775 words
+- G22-A2 · /resources/technical-guides/choosing-thread-and-seal-requirements-for-machined-fittings/ · /es/recursos/guias-tecnicas/roscas-y-sellado-de-racores/ · /media/product-sources-20261015/p07-800.webp · 2706 to 2658 words
