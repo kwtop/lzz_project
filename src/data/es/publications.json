@@ -609,5 +609,27 @@
     "lead": "Compare resistencia, rigidez y estados de suministro del aluminio 6061 y 7075. Decida cómo limitar la deformación de paredes finas y proteger los ajustes.",
     "alt": "Dos carcasas de aluminio con cavidades fresadas y orejetas de fijación taladradas",
     "caption": "La foto muestra las paredes y los taladros de montaje. La aleación y su estado de tratamiento se identifican en el certificado del material."
+  },
+  {
+    "sourceId": "WB-T204-N1",
+    "published": "2026-12-29",
+    "en": "/resources/technical-guides/counterbore-vs-countersink/",
+    "path": "/recursos/guias-tecnicas/cajeado-cilindrico-o-avellanado-conico/",
+    "title": "¿Cajeado cilíndrico o avellanado cónico para un tornillo a ras?",
+    "seoTitle": "Cajeado cilíndrico o avellanado cónico para tornillos",
+    "lead": "Elija el asiento según la cabeza del tornillo. El ejemplo de una tapa con tornillos de 1/4-20 muestra cómo calcular la profundidad y el espesor de fondo.",
+    "alt": "Placa mecanizada con un cajeado de fondo plano a la izquierda y un avellanado cónico a la derecha",
+    "caption": "La cabeza cilíndrica apoya en el asiento plano de la izquierda. El cono de la derecha recibe la cara inferior de una cabeza avellanada."
+  },
+  {
+    "sourceId": "WB-T222-N1",
+    "published": "2026-12-29",
+    "en": "/resources/technical-guides/shaft-keyway-dimensions/",
+    "path": "/recursos/guias-tecnicas/dimensiones-del-chavetero-del-eje/",
+    "title": "Dimensiones del chavetero del eje según la chaveta y el cubo",
+    "seoTitle": "Dimensiones del chavetero del eje y ajuste con el cubo",
+    "lead": "Calcule cuánto sobresale la chaveta, qué juego queda en el cubo y qué longitud trabaja. Un eje de 25 mm sirve de ejemplo para medir la profundidad.",
+    "alt": "Eje de acero con un chavetero fresado junto a una chaveta paralela de extremos redondeados",
+    "caption": "Los extremos redondeados de la ranura reducen el tramo recto disponible para una chaveta de extremos planos. Importan tanto el perfil de los extremos como la anchura."
   }
 ]

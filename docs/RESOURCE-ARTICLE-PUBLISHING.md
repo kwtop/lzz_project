@@ -177,3 +177,10 @@ G25-A2 updates the existing English and Spanish billet intake manifold guide. Bo
 - /resources/technical-guides/specifying-a-billet-intake-manifold-for-machining/
 - /es/recursos/guias-tecnicas/plano-de-colector-de-admision/
 - 2668 to 2830 English words excluding frontmatter, H1 and link destinations.
+
+## 2026-12-29 · LZZ CNC dashboard
+
+Use the original WB task code as sourceId for dashboard manuscripts. Each pair keeps the complete calculations, tables, diagrams and source links. The section sketches use responsive inline SVG with localized labels. Counts exclude frontmatter, H1 and link destinations. The two ImageGen covers illustrate geometry and do not document customer parts or inspection results.
+
+- WB-T204-N1 · AACG429 · snapshot 657 · /resources/technical-guides/counterbore-vs-countersink/ · /es/recursos/guias-tecnicas/cajeado-cilindrico-o-avellanado-conico/ · /media/cnc-guide-details-20261229/counterbore-vs-countersink-1200.webp · 2578 to 2572 English words
+- WB-T222-N1 · AJYD6V5 · snapshot 684 · /resources/technical-guides/shaft-keyway-dimensions/ · /es/recursos/guias-tecnicas/dimensiones-del-chavetero-del-eje/ · /media/cnc-guide-details-20261229/shaft-keyway-dimensions-1200.webp · 2596 to 2610 English words

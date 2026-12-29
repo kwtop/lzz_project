@@ -22,7 +22,7 @@ const sourceIds=new Set<string>();
 
 const articles:PublishedArticle[]=drafts.map(draft=>{
  const {category,slug,sourceId,title,seoTitle,description,published,image,sources}=draft.frontmatter;
- if(!['technical-guides','ordering'].includes(category)||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)||!/^G\d{2}-A[12]$/.test(sourceId)){
+ if(!['technical-guides','ordering'].includes(category)||!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(slug)||!/^(?:G\d{2}-A[12]|WB-T\d+-N\d+)$/.test(sourceId)){
   throw new Error('Invalid resource article route or source ID: '+draft.file);
  }
  if(!title?.trim()||!seoTitle?.trim()||!description?.trim()||(!draft.frontmatter.replacesGuide&&!/^\d{4}-\d{2}-\d{2}$/.test(published||''))||

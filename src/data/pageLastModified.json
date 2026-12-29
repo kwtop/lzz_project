@@ -8,7 +8,7 @@
       "reason": "Added Hangzhou manufacturing capacity, sample enquiries, workshop visits and supplier verification."
     },
     "/resources/": {
-      "lastmod": "2026-12-24",
+      "lastmod": "2026-12-29",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Linked new bilingual machining guides."
     },
@@ -23,7 +23,7 @@
       "reason": "Linked new bilingual machining guides."
     },
     "/resources/technical-guides/": {
-      "lastmod": "2026-12-24",
+      "lastmod": "2026-12-29",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Linked new bilingual machining guides."
     },
@@ -478,7 +478,7 @@
       "reason": "Paired part families with ordering guidance, workshop records and inspection planning."
     },
     "/es/recursos/guias-tecnicas/": {
-      "lastmod": "2026-12-24",
+      "lastmod": "2026-12-29",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Linked new bilingual machining guides."
     },
@@ -1113,7 +1113,7 @@
       "reason": "Connected design conditions to procurement and inspection in the existing guide."
     },
     "/es/recursos/": {
-      "lastmod": "2026-12-24",
+      "lastmod": "2026-12-29",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Linked new bilingual machining guides."
     },
@@ -1386,6 +1386,26 @@
       "lastmod": "2026-12-29",
       "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
       "reason": "Revised the billet intake manifold guide in place from G25-A2."
+    },
+    "/resources/technical-guides/counterbore-vs-countersink/": {
+      "lastmod": "2026-12-29",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published a bilingual technical guide with dimensional examples."
+    },
+    "/es/recursos/guias-tecnicas/cajeado-cilindrico-o-avellanado-conico/": {
+      "lastmod": "2026-12-29",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published a bilingual technical guide with dimensional examples."
+    },
+    "/resources/technical-guides/shaft-keyway-dimensions/": {
+      "lastmod": "2026-12-29",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published a bilingual technical guide with dimensional examples."
+    },
+    "/es/recursos/guias-tecnicas/dimensiones-del-chavetero-del-eje/": {
+      "lastmod": "2026-12-29",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Published a bilingual technical guide with dimensional examples."
     }
   }
 }
