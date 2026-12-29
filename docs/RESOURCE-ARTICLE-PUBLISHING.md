@@ -184,3 +184,10 @@ Use the original WB task code as sourceId for dashboard manuscripts. Each pair k
 
 - WB-T204-N1 · AACG429 · snapshot 657 · /resources/technical-guides/counterbore-vs-countersink/ · /es/recursos/guias-tecnicas/cajeado-cilindrico-o-avellanado-conico/ · /media/cnc-guide-details-20261229/counterbore-vs-countersink-1200.webp · 2578 to 2572 English words
 - WB-T222-N1 · AJYD6V5 · snapshot 684 · /resources/technical-guides/shaft-keyway-dimensions/ · /es/recursos/guias-tecnicas/dimensiones-del-chavetero-del-eje/ · /media/cnc-guide-details-20261229/shaft-keyway-dimensions-1200.webp · 2596 to 2610 English words
+
+## 2026-12-30 · LZZ CNC dashboard
+
+Two new English and Spanish guides on milling geometry and material selection. Both retain all calculated examples, limitations and tables. The AAC anodizing FAQ now uses the public association URL. C11000 and 6061-T6 values are material references, with stock form and test conditions stated separately. Word counts exclude H1 and link destinations. ImageGen covers illustrate the designs and do not document customer parts or test results.
+
+- WB-T204-N3 · A6MBDHE · snapshot 656 · /resources/technical-guides/fillet-vs-chamfer-milled-parts/ · /es/recursos/guias-tecnicas/radios-y-chaflanes-en-piezas-fresadas/ · /media/cnc-guide-details-20261230/fillet-vs-chamfer-milled-parts-1200.webp · 2457 to 2520 English words
+- WB-T384-N1 · AS29JYX · snapshot 709 · /resources/technical-guides/copper-vs-aluminum-heat-sink/ · /es/recursos/guias-tecnicas/disipador-de-cobre-o-aluminio/ · /media/cnc-guide-details-20261230/copper-vs-aluminum-heat-sink-1200.webp · 2201 to 2248 English words

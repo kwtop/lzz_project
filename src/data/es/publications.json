@@ -631,5 +631,27 @@
     "lead": "Calcule cuánto sobresale la chaveta, qué juego queda en el cubo y qué longitud trabaja. Un eje de 25 mm sirve de ejemplo para medir la profundidad.",
     "alt": "Eje de acero con un chavetero fresado junto a una chaveta paralela de extremos redondeados",
     "caption": "Los extremos redondeados de la ranura reducen el tramo recto disponible para una chaveta de extremos planos. Importan tanto el perfil de los extremos como la anchura."
+  },
+  {
+    "sourceId": "WB-T204-N3",
+    "published": "2026-12-30",
+    "en": "/resources/technical-guides/fillet-vs-chamfer-milled-parts/",
+    "path": "/recursos/guias-tecnicas/radios-y-chaflanes-en-piezas-fresadas/",
+    "title": "¿Redondeo o chaflán en piezas fresadas? Qué indicar en el plano",
+    "seoTitle": "Radios y chaflanes en piezas fresadas",
+    "lead": "Un inserto puede atascarse aunque haya holgura en los laterales. Compare radios y chaflanes, elija la fresa y compruebe el ajuste tras el anodizado.",
+    "alt": "Dos bloques de aluminio, uno con aristas redondeadas a la izquierda y otro con un chaflán plano a la derecha",
+    "caption": "Los perfiles ilustran cómo el radio enlaza las caras contiguas mediante una curva y el chaflán deja una cara plana entre ellas."
+  },
+  {
+    "sourceId": "WB-T384-N1",
+    "published": "2026-12-30",
+    "en": "/resources/technical-guides/copper-vs-aluminum-heat-sink/",
+    "path": "/recursos/guias-tecnicas/disipador-de-cobre-o-aluminio/",
+    "title": "¿Cuándo conviene un disipador de cobre en lugar de uno de aluminio?",
+    "seoTitle": "Disipador de cobre o aluminio según el peso y el calor",
+    "lead": "Compare el cobre C11000 y el aluminio 6061-T6 por conductividad, peso y aumento de temperatura. Distinga los efectos del material, el montaje y el flujo de aire.",
+    "alt": "Disipadores de cobre y aluminio con aletas paralelas y bases macizas, uno junto al otro",
+    "caption": "Los diseños ilustran cómo comparar los materiales. Mantenga la misma separación entre aletas y el mismo espesor de base para aislar el efecto del metal."
   }
 ]

@@ -54,7 +54,7 @@ group(['design','inspection'],'P06','turned','critical-features-cnc-drawing');
 group(['materials','milling'],'P33','panel','6061-vs-7075-cnc-aluminum','which-aluminum-features-need-masking-before-anodizing');
 group(['materials','inspection'],'P08','documents','material-and-finish-checklist');
 group(['milling','turning'],'P04','axis','cnc-process-selection');
-group(['milling','design'],'P30','panel','designing-aluminum-enclosures-for-cnc-machining','milling-pocket-wall-datum-design','counterbore-vs-countersink');
+group(['milling','design'],'P30','panel','designing-aluminum-enclosures-for-cnc-machining','milling-pocket-wall-datum-design','counterbore-vs-countersink','fillet-vs-chamfer-milled-parts');
 group(['design','inspection'],'P00','turned','datums-and-hole-position-on-circular-machined-parts');
 group(['turning','design'],'P05','turned','how-to-specify-fits-and-runout-on-turned-parts','turning-bore-shoulder-seal-design','buy-custom-cnc-turned-parts','order-custom-precision-stepped-shafts','shaft-keyway-dimensions');
 group(['turning','inspection'],'P07','inspection','choosing-thread-and-seal-requirements-for-machined-fittings','order-custom-threaded-fittings-and-adapters');
@@ -67,7 +67,7 @@ group(['milling','materials'],'P13','panel','billet-engine-cover-pockets-seals-a
 group(['plastics','turning'],'P29','polymer','acetal-machining-press-fits-and-stock-selection','ptfe-part-fits-creep-and-seal-design','order-machined-acetal-wear-parts','order-small-batch-machined-ptfe-parts');
 group(['design','inspection'],'gears','inspection','custom-gear-data-tooth-accuracy-and-mesh','order-gears-made-to-drawing-or-from-a-sample');
 group(['orders','inspection'],'P28','batches','low-volume-cnc-batch-repeatability','prototype-vs-small-batch-cnc');
-group(['turning','materials'],'P27','batches','brass-alloy-plating-and-passage-design','copper-alloy-machining-contacts-and-plating','order-machined-copper-contact-thermal-parts');
+group(['turning','materials'],'P27','batches','brass-alloy-plating-and-passage-design','copper-alloy-machining-contacts-and-plating','order-machined-copper-contact-thermal-parts','copper-vs-aluminum-heat-sink');
 group(['materials','turning'],'P31','batches','compare-stainless-grades-for-cnc-parts','order-custom-machined-flanges-from-a-controlled-drawing');
 group(['turning','design'],'P06','inspection','design-bushing-press-fits-and-running-clearance','order-custom-machined-bushings-and-sleeves');
 group(['milling','materials'],'P12','fit','intercooler-end-tank-design-ports-walls-and-joints','order-custom-intercooler-end-tanks-for-an-existing-core');
