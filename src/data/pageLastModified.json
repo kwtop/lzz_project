@@ -113,9 +113,9 @@
       "reason": "Restored the full source manuscript on the existing article URL."
     },
     "/resources/technical-guides/specifying-a-billet-intake-manifold-for-machining/": {
-      "lastmod": "2026-11-16",
-      "evidence": "docs/resource-language-cleanup-20261116.md",
-      "reason": "Removed audited repetition and awkward phrasing while preserving core long-tail terms, intent and prior links; fitting guide gained two contextual internal links."
+      "lastmod": "2026-12-29",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Revised the billet intake manifold guide in place from G25-A2."
     },
     "/resources/technical-guides/what-matters-when-ordering-a-custom-indexing-plunger/": {
       "lastmod": "2026-12-27",
@@ -1381,6 +1381,11 @@
       "lastmod": "2026-12-27",
       "evidence": "docs/WORKSHOP-EVIDENCE-20261227.md",
       "reason": "Added part source views, workshop footage or original production and inspection photographs."
+    },
+    "/es/recursos/guias-tecnicas/plano-de-colector-de-admision/": {
+      "lastmod": "2026-12-29",
+      "evidence": "docs/RESOURCE-ARTICLE-PUBLISHING.md",
+      "reason": "Revised the billet intake manifold guide in place from G25-A2."
     }
   }
 }

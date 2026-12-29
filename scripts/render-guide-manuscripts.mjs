@@ -12,6 +12,10 @@ const spanishSource = path.join(root, 'src/content/resource-guide-manuscripts-es
 const dist = path.join(root, 'dist');
 const site = 'https://www.lzz-cnc.com';
 const sectionPositions = {
+  'specifying-a-billet-intake-manifold-for-machining': {
+    'mating-components': 2, 'passage-definition': 1, 'interface-table': 2,
+    'supply-and-testing': 6, 'manifold-checklist': 6,
+  },
   'why-machined-plastic-parts-need-defined-measurement-conditions': {
     'measurement-state': 0, 'grade-and-stock': 1, 'temperature-and-clearance': 1,
     'clamping-and-contact': 2, 'machining-and-acceptance': 3, 'receiving-checklist': 7,
@@ -177,6 +181,17 @@ async function renderGuide({title,fragment}, route, positions, lang, cover) {
     entry.append(header);
     entry.append($('<div class="rs-module-body"><div class="rs-prose"><div class="rs-prose-content"></div></div></div>'))
       .find('.rs-prose-content').append(section.content.join('\n')).find('table').addClass('rd-table');
+    if (cover?.stackTables) {
+      entry.find('table').addClass('rd-stacked').each((_, table) => {
+        const labels = $(table).find('thead th').attr('scope','col').map((_, cell) => $(cell).text()).get();
+        $(table).find('tbody tr').each((_, row) => {
+          $(row).children('td').each((index, cell) => {
+            if (index === 0) $(cell).replaceWith($('<th scope="row"></th>').append($(cell).contents()));
+            else $(cell).attr('data-label',labels[index]);
+          });
+        });
+      });
+    }
     if (section.visuals.length) entry.append(section.visuals.join('\n'));
     body.append(entry);
     toc.append($('<li><a></a></li>').find('a').attr('href','#'+section.id).text(section.title).parent());

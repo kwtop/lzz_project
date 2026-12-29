@@ -169,3 +169,11 @@ Bilingual revisions to existing illustrated guides. The paired files in src/cont
 - G13-A2 · /resources/technical-guides/why-machined-plastic-parts-need-defined-measurement-conditions/ · /es/recursos/guias-tecnicas/condiciones-de-medicion-en-plasticos/ · /media/product-sources-20261015/p26-800.webp · 2819 to 2855 words
 - G20-A2 · /resources/technical-guides/how-to-specify-fits-and-runout-on-turned-parts/ · /es/recursos/guias-tecnicas/ajustes-y-salto-en-piezas-torneadas/ · /media/source-details/metal-turned-shaft-1200.webp · 2732 to 2775 words
 - G22-A2 · /resources/technical-guides/choosing-thread-and-seal-requirements-for-machined-fittings/ · /es/recursos/guias-tecnicas/roscas-y-sellado-de-racores/ · /media/product-sources-20261015/p07-800.webp · 2706 to 2658 words
+
+## 2026-12-29
+
+G25-A2 updates the existing English and Spanish billet intake manifold guide. Both editions keep the original publication date, section anchors, interface diagram and P16 design reference. The Holley 300-117 comparison covers supplied hardware only. The 2.92 L example is a CAD calculation.
+
+- /resources/technical-guides/specifying-a-billet-intake-manifold-for-machining/
+- /es/recursos/guias-tecnicas/plano-de-colector-de-admision/
+- 2668 to 2830 English words excluding frontmatter, H1 and link destinations.

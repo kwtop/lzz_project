@@ -52,5 +52,24 @@
       "lead": "Especifique cada extremo del racor por separado. La designación indica qué rosca mecanizar. La boca de conexión y el tipo de junta determinan la geometría del asiento, la longitud útil de rosca y las pruebas que conviene realizar tras el montaje."
     },
     "origin": "image-reference"
+  },
+  "specifying-a-billet-intake-manifold-for-machining": {
+    "src": "/media/product-photography-20261018/p16-1440.webp",
+    "srcset": "/media/product-photography-20261018/p16-320.webp 320w, /media/product-photography-20261018/p16-480.webp 480w, /media/product-photography-20261018/p16-800.webp 800w, /media/product-photography-20261018/p16-1120.webp 1120w, /media/product-photography-20261018/p16-1440.webp 1440w",
+    "width": 1440,
+    "height": 1080,
+    "origin": "image-reference",
+    "sourceId": "G25-A2",
+    "stackTables": true,
+    "en": {
+      "alt": "Six curved intake runners between a common tube and a mounting flange",
+      "caption": "The six runners share a flange in this design model. A section through the tightest bend helps reveal where the cutter holder might hit the wall.",
+      "lead": "The bolts can line up even when the ports don’t. A section through the head, gasket and runner shows how much the openings overlap once the manifold is bolted down."
+    },
+    "es": {
+      "alt": "Seis conductos curvos de admisión entre un tubo común y una brida de montaje",
+      "caption": "Los seis conductos comparten una brida en este modelo de diseño. Una sección por la curva más cerrada permite ver dónde podría chocar el portaherramientas con la pared.",
+      "lead": "Aunque encajen todos los tornillos, las lumbreras pueden quedar desalineadas. Una sección por la culata, la junta y el conducto muestra hasta qué punto coinciden las aberturas una vez apretados los tornillos del colector."
+    }
   }
 }
