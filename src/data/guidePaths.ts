@@ -56,7 +56,7 @@ group(['materials','inspection'],'P08','documents','material-and-finish-checklis
 group(['milling','turning'],'P04','axis','cnc-process-selection');
 group(['milling','design'],'P30','panel','designing-aluminum-enclosures-for-cnc-machining','milling-pocket-wall-datum-design','counterbore-vs-countersink','fillet-vs-chamfer-milled-parts');
 group(['design','inspection'],'P00','turned','datums-and-hole-position-on-circular-machined-parts');
-group(['turning','design'],'P05','turned','how-to-specify-fits-and-runout-on-turned-parts','turning-bore-shoulder-seal-design','buy-custom-cnc-turned-parts','order-custom-precision-stepped-shafts','shaft-keyway-dimensions');
+group(['turning','design'],'P05','turned','how-to-specify-fits-and-runout-on-turned-parts','turning-bore-shoulder-seal-design','buy-custom-cnc-turned-parts','order-custom-precision-stepped-shafts','shaft-keyway-dimensions','thread-relief-at-turned-shoulder');
 group(['turning','inspection'],'P07','inspection','choosing-thread-and-seal-requirements-for-machined-fittings','order-custom-threaded-fittings-and-adapters');
 group(['castings','inspection'],'P22','casting','what-to-check-before-machining-a-cast-housing','quote-customer-supplied-casting-machining');
 group(['plastics','inspection'],'P21','polymer','why-machined-plastic-parts-need-defined-measurement-conditions','nylon-machining-moisture-fits-and-stock','peek-machining-grades-tolerances-and-finish','order-low-volume-cnc-plastic-parts');
@@ -73,6 +73,7 @@ group(['turning','design'],'P06','inspection','design-bushing-press-fits-and-run
 group(['milling','materials'],'P12','fit','intercooler-end-tank-design-ports-walls-and-joints','order-custom-intercooler-end-tanks-for-an-existing-core');
 group(['plastics','inspection'],'rollers','inspection','covered-roller-hardness-diameter-runout-and-profile','order-custom-covered-rollers-for-existing-equipment');
 group(['design','orders'],'sample','inspection','reverse-engineer-worn-part-measurements-cad','reproduce-obsolete-machined-parts-from-sample');
+group(['inspection','design'],'P01','inspection','dowel-pin-hole-tolerance-removable-instrument-blocks');
 group(['design','milling'],'P01','axis','design-machined-bracket-datums-and-fits','order-precision-cnc-machined-mounting-brackets');
 group(['design','milling'],'P15','inspection','design-throttle-housing-bore-shaft-and-flange','order-custom-cnc-throttle-body-housings');
 group(['orders'],'sample','production','rfq-checklist');

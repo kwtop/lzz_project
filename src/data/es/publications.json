@@ -653,5 +653,27 @@
     "lead": "Compare el cobre C11000 y el aluminio 6061-T6 por conductividad, peso y aumento de temperatura. Distinga los efectos del material, el montaje y el flujo de aire.",
     "alt": "Disipadores de cobre y aluminio con aletas paralelas y bases macizas, uno junto al otro",
     "caption": "Los diseños ilustran cómo comparar los materiales. Mantenga la misma separación entre aletas y el mismo espesor de base para aislar el efecto del metal."
+  },
+  {
+    "sourceId": "WB-T205-N2",
+    "published": "2026-12-31",
+    "en": "/resources/technical-guides/thread-relief-at-turned-shoulder/",
+    "path": "/recursos/guias-tecnicas/ranura-de-salida-de-rosca-en-eje-torneado/",
+    "title": "¿Cuándo necesita un eje torneado una ranura de salida de rosca?",
+    "seoTitle": "Ranura de salida de rosca y asiento de la tuerca en un eje",
+    "lead": "Calcule la longitud de rosca útil en un eje 1/2-20 y compruebe si la tuerca apoya en el hombro o hace falta una ranura de salida de rosca.",
+    "alt": "Eje torneado con una ranura de salida entre el hombro y la rosca exterior",
+    "caption": "Ejemplo de diseño. La ranura permite retirar la herramienta de roscado antes de llegar al hombro."
+  },
+  {
+    "sourceId": "WB-T382-N2",
+    "published": "2026-12-31",
+    "en": "/resources/technical-guides/dowel-pin-hole-tolerance-removable-instrument-blocks/",
+    "path": "/recursos/guias-tecnicas/tolerancia-de-agujeros-para-pasadores-de-centrado/",
+    "title": "¿Qué tolerancia necesitan los agujeros de centrado de un bloque desmontable?",
+    "seoTitle": "Tolerancia de los agujeros para pasadores de centrado",
+    "lead": "Calcule la interferencia en la base y la holgura en el bloque desmontable. Un ejemplo con dos pasadores muestra cómo influye la distancia entre centros.",
+    "alt": "Base mecanizada con dos pasadores de centrado junto a un bloque desmontable con dos agujeros",
+    "caption": "Ejemplo de diseño. Al retirar el bloque, los pasadores quedan en la base. Importan tanto el diámetro de los agujeros como la distancia entre sus centros."
   }
 ]

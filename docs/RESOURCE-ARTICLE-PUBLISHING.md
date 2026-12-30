@@ -191,3 +191,10 @@ Two new English and Spanish guides on milling geometry and material selection. B
 
 - WB-T204-N3 · A6MBDHE · snapshot 656 · /resources/technical-guides/fillet-vs-chamfer-milled-parts/ · /es/recursos/guias-tecnicas/radios-y-chaflanes-en-piezas-fresadas/ · /media/cnc-guide-details-20261230/fillet-vs-chamfer-milled-parts-1200.webp · 2457 to 2520 English words
 - WB-T384-N1 · AS29JYX · snapshot 709 · /resources/technical-guides/copper-vs-aluminum-heat-sink/ · /es/recursos/guias-tecnicas/disipador-de-cobre-o-aluminio/ · /media/cnc-guide-details-20261230/copper-vs-aluminum-heat-sink-1200.webp · 2201 to 2248 English words
+
+## 2026-12-31 · LZZ CNC dashboard
+
+Two bilingual design guides for turned thread exits and instrument block location. Both preserve all worked examples, tolerance limits and tables. The shaft reference uses the MIT course copy of FUNdaMENTALs of Design, Topic 5. Spanish internal references point to the Spanish pages. Counts exclude H1 and link destinations. ImageGen illustrations show design concepts only. They do not document LZZ production or inspection.
+
+- WB-T205-N2 · AEQVD8G · snapshot 659 · /resources/technical-guides/thread-relief-at-turned-shoulder/ · /es/recursos/guias-tecnicas/ranura-de-salida-de-rosca-en-eje-torneado/ · /media/cnc-guide-details-20261231/thread-relief-at-turned-shoulder-1200.webp · 2516 to 2498 English words
+- WB-T382-N2 · A85ET6N · snapshot 700 · /resources/technical-guides/dowel-pin-hole-tolerance-removable-instrument-blocks/ · /es/recursos/guias-tecnicas/tolerancia-de-agujeros-para-pasadores-de-centrado/ · /media/cnc-guide-details-20261231/dowel-pin-hole-tolerance-removable-instrument-blocks-1200.webp · 2309 to 2318 English words
