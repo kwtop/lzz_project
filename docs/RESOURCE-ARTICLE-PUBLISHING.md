@@ -198,3 +198,10 @@ Two bilingual design guides for turned thread exits and instrument block locatio
 
 - WB-T205-N2 · AEQVD8G · snapshot 659 · /resources/technical-guides/thread-relief-at-turned-shoulder/ · /es/recursos/guias-tecnicas/ranura-de-salida-de-rosca-en-eje-torneado/ · /media/cnc-guide-details-20261231/thread-relief-at-turned-shoulder-1200.webp · 2516 to 2498 English words
 - WB-T382-N2 · A85ET6N · snapshot 700 · /resources/technical-guides/dowel-pin-hole-tolerance-removable-instrument-blocks/ · /es/recursos/guias-tecnicas/tolerancia-de-agujeros-para-pasadores-de-centrado/ · /media/cnc-guide-details-20261231/dowel-pin-hole-tolerance-removable-instrument-blocks-1200.webp · 2309 to 2318 English words
+
+## 2027-01-01 · LZZ CNC dashboard
+
+These guides compare the bearing loads in spur and helical gear drives and the choice of clear sheet for machined instrument covers. The gear example assumes steady torque. The cover comparison keeps the specimen thicknesses and test methods from the two PLASKOLITE data sheets. Counts exclude H1 and link destinations. ImageGen covers illustrate alternative tooth forms and a mounting concept. Neither is a workshop or customer record.
+
+- WB-T233-N1 · AHXBMNA · snapshot 726 · /resources/technical-guides/spur-gear-vs-helical-gear/ · /es/recursos/guias-tecnicas/engranajes-rectos-o-helicoidales-ejes-y-rodamientos/ · /media/cnc-guide-details-20270101/spur-gear-vs-helical-gear-1200.webp · 2578 to 2597 English words
+- WB-T379-N2 · ABBDBYQ · snapshot 682 · /resources/technical-guides/acrylic-vs-polycarbonate-clear-cover/ · /es/recursos/guias-tecnicas/acrilico-o-policarbonato-para-cubiertas-transparentes/ · /media/cnc-guide-details-20270101/acrylic-vs-polycarbonate-clear-cover-1200.webp · 2314 to 2369 English words

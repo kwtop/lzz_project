@@ -675,5 +675,27 @@
     "lead": "Calcule la interferencia en la base y la holgura en el bloque desmontable. Un ejemplo con dos pasadores muestra cómo influye la distancia entre centros.",
     "alt": "Base mecanizada con dos pasadores de centrado junto a un bloque desmontable con dos agujeros",
     "caption": "Ejemplo de diseño. Al retirar el bloque, los pasadores quedan en la base. Importan tanto el diámetro de los agujeros como la distancia entre sus centros."
+  },
+  {
+    "sourceId": "WB-T233-N1",
+    "published": "2027-01-01",
+    "en": "/resources/technical-guides/spur-gear-vs-helical-gear/",
+    "path": "/recursos/guias-tecnicas/engranajes-rectos-o-helicoidales-ejes-y-rodamientos/",
+    "title": "¿Qué cambia para el eje y los rodamientos al pasar de un engranaje recto a uno helicoidal?",
+    "seoTitle": "Engranajes rectos o helicoidales: cargas en el eje",
+    "lead": "¿Puede conservar los ejes y rodamientos si cambia a engranajes helicoidales? Calcule el empuje axial y compruebe el montaje y la distancia entre centros.",
+    "alt": "Dientes rectos a la izquierda y helicoidales a la derecha en dos ruedas dentadas de acero",
+    "caption": "Comparación del dentado. Cada rueda necesita una pareja compatible. Las dos de la imagen no pueden engranar entre sí en ejes paralelos."
+  },
+  {
+    "sourceId": "WB-T379-N2",
+    "published": "2027-01-01",
+    "en": "/resources/technical-guides/acrylic-vs-polycarbonate-clear-cover/",
+    "path": "/recursos/guias-tecnicas/acrilico-o-policarbonato-para-cubiertas-transparentes/",
+    "title": "¿Acrílico o policarbonato para una cubierta transparente mecanizada?",
+    "seoTitle": "¿Acrílico o policarbonato para cubiertas transparentes?",
+    "lead": "Compare el acrílico y el policarbonato para una cubierta de instrumento según la limpieza, los golpes, la holgura de los tornillos y la dilatación.",
+    "alt": "Cubierta transparente con cuatro orificios mecanizados, apoyada sin fijar sobre un marco oscuro",
+    "caption": "Ejemplo de montaje de una cubierta transparente. Los orificios deben coincidir sin forzar la lámina y permitir que se dilate al cambiar la temperatura."
   }
 ]
