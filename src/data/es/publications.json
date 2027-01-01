@@ -697,5 +697,27 @@
     "lead": "Compare el acrílico y el policarbonato para una cubierta de instrumento según la limpieza, los golpes, la holgura de los tornillos y la dilatación.",
     "alt": "Cubierta transparente con cuatro orificios mecanizados, apoyada sin fijar sobre un marco oscuro",
     "caption": "Ejemplo de montaje de una cubierta transparente. Los orificios deben coincidir sin forzar la lámina y permitir que se dilate al cambiar la temperatura."
+  },
+  {
+    "sourceId": "WB-T383-N1",
+    "published": "2027-01-02",
+    "en": "/resources/technical-guides/uhmw-vs-hdpe-wear-strips/",
+    "path": "/recursos/guias-tecnicas/tiras-de-desgaste-uhmw-hdpe-o-nailon/",
+    "title": "UHMW o HDPE para tiras de desgaste: ¿cuándo conviene considerar el nailon?",
+    "seoTitle": "Tiras de desgaste de UHMW, HDPE o nailon",
+    "lead": "Compare las tiras de desgaste de UHMW, HDPE y nailon para transportadores. Calcule la dilatación al lavar la guía y compruebe la holgura bajo carga.",
+    "alt": "Tres tiras de desgaste de plástico con ranuras longitudinales junto a los rodillos de un transportador",
+    "caption": "En esta propuesta de montaje, las ranuras siguen el eje de las tiras. Las fijaciones deben permitir el desplazamiento necesario para la dilatación térmica."
+  },
+  {
+    "sourceId": "WB-T381-N2",
+    "published": "2027-01-02",
+    "en": "/resources/technical-guides/shaft-spacer-sleeve-length-between-shoulders/",
+    "path": "/recursos/guias-tecnicas/longitud-casquillo-separador-entre-hombros-del-eje/",
+    "title": "¿Qué longitud debe tener el casquillo separador entre dos hombros del eje?",
+    "seoTitle": "Longitud del casquillo separador entre hombros del eje",
+    "lead": "Calcule la longitud de un casquillo separador a partir del ancho de los cubos y la holgura axial. Revise los chaflanes y la precarga de los rodamientos.",
+    "alt": "Dos casquillos separadores de acero torneado con caras anulares planas y chaflanes interiores junto a un eje escalonado",
+    "caption": "En este diseño, los casquillos se apoyan sobre las caras anulares planas. Los chaflanes dejan espacio para el radio de acuerdo del eje."
   }
 ]

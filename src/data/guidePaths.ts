@@ -59,7 +59,7 @@ group(['design','inspection'],'P00','turned','datums-and-hole-position-on-circul
 group(['turning','design'],'P05','turned','how-to-specify-fits-and-runout-on-turned-parts','turning-bore-shoulder-seal-design','buy-custom-cnc-turned-parts','order-custom-precision-stepped-shafts','shaft-keyway-dimensions','thread-relief-at-turned-shoulder');
 group(['turning','inspection'],'P07','inspection','choosing-thread-and-seal-requirements-for-machined-fittings','order-custom-threaded-fittings-and-adapters');
 group(['castings','inspection'],'P22','casting','what-to-check-before-machining-a-cast-housing','quote-customer-supplied-casting-machining');
-group(['plastics','inspection'],'P21','polymer','why-machined-plastic-parts-need-defined-measurement-conditions','nylon-machining-moisture-fits-and-stock','peek-machining-grades-tolerances-and-finish','order-low-volume-cnc-plastic-parts','acrylic-vs-polycarbonate-clear-cover');
+group(['plastics','inspection'],'P21','polymer','why-machined-plastic-parts-need-defined-measurement-conditions','nylon-machining-moisture-fits-and-stock','peek-machining-grades-tolerances-and-finish','order-low-volume-cnc-plastic-parts','acrylic-vs-polycarbonate-clear-cover','uhmw-vs-hdpe-wear-strips');
 group(['milling','design'],'P02','axis','preparing-an-impeller-model-for-5-axis-machining','order-custom-five-axis-machined-impeller-prototypes');
 group(['milling','materials'],'P16','axis','specifying-a-billet-intake-manifold-for-machining','order-custom-billet-intake-manifold-prototypes');
 group(['turning','design'],'P32','inspection','what-matters-when-ordering-a-custom-indexing-plunger','order-custom-indexing-plungers-for-fixtures');
@@ -69,7 +69,7 @@ group(['design','inspection'],'gears','inspection','custom-gear-data-tooth-accur
 group(['orders','inspection'],'P28','batches','low-volume-cnc-batch-repeatability','prototype-vs-small-batch-cnc');
 group(['turning','materials'],'P27','batches','brass-alloy-plating-and-passage-design','copper-alloy-machining-contacts-and-plating','order-machined-copper-contact-thermal-parts','copper-vs-aluminum-heat-sink');
 group(['materials','turning'],'P31','batches','compare-stainless-grades-for-cnc-parts','order-custom-machined-flanges-from-a-controlled-drawing');
-group(['turning','design'],'P06','inspection','design-bushing-press-fits-and-running-clearance','order-custom-machined-bushings-and-sleeves');
+group(['turning','design'],'P06','inspection','design-bushing-press-fits-and-running-clearance','order-custom-machined-bushings-and-sleeves','shaft-spacer-sleeve-length-between-shoulders');
 group(['milling','materials'],'P12','fit','intercooler-end-tank-design-ports-walls-and-joints','order-custom-intercooler-end-tanks-for-an-existing-core');
 group(['plastics','inspection'],'rollers','inspection','covered-roller-hardness-diameter-runout-and-profile','order-custom-covered-rollers-for-existing-equipment');
 group(['design','orders'],'sample','inspection','reverse-engineer-worn-part-measurements-cad','reproduce-obsolete-machined-parts-from-sample');

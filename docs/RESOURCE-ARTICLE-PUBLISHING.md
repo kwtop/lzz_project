@@ -205,3 +205,10 @@ These guides compare the bearing loads in spur and helical gear drives and the c
 
 - WB-T233-N1 · AHXBMNA · snapshot 726 · /resources/technical-guides/spur-gear-vs-helical-gear/ · /es/recursos/guias-tecnicas/engranajes-rectos-o-helicoidales-ejes-y-rodamientos/ · /media/cnc-guide-details-20270101/spur-gear-vs-helical-gear-1200.webp · 2578 to 2597 English words
 - WB-T379-N2 · ABBDBYQ · snapshot 682 · /resources/technical-guides/acrylic-vs-polycarbonate-clear-cover/ · /es/recursos/guias-tecnicas/acrilico-o-policarbonato-para-cubiertas-transparentes/ · /media/cnc-guide-details-20270101/acrylic-vs-polycarbonate-clear-cover-1200.webp · 2314 to 2369 English words
+
+## 2027-01-02 · LZZ CNC dashboard
+
+The wear strip guide compares specific Röchling grades under the same hypothetical washdown cycle. Its pressure and expansion calculations are screening examples. The spacer guide distinguishes fixed gaps from bearing preload. The bilingual SVG retains the seating planes, hub widths and axial gap from the manuscript. Counts exclude H1, link destinations and SVG markup. ImageGen covers show design examples of slotted wear strips and turned sleeves, with no claim of production or test evidence.
+
+- WB-T383-N1 · AVRAE92 · snapshot 705 · /resources/technical-guides/uhmw-vs-hdpe-wear-strips/ · /es/recursos/guias-tecnicas/tiras-de-desgaste-uhmw-hdpe-o-nailon/ · /media/cnc-guide-details-20270102/conveyor-wear-strips-1200.webp · 2337 to 2355 English words
+- WB-T381-N2 · A2R6S6W · snapshot 688 · /resources/technical-guides/shaft-spacer-sleeve-length-between-shoulders/ · /es/recursos/guias-tecnicas/longitud-casquillo-separador-entre-hombros-del-eje/ · /media/cnc-guide-details-20270102/shaft-spacer-sleeve-1200.webp · 2397 to 2393 English words
